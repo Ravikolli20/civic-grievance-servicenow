@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="24a6283ce40513107f44e735fbf2458a" label="Officer" max_length="40" name="x_snc_civic_grie_0_officer" type="collection">
+        <element label="ward" max_length="32" name="ward" reference="x_snc_civic_grie_0_ward" type="glide_list"/>
+        <element label="Staff code" max_length="40" name="staff_code" type="string"/>
+        <element label="Active" mandatory="true" max_length="40" name="active" type="boolean"/>
+        <element label="Escalation level" max_length="40" name="escalation_level" type="string"/>
+        <element display="true" label="User" mandatory="true" max_length="32" name="user" reference="sys_user" type="reference"/>
+        <element label="Department" mandatory="true" max_length="32" name="department" reference="x_snc_civic_grie_0_department" type="reference"/>
+        <element choice="1" label="Operational role" mandatory="true" max_length="40" name="operational_role" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Health Supervisor" sequence="9" value="Health Supervisor"/>
+                <element inactive_on_update="false" label="Water Supervisor" sequence="5" value="Water Supervisor"/>
+                <element inactive_on_update="false" label="Field Supervisor" sequence="3" value="Field Supervisor"/>
+                <element inactive_on_update="false" label="Field Officer" sequence="1" value="Field Officer"/>
+                <element inactive_on_update="false" label="Electrical Supervisor" sequence="7" value="Electrical Supervisor"/>
+                <element inactive_on_update="false" label="Electrical Inspector" sequence="12" value="Electrical Inspector"/>
+                <element inactive_on_update="false" label="Sanitation Supervisor" sequence="10" value="Sanitation Supervisor"/>
+                <element inactive_on_update="false" label="Health Inspector" sequence="8" value="Health Inspector"/>
+                <element inactive_on_update="false" label="Senior Supervisor" sequence="11" value="Senior Supervisor"/>
+                <element inactive_on_update="false" label="Electrical Technician" sequence="6" value="Electrical Technician"/>
+                <element inactive_on_update="false" label="Sanitation Inspector" sequence="0" value="Sanitation Inspector"/>
+                <element inactive_on_update="false" label="water Technician" sequence="4" value="water Technician"/>
+                <element inactive_on_update="false" label="Civil Engineer" sequence="2" value="Civil Engineer"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="user"/>
+        </index>
+        <index name="index2">
+            <element name="ward"/>
+        </index>
+        <index name="index3">
+            <element name="department"/>
+        </index>
+    </element>
+</database>

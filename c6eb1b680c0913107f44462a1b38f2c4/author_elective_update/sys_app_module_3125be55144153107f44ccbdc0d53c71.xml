@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="Ward Bound">2125be55144153107f44ccbdc0d53c6b</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Ward Boundaries</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_snc_civic_grie_0_ward_boundary</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_snc_civic_grie_0.ward_boundary_user</roles>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 12:50:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3125be55144153107f44ccbdc0d53c71</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Ward Boundaries</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name>sys_app_module_3125be55144153107f44ccbdc0d53c71</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 12:50:06</sys_updated_on>
+        <timeline_page/>
+        <title>Ward Boundaries</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</application>
+        <file_path/>
+        <instance_id>a505706197b0175007d2fd81c153afaa</instance_id>
+        <instance_name>sya-nov-3729-0026</instance_name>
+        <name>sys_app_module_3125be55144153107f44ccbdc0d53c71</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Ward Bound">2125be55144153107f44ccbdc0d53c6b</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>Ward Boundaries</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_snc_civic_grie_0_ward_boundary</name><order/><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles>x_snc_civic_grie_0.ward_boundary_user</roles><route/><screen/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-08 12:50:06</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>3125be55144153107f44ccbdc0d53c71</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Ward Boundaries</sys_name><sys_overrides/><sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package><sys_policy/><sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope><sys_update_name>sys_app_module_3125be55144153107f44ccbdc0d53c71</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-08 12:50:06</sys_updated_on><timeline_page/><title>Ward Boundaries</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>1556373925</payload_hash>
+        <record_name>Ward Boundaries</record_name>
+        <reverted_from/>
+        <source>82eb1b680c0913107f44462a1b38f2ca</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 12:50:07</sys_created_on>
+        <sys_id>7525be55144153107f44ccbdc0d53c82</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a255b4442b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 12:50:07</sys_updated_on>
+        <type>Module</type>
+        <update_guid>7525be55274153100e3f1041939a6c81</update_guid>
+        <update_guid_history>7525be55274153100e3f1041939a6c81:1556373925</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Ward Boundaries">4e55f695144153107f44ccbdc0d53c2f</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 12:50:58</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>4d598bcf2e56435083681b49e1601964</sys_id>
+        <sys_metadata>3125be55144153107f44ccbdc0d53c71</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Ward Boundaries</sys_name>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_scope_delete display_value="">04f91e6cb2e54c1c8024ee9aaaf9dfc4</sys_scope_delete>
+        <sys_update_name>sys_app_module_3125be55144153107f44ccbdc0d53c71</sys_update_name>
+        <sys_update_version display_value="sys_app_module_3125be55144153107f44ccbdc0d53c71">7525be55144153107f44ccbdc0d53c82</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 12:50:58</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_one_extend_definition_config">
+    <sys_one_extend_definition_config action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <capability display_value="Civic Grievance Duplicate Detector">030e3b55148953107f44ccbdc0d53c1d</capability>
+        <default>true</default>
+        <definition display_value="Civic Grievance Duplicate Detector (Now LLM Service - Now LLM Generic)">970e3b55148953107f44ccbdc0d53c82</definition>
+        <enable_large_input_support>false</enable_large_input_support>
+        <sys_class_name>sys_one_extend_definition_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 18:08:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9b0e3b55148953107f44ccbdc0d53c85</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name>sys_one_extend_definition_config_9b0e3b55148953107f44ccbdc0d53c85</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 18:08:37</sys_updated_on>
+    </sys_one_extend_definition_config>
+</record_update>

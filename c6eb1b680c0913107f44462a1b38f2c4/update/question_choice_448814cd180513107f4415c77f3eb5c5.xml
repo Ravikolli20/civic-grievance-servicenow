@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>100</order>
+        <published_ref/>
+        <question display_value="Preferred Language">27d61009180513107f4415c77f3eb53e</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 06:47:36</sys_created_on>
+        <sys_id>448814cd180513107f4415c77f3eb5c5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>English</sys_name>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name>question_choice_448814cd180513107f4415c77f3eb5c5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 06:47:36</sys_updated_on>
+        <text>English</text>
+        <value>en</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=448814cd180513107f4415c77f3eb5c5"/>
+</record_update>

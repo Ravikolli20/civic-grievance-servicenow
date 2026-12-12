@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Grievance Description &amp; Classification" section_id="395da956bd4913107f44430a2123513d" sys_domain="global" table="x_snc_civic_grie_0_grievance" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>short_description</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 10:10:19</sys_created_on>
+            <sys_id>525de956bd4913107f44430a212351fe</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Grievance Description &amp; Classification" display_value="Grievance Description &amp; Classification" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">395da956bd4913107f44430a2123513d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 10:10:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 10:10:19</sys_created_on>
+            <sys_id>da5de956bd4913107f44430a212351fe</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Grievance Description &amp; Classification" display_value="Grievance Description &amp; Classification" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">395da956bd4913107f44430a2123513d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 10:10:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 10:10:19</sys_created_on>
+            <sys_id>565de956bd4913107f44430a212351ff</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Grievance Description &amp; Classification" display_value="Grievance Description &amp; Classification" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">395da956bd4913107f44430a2123513d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 10:10:19</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>category</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 10:10:19</sys_created_on>
+            <sys_id>de5de956bd4913107f44430a212351ff</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Grievance Description &amp; Classification" display_value="Grievance Description &amp; Classification" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">395da956bd4913107f44430a2123513d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 10:10:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>preferred_language</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 10:10:19</sys_created_on>
+            <sys_id>5a5d2d56bd4913107f44430a21235100</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Grievance Description &amp; Classification" display_value="Grievance Description &amp; Classification" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">395da956bd4913107f44430a2123513d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 10:10:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 10:10:19</sys_created_on>
+            <sys_id>d25d2d56bd4913107f44430a21235101</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Grievance Description &amp; Classification" display_value="Grievance Description &amp; Classification" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">395da956bd4913107f44430a2123513d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 10:10:19</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>department</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 10:10:19</sys_created_on>
+            <sys_id>5e5d2d56bd4913107f44430a21235101</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Grievance Description &amp; Classification" display_value="Grievance Description &amp; Classification" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">395da956bd4913107f44430a2123513d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 10:10:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assigned_officer</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 10:10:20</sys_created_on>
+            <sys_id>d65d2d56bd4913107f44430a21235102</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Grievance Description &amp; Classification" display_value="Grievance Description &amp; Classification" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">395da956bd4913107f44430a2123513d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 10:10:20</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Grievance Description &amp; Classification</caption>
+            <header>false</header>
+            <name>x_snc_civic_grie_0_grievance</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 10:10:17</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>395da956bd4913107f44430a2123513d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_civic_grie_0_grievance</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+            <sys_update_name>sys_ui_section_395da956bd4913107f44430a2123513d</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 10:10:17</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

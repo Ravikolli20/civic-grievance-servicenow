@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_generative_ai_config">
+    <sys_generative_ai_config action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <additional_configurations>{"skill_config_id":"37cc6209188d53107f4415c77f3eb5fe"}</additional_configurations>
+        <ai_suggested>false</ai_suggested>
+        <definition>2fcc6209188d53107f4415c77f3eb5b3</definition>
+        <definition_table>sys_one_extend_capability_definition</definition_table>
+        <documentation/>
+        <max_tokens>500</max_tokens>
+        <min_word_count>-1</min_word_count>
+        <model>llm_generic_small</model>
+        <name>Incident Summarization</name>
+        <parent/>
+        <prompt>You are the AI Triage Engine for a municipal Citizen Grievance Redressal platform in India.
+Analyze the PII-masked citizen complaint below (written in English, Telugu, or Hindi).
+
+Citizen Language Code: {{preferred_language}}
+Complaint Text: {{sanitized_description}}
+
+Classify the issue into one of the four municipal departments and return ONLY a valid JSON object with these exact keys:
+{
+  "department": "strictly one of: water, roads, streetlights, sanitation",
+  "priority": "strictly one of: Low, Medium, High, Critical",
+  "english_summary": "concise 1-sentence English translation/summary of the civic issue",
+  "reasoning": "1-sentence explanation of why this department and priority were chosen"
+}
+
+Classification &amp; Priority Rules:
+- "water": burst pipes, water leakage, contaminated water, no water supply, open water valves.
+- "roads": potholes, broken roads, damaged footpaths, cave-ins, waterlogging on roads.
+- "streetlights": non-working streetlamps, flickering poles, exposed live street wires, damaged light poles.
+- "sanitation": overflowing garbage bins, uncollected waste, blocked drains/sewage overflow, dead animals, public cleanliness.
+- Set priority to "Critical" or "High" for immediate public safety hazards (live wires, open manholes, major water main bursts, severely flooded roads).
+- Output raw JSON only. Do not include markdown backticks or extra text.</prompt>
+        <prompt_template_role>user</prompt_template_role>
+        <provider_company/>
+        <request_tokens>32018</request_tokens>
+        <show_in_prompt_library>true</show_in_prompt_library>
+        <state>archived</state>
+        <structured_output_enabled>false</structured_output_enabled>
+        <structured_output_schema/>
+        <sys_class_name>sys_generative_ai_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 04:46:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5f768595140113107f44ccbdc0d53cc9</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>2fcc6209188d53107f4415c77f3eb5b3</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name>sys_generative_ai_config_5f768595140113107f44ccbdc0d53cc9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 14:13:43</sys_updated_on>
+        <temperature>0.2</temperature>
+        <thinking_tokens>0</thinking_tokens>
+        <version>2</version>
+    </sys_generative_ai_config>
+</record_update>

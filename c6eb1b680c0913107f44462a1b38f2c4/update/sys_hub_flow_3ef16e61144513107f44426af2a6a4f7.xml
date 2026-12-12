@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=2607000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Runs on a 15-minute schedule to identify open civic grievances that have breached their Citizen Charter SLA deadline and automatically escalates each overdue ticket to the next department supervisor tier (L1 → L2 → L3) with elevated priority and a 12-hour SLA extension.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>civic_grievance__sla_breach_escalation</internal_name>
+        <label_cache>[{"name":"undefined","label":" - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance","usedInstances":{},"attributes":{}},{"name":"Repeat_1.run_start_date_time","label":"Trigger - Repeat ➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","choices":[{"order":0.0}],"usedInstances":{"44ce74d1-34cb-4963-ab10-e99a359ed5ca":[null,"conditions"]},"attributes":{"test_input_hidden":"true"}},{"name":"44ce74d1-34cb-4963-ab10-e99a359ed5ca.Records","label":"1 - Look Up Records➛Grievance Records","reference":"x_snc_civic_grie_0_grievance","reference_display":"Grievance","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ae2f3963-6689-4582-98a5-f27dfef25bfe.item.sys_id","label":"2➛Grievance Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_snc_civic_grie_0_grievance","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{"10eeb106-c416-42ce-bb29-ab4cccc9a73f":["grievance_id"]}}]</label_cache>
+        <master_snapshot>dfeb62e5148513107f44426af2a6a433</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Civic Grievance - SLA Breach Escalation.</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>a3eb62e5148513107f44426af2a6a457</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:04:49</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3ef16e61144513107f44426af2a6a4f7</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name>Civic Grievance - SLA Breach Escalation.</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name>sys_hub_flow_3ef16e61144513107f44426af2a6a4f7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:48:17</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>f3eb62e5148513107f44426af2a6a4da</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=3ef16e61144513107f44426af2a6a4f7"/>
+    <sys_variable_value action="delete_multiple" query="document_key=3ef16e61144513107f44426af2a6a4f7"/>
+    <sys_flow_timer_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <day_of_month>1</day_of_month>
+        <day_of_week/>
+        <name/>
+        <published_version/>
+        <run_period>1970-01-01 00:15:00</run_period>
+        <run_start>2026-12-09 06:48:17</run_start>
+        <sys_class_name>sys_flow_timer_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:48:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a3eb62e5148513107f44426af2a6a457</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:48:17</sys_updated_on>
+        <time/>
+        <timer_type>1</timer_type>
+        <trigger_definition display_value="Repeat">f63f0d94c32222002841b63b12d3aeed</trigger_definition>
+    </sys_flow_timer_trigger>
+    <sys_flow_trigger_auto_script action="delete_multiple" query="name=Trigger:a3eb62e5148513107f44426af2a6a457^sys_idNOT INebeb62e5148513107f44426af2a6a457"/>
+    <sys_flow_trigger_auto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time/>
+        <max_drift/>
+        <name>Trigger:a3eb62e5148513107f44426af2a6a457</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek/>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month/>
+        <run_period>1970-01-01 00:15:00</run_period>
+        <run_start>2026-12-09 07:03:17</run_start>
+        <run_time/>
+        <run_type>periodically</run_type>
+        <run_weekinmonth/>
+        <script><![CDATA[sn_flow_trigger.FlowTriggerAPI.fireTimerTrigger('a3eb62e5148513107f44426af2a6a457');]]></script>
+        <sys_class_name>sys_flow_trigger_auto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:48:17</sys_created_on>
+        <sys_id>ebeb62e5148513107f44426af2a6a457</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:48:17</sys_updated_on>
+        <time_zone/>
+        <trigger display_value="">a3eb62e5148513107f44426af2a6a457</trigger>
+        <upgrade_safe>true</upgrade_safe>
+    </sys_flow_trigger_auto_script>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=3ef16e61144513107f44426af2a6a4f7"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=3ef16e61144513107f44426af2a6a4f7"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=3ef16e61144513107f44426af2a6a4f7^sys_idNOT IN3ef166a1144513107f44426af2a6a44e"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>3ef16e61144513107f44426af2a6a4f7</id>
+        <name>Civic Grievance - SLA Breach Escalation.</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:04:49</sys_created_on>
+        <sys_id>3ef166a1144513107f44426af2a6a44e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:04:49</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=3ef166a1144513107f44426af2a6a44e"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=3ef16e61144513107f44426af2a6a4f7"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=3ef16e61144513107f44426af2a6a4f7"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3ef16e61144513107f44426af2a6a4f7"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=3ef16e61144513107f44426af2a6a4f7^sys_idNOT INde02a6a1144513107f44426af2a6a441"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Civic Grievance - SLA Breach Escalation.">3ef16e61144513107f44426af2a6a4f7</flow>
+        <generation_source/>
+        <name>Repeat</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:05:04</sys_created_on>
+        <sys_id>de02a6a1144513107f44426af2a6a441</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:48:16</sys_updated_on>
+        <trigger_definition display_value="Repeat">f63f0d94c32222002841b63b12d3aeed</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/3VSy07kMBD8lZXPs5Ezj2XJbSU0Egd2JEBcEIo6cWfGUvuxjjOQRfPvtDNJQCCiXFzdrq4q9+OrIKiQRCFu0SNEsRDaRgwW6L73yPietMJSdQGidpbrBqyC6EIvihg6XIgmOHOPxhNEvtAAtQy6oDCIIpdyIY5AHd717bViPmawYBJzmCYOdQbyywv5U+b8/5CyyDeFlFxVumXq/mFsYqQ+aFIBrSgenxbCQ2C+mKa9fipFtlBOBq/eLegkJK83zVpdruvVkj8pl7/XefVrVeVLtQKsVtz3JZvPyuM3GX10jy8RrUI1R/MlwICgdpb6uePAb3C2auCl1f9xpArYIJurxxzmYzlmNMXjdI07P2gZkAgVTdk56oz9e/aR0sUGOoof0u1a5mODrDmpGCU1dwf3fDsN3Go7GByL5Gqg+QQxBl11Edv0IkhomKg04L22+9IHd9TDZdZisiG6rCH3zENbvbcZ1El4xhFBtmX8aoAfIOjk4oZp+PJpcF/+69Lcs49RcXk2fZoXZ6uRxsVr66B9/MMDjtOmnp7eAPsKN5wEAwAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>repeat</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=3ef16e61144513107f44426af2a6a4f7^sys_idNOT IN34e3ae65144513107f44426af2a6a4ca,fac4aae5144513107f44426af2a6a42c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Civic Grievance - SLA Breach Escalation.">3ef16e61144513107f44426af2a6a4f7</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:13:09</sys_created_on>
+        <sys_id>34e3ae65144513107f44426af2a6a4ca</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 07:03:20</sys_updated_on>
+        <ui_id>44ce74d1-34cb-4963-ab10-e99a359ed5ca</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VXXW/aMBT9KyjPEXIG/RhvE12nSm2ZWlRp6jrLsR1qzTiZ7UAp4r/v2vmAQdqVLZU67QnlXtv3+NxzbHO7DAQLBgFK+giR6OD4CKFeD6HDwx4lURz3DmmM4oP3QRgoMuUw0qTaYrvIOIRmROZ1jBgKISZMJsnipsyQjk07jxCn90IyzVUwuL0Lg4xoWM1yHQyWW6mXwpEk5hKGXkPtzrjA0wDR/wygRipo9X1eTh1WwVQzB6UXBvzBcsU4YEiINDwMpkQxYlO9qCOaEzZSch24F8rCaoEb/GDEI9TrvXPjEg67orzI1Z+4pKgIJyfEkmurc2pzXQ4twBrgY1lvsyaygfMSPlqF6/GPbjzZHs/45oRoBXwznpBc2uGf1Yz2rfnO1Sw2OMqsSKHrQc/1hcSy2n4q86m6LHoZ1AhvGsRWZE6e0FxugGyeuYa6DpXtSq7v0/lV1Y1ToTyuMilTSmT9RazVIs6t42UZJAwngkuGhZJCuUrQNicfLvkUKuApyTKhJjjT6Uz4VWEv0+5Ewkc3kenccSEmqkuo23kXhEW6pxA/8eEbooVj4QKWgcmhK3gPU8t62FAtMovngk24XVevRrHUzon83pQvFYerRvntBaswMAszlMSYNdkgU/wjdxwU1JfsYd8oP8Wj+AA7mPGSKKcBb1t69KxtD7YsWjR6Qy+758feJ8cLIFQsjJwiO/HiKVTl0VH03I/49fg4dYnOZZGo5N3aEXKM2jlCmiy+a8G9HLhrLSe1v3DWKxqoybH7C7/g5jfq7z97aR1Ga51Bk7HmBig1G+qPEEK7DojCIryfDV6ApbLBBXnoXNVgGhGWTgCR8okndtMGZ3W09EC/NQ/0364HqmY13kBVz1q+gF7HJu1fA8fPv97QWmY0VUw4jJs+MJZYfjkad84uQZepnHEWDmVqOPtmJMEs52fXkP548Xn8pYp8zaEUXS6vACmxOOrqXGFYyL0/YDVsxZSvVrvuetVa+1n2BaxVlh1u0tZEZfXq3Y6dNy1QPeVatC16u8b9Ry6vV7qjnhdZP17rqVhu7coHbBTFVMwExRMtOEb+Z0aU/wu15atPG6k2beARVjYYlxC3EJfi959N7zY/bevdhv7Pd9vbvJEAkJCgEFy00KS59lTOMJW58QlNlCnWavH+uvsJdHkbGA4RAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=34e3ae65144513107f44426af2a6a4ca"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Escalate Overdue Grievance">a9712661144513107f44426af2a6a4c4</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>a9712661144513107f44426af2a6a4c4</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Civic Grievance - SLA Breach Escalation.">3ef16e61144513107f44426af2a6a4f7</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>ae2f3963-6689-4582-98a5-f27dfef25bfe</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:17:07</sys_created_on>
+        <sys_id>fac4aae5144513107f44426af2a6a42c</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 07:03:20</sys_updated_on>
+        <ui_id>10eeb106-c416-42ce-bb29-ab4cccc9a73f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6VSYWvbMBD9K0OfbWM7tqPm22joKGwrrFu/lGLO0ikRyLIry2mzkP++U+yko2Mw2Md7unf33js9HpiWbMWgXGZ5VWVZUZTZIkuXqiiKvAKVQwWF4CxiFlqkzo3TuAMrsCZixHZgxgAfDoC5WlxVi7iq+FVclDyPrziUscqXUqHKy0Zhoj22ybAfiHw8El3qoTewf/i/KWKrjXRo2erxKWI9OJLq0bHV4d3Tv3o10KCh1k9nsx9u13+NwO/7gA7eabuZ68/zgPsz2DkZBGURw1ePViIpUWAGjFgLVoLv3P6COAR5Z80bsNXW0zQWml8H/ZP28TRNQ6dCcidwer2U9RzsBKs1eCApo/Cjm1vFttMChykXiQpG469/x6aGu97rzk4UD405szsztvbrlAe7DDjfkZBxIBHYB6tB+2xE3W+7l29nlTfanlKZH00nwFwq8JRdM/qg58BG/f1dzBPyR9BosKWNdQt9T0jdu26nT1tIdJtsDBWJMt0LqRv0xiYggsOETgDJDeHrE/wATge7X2gMkcO6H1Y/j3gbvtAylVKkOY8h5TwueMXjhhcyLpdCpU26WGRcsWPE6I9eGxiGt6DoQvXzGGxOsc0B1VPGgSKc7v1HErXDOYvj0y8fCWFmpwMAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=fac4aae5144513107f44426af2a6a42c"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=3ef16e61144513107f44426af2a6a4f7"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=3ef16e61144513107f44426af2a6a4f7^sys_idNOT IN1a74eea5144513107f44426af2a6a425"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">5e74eea5144513107f44426af2a6a424</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Civic Grievance - SLA Breach Escalation.">3ef16e61144513107f44426af2a6a4f7</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:15:43</sys_created_on>
+        <sys_id>1a74eea5144513107f44426af2a6a425</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:48:16</sys_updated_on>
+        <ui_id>ae2f3963-6689-4582-98a5-f27dfef25bfe</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51STW/bMAz9Lzonhr+azbkVGAr0sBXoil6GwqAlOhEmS5okJ/UM//dRsZINPe5k85F8fE/kzMwY7Bj8i7n3Xh402/942zCpI0b/M9MwINszGXDwbMNOoMYYz3Ndc/xUi2Jb1bzb1s2u2kJX5FtsGqjuGhR3HLJn5MYJvyzUKqS3CqbX/2fgR6mEwyTSgiNtAR3bzx9SYbLYKuhQ0aDEQP1SUFg0om+KvOFVuavKPC8/10W3q7qiFBWg2FHdtfMxmf7wBpGdQnfjpU9UUeYbhu8BtUAa1IPyuGEDaAHBuIntgxsJcAjiSavpVnGUOhAdi7XvXv4m7iLPY2GP5IjjmryFbXrIFeZHIzk+2SCNXpEAnUo93Khx0N9W+XEF2MOownUFhIye+NBGzVFFktR/P5rz83Xgg9QXfympDAd1iyAEJ7sxoI9rQIUDEbUDWCv1obXOnOSlmbQM2UFRkPXKnGloPLcMeBSe0RNB9kD4lwv8Ck5GF1+JhpqXi/v21xjnrj6S4nY1TQWeO2nDPdGdMIlb3uK9rkx+PQyBXHoa+BKxx+uVx8RES5b8X+hs3M8o9S+2/AGQNROLLwMAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=3ef16e61144513107f44426af2a6a4f7"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=3ef16e61144513107f44426af2a6a4f7"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_3ef16e61144513107f44426af2a6a4f7"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_3ef16e61144513107f44426af2a6a4f7"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Runs on a 15-minute schedule to identify open civic grievances that have breached their Citizen Charter SLA deadline and automatically escalates each overdue ticket to the next department supervisor tier (L1 → L2 → L3) with elevated priority and a 12-hour SLA extension.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>civic_grievance__sla_breach_escalation</internal_name>
+        <label_cache>[{"name":"undefined","label":" - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance - Escalate Overdue Grievance","usedInstances":{},"attributes":{}},{"name":"Repeat_1.run_start_date_time","label":"Trigger - Repeat ➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","choices":[{"order":0.0}],"usedInstances":{"44ce74d1-34cb-4963-ab10-e99a359ed5ca":[null,"conditions"]},"attributes":{"test_input_hidden":"true"}},{"name":"44ce74d1-34cb-4963-ab10-e99a359ed5ca.Records","label":"1 - Look Up Records➛Grievance Records","reference":"x_snc_civic_grie_0_grievance","reference_display":"Grievance","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ae2f3963-6689-4582-98a5-f27dfef25bfe.item.sys_id","label":"2➛Grievance Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_snc_civic_grie_0_grievance","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{"10eeb106-c416-42ce-bb29-ab4cccc9a73f":["grievance_id"]}}]</label_cache>
+        <master>true</master>
+        <name>Civic Grievance - SLA Breach Escalation.</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Civic Grievance - SLA Breach Escalation.">3ef16e61144513107f44426af2a6a4f7</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:48:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dfeb62e5148513107f44426af2a6a433</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:48:17</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=dfeb62e5148513107f44426af2a6a433"/>
+    <sys_variable_value action="delete_multiple" query="document_key=dfeb62e5148513107f44426af2a6a433"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=dfeb62e5148513107f44426af2a6a433"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=dfeb62e5148513107f44426af2a6a433^sys_idNOT IN5feb62e5148513107f44426af2a6a434"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>dfeb62e5148513107f44426af2a6a433</id>
+        <name>Civic Grievance - SLA Breach Escalation.</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:48:17</sys_created_on>
+        <sys_id>5feb62e5148513107f44426af2a6a434</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:48:17</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=5feb62e5148513107f44426af2a6a434"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=dfeb62e5148513107f44426af2a6a433"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=dfeb62e5148513107f44426af2a6a433"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=dfeb62e5148513107f44426af2a6a433"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=dfeb62e5148513107f44426af2a6a433^sys_idNOT IN53eb62e5148513107f44426af2a6a442"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Civic Grievance - SLA Breach Escalation.">dfeb62e5148513107f44426af2a6a433</flow>
+        <generation_source/>
+        <name>Repeat</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:48:17</sys_created_on>
+        <sys_id>53eb62e5148513107f44426af2a6a442</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:48:17</sys_updated_on>
+        <trigger_definition display_value="Repeat">f63f0d94c32222002841b63b12d3aeed</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/3VSy07kMBD8lZXPs5Ezj2XJbSU0Egd2JEBcEIo6cWfGUvuxjjOQRfPvtDNJQCCiXFzdrq4q9+OrIKiQRCFu0SNEsRDaRgwW6L73yPietMJSdQGidpbrBqyC6EIvihg6XIgmOHOPxhNEvtAAtQy6oDCIIpdyIY5AHd717bViPmawYBJzmCYOdQbyywv5U+b8/5CyyDeFlFxVumXq/mFsYqQ+aFIBrSgenxbCQ2C+mKa9fipFtlBOBq/eLegkJK83zVpdruvVkj8pl7/XefVrVeVLtQKsVtz3JZvPyuM3GX10jy8RrUI1R/MlwICgdpb6uePAb3C2auCl1f9xpArYIJurxxzmYzlmNMXjdI07P2gZkAgVTdk56oz9e/aR0sUGOoof0u1a5mODrDmpGCU1dwf3fDsN3Go7GByL5Gqg+QQxBl11Edv0IkhomKg04L22+9IHd9TDZdZisiG6rCH3zENbvbcZ1El4xhFBtmX8aoAfIOjk4oZp+PJpcF/+69Lcs49RcXk2fZoXZ6uRxsVr66B9/MMDjtOmnp7eAPsKN5wEAwAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>repeat</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=dfeb62e5148513107f44426af2a6a433^sys_idNOT INd3eb62e5148513107f44426af2a6a440,53eb62e5148513107f44426af2a6a441"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Civic Grievance - SLA Breach Escalation.">dfeb62e5148513107f44426af2a6a433</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:48:17</sys_created_on>
+        <sys_id>d3eb62e5148513107f44426af2a6a440</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:48:17</sys_updated_on>
+        <ui_id>44ce74d1-34cb-4963-ab10-e99a359ed5ca</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VXXW/aMBT9KyjPEXIG/RhvE12nSm2ZWlRp6jrLsR1qzTiZ7UAp4r/v2vmAQdqVLZU67QnlXtv3+NxzbHO7DAQLBgFK+giR6OD4CKFeD6HDwx4lURz3DmmM4oP3QRgoMuUw0qTaYrvIOIRmROZ1jBgKISZMJsnipsyQjk07jxCn90IyzVUwuL0Lg4xoWM1yHQyWW6mXwpEk5hKGXkPtzrjA0wDR/wygRipo9X1eTh1WwVQzB6UXBvzBcsU4YEiINDwMpkQxYlO9qCOaEzZSch24F8rCaoEb/GDEI9TrvXPjEg67orzI1Z+4pKgIJyfEkmurc2pzXQ4twBrgY1lvsyaygfMSPlqF6/GPbjzZHs/45oRoBXwznpBc2uGf1Yz2rfnO1Sw2OMqsSKHrQc/1hcSy2n4q86m6LHoZ1AhvGsRWZE6e0FxugGyeuYa6DpXtSq7v0/lV1Y1ToTyuMilTSmT9RazVIs6t42UZJAwngkuGhZJCuUrQNicfLvkUKuApyTKhJjjT6Uz4VWEv0+5Ewkc3kenccSEmqkuo23kXhEW6pxA/8eEbooVj4QKWgcmhK3gPU8t62FAtMovngk24XVevRrHUzon83pQvFYerRvntBaswMAszlMSYNdkgU/wjdxwU1JfsYd8oP8Wj+AA7mPGSKKcBb1t69KxtD7YsWjR6Qy+758feJ8cLIFQsjJwiO/HiKVTl0VH03I/49fg4dYnOZZGo5N3aEXKM2jlCmiy+a8G9HLhrLSe1v3DWKxqoybH7C7/g5jfq7z97aR1Ga51Bk7HmBig1G+qPEEK7DojCIryfDV6ApbLBBXnoXNVgGhGWTgCR8okndtMGZ3W09EC/NQ/0364HqmY13kBVz1q+gF7HJu1fA8fPv97QWmY0VUw4jJs+MJZYfjkad84uQZepnHEWDmVqOPtmJMEs52fXkP548Xn8pYp8zaEUXS6vACmxOOrqXGFYyL0/YDVsxZSvVrvuetVa+1n2BaxVlh1u0tZEZfXq3Y6dNy1QPeVatC16u8b9Ry6vV7qjnhdZP17rqVhu7coHbBTFVMwExRMtOEb+Z0aU/wu15atPG6k2beARVjYYlxC3EJfi959N7zY/bevdhv7Pd9vbvJEAkJCgEFy00KS59lTOMJW58QlNlCnWavH+uvsJdHkbGA4RAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d3eb62e5148513107f44426af2a6a440"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Escalate Overdue Grievance">a9712661144513107f44426af2a6a4c4</action_type>
+        <action_type_parent display_value="Escalate Overdue Grievance">ae702aad140513107f44426af2a6a475</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>a9712661144513107f44426af2a6a4c4</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Civic Grievance - SLA Breach Escalation.">dfeb62e5148513107f44426af2a6a433</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>ae2f3963-6689-4582-98a5-f27dfef25bfe</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:48:17</sys_created_on>
+        <sys_id>53eb62e5148513107f44426af2a6a441</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:48:17</sys_updated_on>
+        <ui_id>10eeb106-c416-42ce-bb29-ab4cccc9a73f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6VSYWvbMBD9K0OfbWM7tqPm22joKGwrrFu/lGLO0ikRyLIry2mzkP++U+yko2Mw2Md7unf33js9HpiWbMWgXGZ5VWVZUZTZIkuXqiiKvAKVQwWF4CxiFlqkzo3TuAMrsCZixHZgxgAfDoC5WlxVi7iq+FVclDyPrziUscqXUqHKy0Zhoj22ybAfiHw8El3qoTewf/i/KWKrjXRo2erxKWI9OJLq0bHV4d3Tv3o10KCh1k9nsx9u13+NwO/7gA7eabuZ68/zgPsz2DkZBGURw1ePViIpUWAGjFgLVoLv3P6COAR5Z80bsNXW0zQWml8H/ZP28TRNQ6dCcidwer2U9RzsBKs1eCApo/Cjm1vFttMChykXiQpG469/x6aGu97rzk4UD405szsztvbrlAe7DDjfkZBxIBHYB6tB+2xE3W+7l29nlTfanlKZH00nwFwq8JRdM/qg58BG/f1dzBPyR9BosKWNdQt9T0jdu26nT1tIdJtsDBWJMt0LqRv0xiYggsOETgDJDeHrE/wATge7X2gMkcO6H1Y/j3gbvtAylVKkOY8h5TwueMXjhhcyLpdCpU26WGRcsWPE6I9eGxiGt6DoQvXzGGxOsc0B1VPGgSKc7v1HErXDOYvj0y8fCWFmpwMAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=53eb62e5148513107f44426af2a6a441"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=dfeb62e5148513107f44426af2a6a433"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=dfeb62e5148513107f44426af2a6a433^sys_idNOT IN1beb62e5148513107f44426af2a6a43e"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">5e74eea5144513107f44426af2a6a424</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Civic Grievance - SLA Breach Escalation.">dfeb62e5148513107f44426af2a6a433</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:48:17</sys_created_on>
+        <sys_id>1beb62e5148513107f44426af2a6a43e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:48:17</sys_updated_on>
+        <ui_id>ae2f3963-6689-4582-98a5-f27dfef25bfe</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51TXW+jMBD8L34miK+mR96qVpUq3bVSWvXlVEWLvSTWGZuzTVIO8d9vHQit+tgn2PHu7MxgBmY633bevZgb5+Res83vt4hJHTB6H5iGBtmGSY+NYxE7gupCPQxFwfG6EOkqL3i1Ksp1voIqTVZYlpBflSiuOMRb5MYKN440KqRrFfSv32fgB6mExVlkC5a0ebRsM3w5koIWpKWoyzQpeZ6t8yxJsh9FWq3zKs1EDijWRKigQkWtD7O7L2Z934bSThJm4Oc8s11QegQRWRIxfPeoBdL6GpTDiDWgBXhje7bxtiPAIognrfql4yC1JzoWet+d/Ecb0yQJjTWSIY7T4VLu5hwnuL4DD89EzX1n51Z+MJKjm6IQWEOn/O1nbGp4ar00ehrxUKnLtFFdox+nJNhCcPlshHSORGAbjAbps4/6+WBO24vKe6nPocyHynBQSwXeW1l1PugZGCpsiGjXQNtKvd+11hzleZi0NPFeURHXypxoabiiMfAgPKZcIb4n/O4Mv4KVwcUvoqHhMWKud7cKnPvwQiHu/nZByeRs9rCbYggj3MrW39CCI85yx7dw6yfuJVMuHUl4CdjD5V8JBz3dIMk/Qydj/wTxH9j4HxvxYqx1AwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=dfeb62e5148513107f44426af2a6a433"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=dfeb62e5148513107f44426af2a6a433"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_dfeb62e5148513107f44426af2a6a433"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_dfeb62e5148513107f44426af2a6a433"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>3ef16e61144513107f44426af2a6a4f7</sys_id>
+        <latest_snapshot>dfeb62e5148513107f44426af2a6a433</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch3-hotfix1-06-18-2026_06-19-2026_0938.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=3ef16e61144513107f44426af2a6a4f7^sys_idNOT IN2feb62e5148513107f44426af2a6a459"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"2feb62e5148513107f44426af2a6a459","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>3ef16e61144513107f44426af2a6a4f7</plan_id>
+        <snapshot>7f5feead148513107f44426af2a6a488</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:48:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2feb62e5148513107f44426af2a6a459</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:48:17</sys_updated_on>
+        <trigger display_value="">a3eb62e5148513107f44426af2a6a457</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=3ef16e61144513107f44426af2a6a4f7"/>
+</record_update>

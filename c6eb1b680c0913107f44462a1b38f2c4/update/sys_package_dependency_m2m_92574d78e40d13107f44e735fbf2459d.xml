@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="System Import Sets" source="com.glide.system_import_set">ef63aeb3292103107f44f3a98c182456</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-06 15:33:25</sys_created_on>
+        <sys_id>92574d78e40d13107f44e735fbf2459d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-06 15:33:25</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

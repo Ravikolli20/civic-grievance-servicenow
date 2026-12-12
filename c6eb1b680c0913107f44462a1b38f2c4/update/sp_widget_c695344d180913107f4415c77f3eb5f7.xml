@@ -1,0 +1,999 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller = function($scope, $http) {
+    var c = this;
+
+    c.reportedBy = '';
+    c.description = '';
+    c.preferredLanguage = 'en';
+    c.latitude = '';
+    c.longitude = '';
+    c.locationMessage = '';
+    c.submitMessage = '';
+    c.submitSuccess = false;
+    c.submittedNumber = '';
+    c.submitting = false;
+    c.selectedFile = null;
+
+    // Trigger hidden file input
+    c.triggerFileUpload = function() {
+        var fileInput = document.getElementById('issuePhotoInput');
+        if (fileInput) {
+            fileInput.value = '';
+            fileInput.click();
+        }
+    };
+
+    // Store selected file in memory until submit
+    c.onFileSelected = function(inputElement) {
+        if (!inputElement.files || !inputElement.files.length) {
+            return;
+        }
+
+        var file = inputElement.files[0];
+        if (file.size > 10 * 1024 * 1024) {
+            $scope.$apply(function() {
+                c.submitSuccess = false;
+                c.submitMessage = 'File size exceeds 10 MB limit.';
+            });
+            return;
+        }
+
+        $scope.$apply(function() {
+            c.selectedFile = file;
+            c.submitMessage = '';
+        });
+    };
+
+    c.removeSelectedFile = function() {
+        c.selectedFile = null;
+    };
+
+    // GPS location capture
+    c.getLocation = function() {
+        if (!navigator.geolocation) {
+            c.locationMessage = 'GPS is not supported.';
+            return;
+        }
+
+        c.locationMessage = 'Detecting your location...';
+
+        navigator.geolocation.getCurrentPosition(
+            function(position) {
+                $scope.$apply(function() {
+                    c.latitude = position.coords.latitude;
+                    c.longitude = position.coords.longitude;
+                    c.locationMessage = 'Location captured successfully!';
+                });
+            },
+            function() {
+                $scope.$apply(function() {
+                    c.locationMessage = 'Unable to detect location. Please try again.';
+                });
+            }
+        );
+    };
+
+    // Upload attachment to the newly created grievance sys_id
+    c.uploadAttachment = function(sysId, file) {
+        var url = '/api/now/attachment/file?table_name=x_snc_civic_grie_0_grievance' +
+                  '&table_sys_id=' + sysId +
+                  '&file_name=' + encodeURIComponent(file.name);
+
+        return $http.post(url, file, {
+            transformRequest: angular.identity,
+            headers: {
+                'Content-Type': file.type || 'application/octet-stream',
+                'X-UserToken': window.g_ck
+            }
+        });
+    };
+
+    // Reset form fields after successful submission
+    c.resetForm = function() {
+        c.reportedBy = '';
+        c.description = '';
+        c.preferredLanguage = 'en';
+        c.latitude = '';
+        c.longitude = '';
+        c.locationMessage = '';
+        c.selectedFile = null;
+    };
+	//save the number in seesion
+	c.saveForTracking = function(num) {
+    if (num && window.sessionStorage) {
+    window.sessionStorage.setItem('civic_track_number', num);
+  }
+};
+
+    // Submit grievance (creates 1 record + attaches photo if selected)
+    c.submitGrievance = function() {
+        if (!c.reportedBy || !c.reportedBy.trim()) {
+            c.submitSuccess = false;
+            c.submittedNumber = '';
+            c.submitMessage = 'Please enter your full name.';
+            return;
+        }
+
+        if (!c.description || !c.description.trim()) {
+            c.submitSuccess = false;
+            c.submittedNumber = '';
+            c.submitMessage = 'Please enter your complaint description.';
+            return;
+        }
+
+        if (c.submitting) {
+            return;
+        }
+
+        c.submitting = true;
+        c.submitSuccess = false;
+        c.submittedNumber = '';
+        c.submitMessage = 'Submitting your grievance...';
+
+        c.server.get({
+            action: 'submit',
+            reportedBy: c.reportedBy,
+            description: c.description,
+            preferredLanguage: c.preferredLanguage,
+            latitude: c.latitude,
+            longitude: c.longitude
+        }).then(function(response) {
+            var result = response.data;
+
+            if (!result || !result.success) {
+                c.submitting = false;
+                c.submitSuccess = false;
+                c.submitMessage = (result && result.message) || 'Submission failed.';
+                return;
+            }
+
+            c.submitSuccess = true;
+            c.submittedNumber = result.number;
+            var successText = result.message + ' Grievance Number: ' + result.number;
+
+            // If user selected a photo, attach it to the newly created record
+            if (c.selectedFile) {
+                c.submitMessage = 'Grievance created. Uploading photo...';
+                c.uploadAttachment(result.sys_id, c.selectedFile).then(function() {
+                    c.submitting = false;
+                    c.submitMessage = successText + ' (Photo attached)';
+                    c.resetForm();
+                }, function() {
+                    c.submitting = false;
+                    c.submitMessage = successText + ' (Note: Photo upload failed due to permissions)';
+                    c.resetForm();
+                });
+            } else {
+                c.submitting = false;
+                c.submitMessage = successText;
+                c.resetForm();
+            }
+        }, function() {
+            c.submitting = false;
+            c.submitSuccess = false;
+            c.submitMessage = 'Submission failed. Please try again.';
+        });
+    };
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.civic-grievance-wrapper {&#13;
+  padding: 24px 16px;&#13;
+}&#13;
+&#13;
+.civic-grievance-container {&#13;
+  position: relative;&#13;
+  max-width: 780px;&#13;
+  margin: 0 auto;&#13;
+  padding: 36px 40px;&#13;
+  background: #ffffff;&#13;
+  border-radius: 16px;&#13;
+  border: 1px solid #e2e8f0;&#13;
+  box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.07), 0 4px 10px -2px rgba(15, 23, 42, 0.03);&#13;
+  overflow: hidden;&#13;
+}&#13;
+&#13;
+.civic-accent-bar {&#13;
+  position: absolute;&#13;
+  top: 0;&#13;
+  left: 0;&#13;
+  right: 0;&#13;
+  height: 5px;&#13;
+  background: linear-gradient(90deg, #17365d 0%, #2563eb 100%);&#13;
+}&#13;
+&#13;
+/* Header */&#13;
+.civic-grievance-header {&#13;
+  margin-bottom: 20px;&#13;
+  padding-bottom: 18px;&#13;
+  border-bottom: 1px solid #f1f5f9;&#13;
+}&#13;
+&#13;
+.civic-badge {&#13;
+  display: inline-flex;&#13;
+  align-items: center;&#13;
+  gap: 6px;&#13;
+  background: #eff6ff;&#13;
+  color: #1d4ed8;&#13;
+  font-size: 12px;&#13;
+  font-weight: 600;&#13;
+  padding: 4px 12px;&#13;
+  border-radius: 999px;&#13;
+  margin-bottom: 10px;&#13;
+  letter-spacing: 0.3px;&#13;
+}&#13;
+&#13;
+.civic-grievance-header h2 {&#13;
+  color: #0f172a;&#13;
+  font-size: 26px;&#13;
+  font-weight: 700;&#13;
+  margin: 0 0 6px 0;&#13;
+  letter-spacing: -0.4px;&#13;
+}&#13;
+&#13;
+.civic-grievance-header p {&#13;
+  color: #64748b;&#13;
+  font-size: 14px;&#13;
+  margin: 0;&#13;
+  line-height: 1.5;&#13;
+}&#13;
+&#13;
+/* Top Privacy &amp; SLA Notice */&#13;
+.civic-top-notice {&#13;
+  display: flex;&#13;
+  align-items: flex-start;&#13;
+  gap: 10px;&#13;
+  background: #f0f9ff;&#13;
+  border: 1px solid #bae6fd;&#13;
+  border-left: 4px solid #0284c7;&#13;
+  border-radius: 8px;&#13;
+  padding: 11px 14px;&#13;
+  margin-bottom: 24px;&#13;
+  font-size: 12.5px;&#13;
+  line-height: 1.45;&#13;
+  color: #0c4a6e;&#13;
+}&#13;
+&#13;
+.civic-top-notice i {&#13;
+  font-size: 16px;&#13;
+  color: #0284c7;&#13;
+  margin-top: 2px;&#13;
+  flex-shrink: 0;&#13;
+}&#13;
+&#13;
+/* Form Elements */&#13;
+.civic-grievance-container .form-group {&#13;
+  margin-bottom: 24px;&#13;
+}&#13;
+&#13;
+.label-row {&#13;
+  display: flex;&#13;
+  justify-content: space-between;&#13;
+  align-items: baseline;&#13;
+  margin-bottom: 8px;&#13;
+}&#13;
+&#13;
+.civic-grievance-container label {&#13;
+  color: #1e293b;&#13;
+  font-size: 14px;&#13;
+  font-weight: 600;&#13;
+  margin-bottom: 8px;&#13;
+  display: inline-block;&#13;
+}&#13;
+&#13;
+.label-row label {&#13;
+  margin-bottom: 0;&#13;
+}&#13;
+&#13;
+.required-star {&#13;
+  color: #dc2626;&#13;
+}&#13;
+&#13;
+.char-counter {&#13;
+  font-size: 12px;&#13;
+  color: #94a3b8;&#13;
+  font-variant-numeric: tabular-nums;&#13;
+}&#13;
+&#13;
+/* Text Input with Leading Icon */&#13;
+.input-icon-wrapper {&#13;
+  position: relative;&#13;
+}&#13;
+&#13;
+.input-icon {&#13;
+  position: absolute;&#13;
+  left: 14px;&#13;
+  top: 50%;&#13;
+  transform: translateY(-50%);&#13;
+  color: #64748b;&#13;
+  font-size: 15px;&#13;
+  pointer-events: none;&#13;
+}&#13;
+&#13;
+.civic-input {&#13;
+  width: 100%;&#13;
+  height: 44px;&#13;
+  padding: 10px 14px 10px 40px;&#13;
+  border: 1.5px solid #cbd5e1;&#13;
+  border-radius: 10px;&#13;
+  font-size: 14px;&#13;
+  color: #0f172a;&#13;
+  background-color: #f8fafc;&#13;
+  transition: all 0.2s ease;&#13;
+  box-shadow: none;&#13;
+}&#13;
+&#13;
+.civic-input:focus {&#13;
+  background-color: #ffffff;&#13;
+  border-color: #2563eb;&#13;
+  outline: none;&#13;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);&#13;
+}&#13;
+&#13;
+/* Contextual Field Annotations */&#13;
+.field-annotation {&#13;
+  display: flex;&#13;
+  align-items: flex-start;&#13;
+  gap: 7px;&#13;
+  margin-top: 7px;&#13;
+  padding: 7px 11px;&#13;
+  background: #f8fafc;&#13;
+  border-left: 3px solid #94a3b8;&#13;
+  border-radius: 4px;&#13;
+  font-size: 12px;&#13;
+  line-height: 1.45;&#13;
+  color: #475569;&#13;
+}&#13;
+&#13;
+.field-annotation i {&#13;
+  color: #2563eb;&#13;
+  margin-top: 2px;&#13;
+  flex-shrink: 0;&#13;
+}&#13;
+&#13;
+.civic-textarea {&#13;
+  width: 100%;&#13;
+  border: 1.5px solid #cbd5e1;&#13;
+  border-radius: 10px;&#13;
+  padding: 12px 14px;&#13;
+  font-size: 14px;&#13;
+  line-height: 1.55;&#13;
+  color: #0f172a;&#13;
+  background: #f8fafc;&#13;
+  resize: vertical;&#13;
+  transition: all 0.2s ease;&#13;
+  box-shadow: none;&#13;
+}&#13;
+&#13;
+.civic-textarea:focus {&#13;
+  background: #ffffff;&#13;
+  border-color: #2563eb;&#13;
+  outline: none;&#13;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);&#13;
+}&#13;
+&#13;
+/* Language Dropdown */&#13;
+.select-wrapper {&#13;
+  position: relative;&#13;
+}&#13;
+&#13;
+.select-icon {&#13;
+  position: absolute;&#13;
+  left: 14px;&#13;
+  top: 50%;&#13;
+  transform: translateY(-50%);&#13;
+  color: #64748b;&#13;
+  font-size: 16px;&#13;
+  pointer-events: none;&#13;
+}&#13;
+&#13;
+.civic-select {&#13;
+  width: 100%;&#13;
+  height: 44px;&#13;
+  padding: 10px 14px 10px 40px;&#13;
+  border: 1.5px solid #cbd5e1;&#13;
+  border-radius: 10px;&#13;
+  font-size: 14px;&#13;
+  color: #0f172a;&#13;
+  background-color: #f8fafc;&#13;
+  transition: all 0.2s ease;&#13;
+  box-shadow: none;&#13;
+}&#13;
+&#13;
+.civic-select:focus {&#13;
+  background-color: #ffffff;&#13;
+  border-color: #2563eb;&#13;
+  outline: none;&#13;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);&#13;
+}&#13;
+&#13;
+/* 2-Column Evidence Grid */&#13;
+.evidence-grid {&#13;
+  display: grid;&#13;
+  grid-template-columns: 1fr 1fr;&#13;
+  gap: 18px;&#13;
+  margin-bottom: 28px;&#13;
+}&#13;
+&#13;
+.evidence-card {&#13;
+  background: #f8fafc;&#13;
+  border: 1px solid #e2e8f0;&#13;
+  border-radius: 12px;&#13;
+  padding: 18px;&#13;
+  display: flex;&#13;
+  flex-direction: column;&#13;
+}&#13;
+&#13;
+.evidence-card-header {&#13;
+  display: flex;&#13;
+  align-items: center;&#13;
+  gap: 8px;&#13;
+  font-size: 14px;&#13;
+  font-weight: 700;&#13;
+  color: #1e293b;&#13;
+  margin-bottom: 4px;&#13;
+}&#13;
+&#13;
+.text-primary-accent {&#13;
+  color: #2563eb;&#13;
+}&#13;
+&#13;
+.evidence-hint {&#13;
+  font-size: 12.5px;&#13;
+  color: #64748b;&#13;
+  margin: 0 0 14px 0;&#13;
+  line-height: 1.4;&#13;
+}&#13;
+&#13;
+.card-annotation {&#13;
+  display: flex;&#13;
+  align-items: flex-start;&#13;
+  gap: 6px;&#13;
+  margin-top: auto;&#13;
+  padding-top: 12px;&#13;
+  border-top: 1px dashed #cbd5e1;&#13;
+  font-size: 11.5px;&#13;
+  line-height: 1.4;&#13;
+  color: #64748b;&#13;
+}&#13;
+&#13;
+.card-annotation i {&#13;
+  color: #2563eb;&#13;
+  margin-top: 2px;&#13;
+  flex-shrink: 0;&#13;
+}&#13;
+&#13;
+/* Location Controls &amp; Coordinates */&#13;
+.civic-btn-outline {&#13;
+  background: #ffffff;&#13;
+  border: 1.5px solid #cbd5e1;&#13;
+  color: #17365d;&#13;
+  border-radius: 8px;&#13;
+  padding: 9px 14px;&#13;
+  font-size: 13.5px;&#13;
+  font-weight: 600;&#13;
+  transition: all 0.15s ease;&#13;
+}&#13;
+&#13;
+.civic-btn-outline:hover,&#13;
+.civic-btn-outline:focus {&#13;
+  background: #eff6ff;&#13;
+  border-color: #2563eb;&#13;
+  color: #1d4ed8;&#13;
+}&#13;
+&#13;
+.status-pill {&#13;
+  margin-top: 10px;&#13;
+  padding: 7px 10px;&#13;
+  border-radius: 6px;&#13;
+  font-size: 12px;&#13;
+  line-height: 1.4;&#13;
+}&#13;
+&#13;
+.info-pill {&#13;
+  background: #eff6ff;&#13;
+  color: #1e40af;&#13;
+  border: 1px solid #bfdbfe;&#13;
+}&#13;
+&#13;
+.coords-box {&#13;
+  display: flex;&#13;
+  align-items: center;&#13;
+  justify-content: space-around;&#13;
+  margin-top: 10px;&#13;
+  margin-bottom: 10px;&#13;
+  padding: 8px 10px;&#13;
+  background: #ffffff;&#13;
+  border: 1px solid #cbd5e1;&#13;
+  border-radius: 8px;&#13;
+}&#13;
+&#13;
+.coord-item {&#13;
+  display: flex;&#13;
+  flex-direction: column;&#13;
+  align-items: center;&#13;
+}&#13;
+&#13;
+.coord-label {&#13;
+  font-size: 10px;&#13;
+  font-weight: 700;&#13;
+  color: #94a3b8;&#13;
+  letter-spacing: 0.5px;&#13;
+}&#13;
+&#13;
+.coord-val {&#13;
+  font-size: 12.5px;&#13;
+  font-weight: 600;&#13;
+  color: #0f172a;&#13;
+  font-variant-numeric: tabular-nums;&#13;
+}&#13;
+&#13;
+.coord-divider {&#13;
+  width: 1px;&#13;
+  height: 24px;&#13;
+  background: #e2e8f0;&#13;
+}&#13;
+&#13;
+/* Photo Upload Dropzone */&#13;
+.upload-dropzone {&#13;
+  min-height: 82px;&#13;
+  margin-bottom: 12px;&#13;
+  border: 1.5px dashed #94a3b8;&#13;
+  border-radius: 8px;&#13;
+  background: #ffffff;&#13;
+  display: flex;&#13;
+  flex-direction: column;&#13;
+  align-items: center;&#13;
+  justify-content: center;&#13;
+  gap: 6px;&#13;
+  color: #475569;&#13;
+  font-size: 13px;&#13;
+  font-weight: 600;&#13;
+  cursor: pointer;&#13;
+  transition: all 0.15s ease;&#13;
+}&#13;
+&#13;
+.upload-dropzone i {&#13;
+  font-size: 20px;&#13;
+  color: #2563eb;&#13;
+}&#13;
+&#13;
+.upload-dropzone:hover {&#13;
+  border-color: #2563eb;&#13;
+  background: #eff6ff;&#13;
+  color: #1d4ed8;&#13;
+}&#13;
+&#13;
+.file-preview-card {&#13;
+  display: flex;&#13;
+  align-items: center;&#13;
+  justify-content: space-between;&#13;
+  gap: 8px;&#13;
+  padding: 10px 12px;&#13;
+  margin-bottom: 12px;&#13;
+  background: #ffffff;&#13;
+  border: 1px solid #bfdbfe;&#13;
+  border-radius: 8px;&#13;
+}&#13;
+&#13;
+.file-info {&#13;
+  display: flex;&#13;
+  align-items: center;&#13;
+  gap: 8px;&#13;
+  overflow: hidden;&#13;
+  color: #1e293b;&#13;
+  font-size: 13px;&#13;
+  font-weight: 500;&#13;
+}&#13;
+&#13;
+.file-info i {&#13;
+  color: #2563eb;&#13;
+  flex-shrink: 0;&#13;
+}&#13;
+&#13;
+.file-name {&#13;
+  white-space: nowrap;&#13;
+  overflow: hidden;&#13;
+  text-overflow: ellipsis;&#13;
+}&#13;
+&#13;
+.btn-remove-file {&#13;
+  background: #fee2e2;&#13;
+  color: #dc2626;&#13;
+  border: none;&#13;
+  border-radius: 6px;&#13;
+  width: 26px;&#13;
+  height: 26px;&#13;
+  display: inline-flex;&#13;
+  align-items: center;&#13;
+  justify-content: center;&#13;
+  cursor: pointer;&#13;
+  flex-shrink: 0;&#13;
+  transition: background 0.15s ease;&#13;
+}&#13;
+&#13;
+.btn-remove-file:hover {&#13;
+  background: #fecaca;&#13;
+}&#13;
+&#13;
+/* Submit Button &amp; Feedback */&#13;
+.submit-section {&#13;
+  border-top: 1px solid #f1f5f9;&#13;
+  padding-top: 22px;&#13;
+}&#13;
+&#13;
+.civic-btn-primary {&#13;
+  width: 100%;&#13;
+  background: #17365d;&#13;
+  border: none;&#13;
+  color: #ffffff;&#13;
+  border-radius: 10px;&#13;
+  padding: 13px 20px;&#13;
+  font-size: 15px;&#13;
+  font-weight: 600;&#13;
+  display: inline-flex;&#13;
+  align-items: center;&#13;
+  justify-content: center;&#13;
+  gap: 8px;&#13;
+  transition: all 0.2s ease;&#13;
+  box-shadow: 0 4px 12px rgba(23, 54, 93, 0.18);&#13;
+}&#13;
+&#13;
+.civic-btn-primary:hover:not([disabled]),&#13;
+.civic-btn-primary:focus:not([disabled]) {&#13;
+  background: #1e467a;&#13;
+  color: #ffffff;&#13;
+  transform: translateY(-1px);&#13;
+  box-shadow: 0 6px 16px rgba(23, 54, 93, 0.24);&#13;
+}&#13;
+&#13;
+.civic-btn-primary[disabled] {&#13;
+  opacity: 0.7;&#13;
+  cursor: not-allowed;&#13;
+}&#13;
+&#13;
+.submit-feedback-banner {&#13;
+  margin-top: 14px;&#13;
+  padding: 14px 16px;&#13;
+  border-radius: 8px;&#13;
+  font-size: 14px;&#13;
+  font-weight: 600;&#13;
+  text-align: center;&#13;
+}&#13;
+&#13;
+.banner-success {&#13;
+  background: #f0fdf4;&#13;
+  border: 1px solid #bbf7d0;&#13;
+  color: #166534;&#13;
+}&#13;
+&#13;
+.banner-error {&#13;
+  background: #fef2f2;&#13;
+  border: 1px solid #fecaca;&#13;
+  color: #b91c1c;&#13;
+}&#13;
+&#13;
+.track-now-link {&#13;
+  display: inline-block;&#13;
+  margin-top: 8px;&#13;
+  padding: 6px 14px;&#13;
+  background: #166534;&#13;
+  color: #ffffff !important;&#13;
+  border-radius: 6px;&#13;
+  font-size: 13px;&#13;
+  font-weight: 600;&#13;
+  text-decoration: none;&#13;
+}&#13;
+&#13;
+.track-now-link:hover {&#13;
+  background: #14532d;&#13;
+}&#13;
+&#13;
+/* Mobile Responsive */&#13;
+@media (max-width: 640px) {&#13;
+  .civic-grievance-container {&#13;
+    padding: 26px 20px;&#13;
+  }&#13;
+  .evidence-grid {&#13;
+    grid-template-columns: 1fr;&#13;
+  }&#13;
+}</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description>Citizen-facing form for submitting civic grievances with photo and GPS location</description>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>civic-grievance-submission</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Civic Grievance Submission</name>
+        <option_schema/>
+        <public>true</public>
+        <roles/>
+        <script><![CDATA[(function() {
+    if (input && input.action === 'submit') {
+        data.success = false;
+
+        var reportedBy = (input.reportedBy || '').trim();
+        var description = (input.description || '').trim();
+        var language = input.preferredLanguage || 'en';
+
+        if (!reportedBy) {
+            data.message = 'Please enter your full name.';
+            return;
+        }
+
+        if (!description) {
+            data.message = 'Please enter your complaint description.';
+            return;
+        }
+
+        if (description.length > 4000) {
+            data.message = 'Complaint description is too long.';
+            return;
+        }
+
+        var grievance = new GlideRecord('x_snc_civic_grie_0_grievance');
+        grievance.initialize();
+
+        // Populate 'reported_by' safely regardless of whether it is String or Reference(sys_user)
+        if (grievance.isValidField('reported_by')) {
+            var fieldType = grievance.getElement('reported_by').getED().getInternalType();
+            if (fieldType === 'reference') {
+                var userGr = new GlideRecord('sys_user');
+                userGr.addQuery('name', reportedBy);
+                userGr.setLimit(1);
+                userGr.query();
+                if (userGr.next()) {
+                    grievance.setValue('reported_by', userGr.getUniqueValue());
+                } else {
+                    grievance.setValue('reported_by', gs.getUserID());
+                }
+            } else {
+                grievance.setValue('reported_by', reportedBy);
+            }
+        }
+
+        grievance.setValue('description', description);
+        grievance.setValue('preferred_language', language);
+        grievance.setValue('short_description', description.substring(0, 160));
+        grievance.setValue('intake_channel', 'Web Portal');
+        grievance.setValue('state', 'Submitted');
+        grievance.setValue('priority', 'Low');
+
+        var latitude = parseFloat(input.latitude);
+        var longitude = parseFloat(input.longitude);
+
+        if (!isNaN(latitude) && latitude >= -90 && latitude <= 90) {
+            grievance.setValue('latitude', latitude);
+        }
+
+        if (!isNaN(longitude) && longitude >= -180 && longitude <= 180) {
+            grievance.setValue('longitude', longitude);
+        }
+
+        var sysId = grievance.insert();
+
+        if (sysId) {
+            data.success = true;
+            data.sys_id = sysId;
+            data.number = grievance.getValue('number');
+            data.message = 'Thank you, ' + reportedBy + '! Your grievance has been submitted successfully.';
+        } else {
+            data.message = 'Unable to submit your grievance: ' + grievance.getLastErrorMessage();
+        }
+    }
+})();]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 08:58:29</sys_created_on>
+        <sys_id>c695344d180913107f4415c77f3eb5f7</sys_id>
+        <sys_mod_count>31</sys_mod_count>
+        <sys_name>Civic Grievance Submission</sys_name>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name>sp_widget_c695344d180913107f4415c77f3eb5f7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 15:00:38</sys_updated_on>
+        <template><![CDATA[<div class="civic-grievance-wrapper">
+  <div class="civic-grievance-container">
+    
+    <!-- Top Accent & Header -->
+    <div class="civic-accent-bar"></div>
+    <div class="civic-grievance-header">
+      <div class="civic-badge">
+        <i class="fa fa-university"></i> Citizen Services
+      </div>
+      <h2>Report a Civic Issue</h2>
+      <p>Help us keep your neighbourhood safe and clean. Provide details below for rapid department routing.</p>
+    </div>
+
+    <!-- Top Trust & Privacy Annotation Banner -->
+    <div class="civic-top-notice">
+      <i class="fa fa-shield"></i>
+      <div>
+        <strong>Privacy-First AI Intake:</strong> Any phone numbers, IDs, or house numbers written in your complaint are automatically redacted before AI triage, and your issue is routed under a tracked Citizen Charter SLA.
+      </div>
+    </div>
+
+    <form name="grievanceForm"
+          ng-submit="c.submitGrievance()"
+          novalidate>
+
+      <!-- Step 1: Citizen Name (Reported By) -->
+      <div class="form-group">
+        <label for="reportedBy">Your Full Name <span class="required-star">*</span></label>
+        <div class="input-icon-wrapper">
+          <i class="fa fa-user input-icon"></i>
+          <input
+            type="text"
+            id="reportedBy"
+            class="form-control civic-input"
+            ng-model="c.reportedBy"
+            maxlength="120"
+            placeholder="Enter your full name (e.g., Ravi Kumar)"
+            required />
+        </div>
+        <div class="field-annotation">
+          <i class="fa fa-info-circle"></i>
+          <span>Recorded as the official complainant (<strong>Reported By</strong>) for status tracking and post-resolution verification.</span>
+        </div>
+      </div>
+
+      <!-- Step 2: Issue Description -->
+      <div class="form-group">
+        <div class="label-row">
+          <label for="complaint">Describe your issue <span class="required-star">*</span></label>
+          <span class="char-counter">{{c.description ? c.description.length : 0}} / 4000</span>
+        </div>
+        <textarea
+          id="complaint"
+          class="form-control civic-textarea"
+          ng-model="c.description"
+          rows="4"
+          maxlength="4000"
+          placeholder="Describe what happened, nearby landmarks, and how long the issue has persisted..."
+          required>
+        </textarea>
+        <div class="field-annotation">
+          <i class="fa fa-magic"></i>
+          <span><strong>Tip for Faster Resolution:</strong> Include landmarks and duration. Now Assist AI automatically extracts urgency, assigns the responsible department, and sets an SLA deadline.</span>
+        </div>
+      </div>
+
+      <!-- Step 3: Preferred Language -->
+      <div class="form-group">
+        <label for="language">Preferred language <span class="required-star">*</span></label>
+        <div class="select-wrapper">
+          <i class="fa fa-language select-icon"></i>
+          <select
+            id="language"
+            class="form-control civic-select"
+            ng-model="c.preferredLanguage"
+            required>
+            <option value="en">English</option>
+            <option value="te">తెలుగు (Telugu)</option>
+            <option value="hi">हिन्दी (Hindi)</option>
+          </select>
+        </div>
+        <div class="field-annotation">
+          <i class="fa fa-globe"></i>
+          <span>Write your complaint in <strong>English, Telugu, or Hindi</strong>—our multilingual AI translates and routes it seamlessly.</span>
+        </div>
+      </div>
+
+      <!-- Step 4: Location & Photo Evidence (2-Column Grid) -->
+      <div class="evidence-grid">
+        
+        <!-- Location Card -->
+        <div class="evidence-card">
+          <div class="evidence-card-header">
+            <i class="fa fa-map-marker text-primary-accent"></i>
+            <span>Complaint Location</span>
+          </div>
+          <p class="evidence-hint">Pinpoint where the issue exists for accurate ward routing.</p>
+
+          <button type="button"
+                  class="btn civic-btn-outline btn-block"
+                  ng-click="c.getLocation()">
+            <i class="fa fa-crosshairs"></i> Use Current Location
+          </button>
+
+          <div ng-if="c.locationMessage" class="status-pill info-pill">
+            <i class="fa fa-info-circle"></i> {{c.locationMessage}}
+          </div>
+
+          <div ng-if="c.latitude" class="coords-box">
+            <div class="coord-item">
+              <span class="coord-label">LAT</span>
+              <span class="coord-val">{{c.latitude}}</span>
+            </div>
+            <div class="coord-divider"></div>
+            <div class="coord-item">
+              <span class="coord-label">LNG</span>
+              <span class="coord-val">{{c.longitude}}</span>
+            </div>
+          </div>
+
+          <div class="card-annotation">
+            <i class="fa fa-compass"></i>
+            <span>GeoJSON mapping auto-assigns your Municipal Ward (1–20) and checks for duplicate reports within 50m.</span>
+          </div>
+        </div>
+
+        <!-- Photo Upload Card -->
+        <div class="evidence-card">
+          <div class="evidence-card-header">
+            <i class="fa fa-camera text-primary-accent"></i>
+            <span>Issue Photograph</span>
+          </div>
+          <p class="evidence-hint">Attach a clear photo of the problem (Max 10 MB).</p>
+
+          <input type="file"
+                 id="issuePhotoInput"
+                 accept="image/*"
+                 style="display: none;"
+                 onchange="angular.element(this).scope().c.onFileSelected(this)" />
+
+          <div ng-if="!c.selectedFile"
+               class="upload-dropzone"
+               ng-click="c.triggerFileUpload()">
+            <i class="fa fa-cloud-upload"></i>
+            <span>Click to Choose Photo</span>
+          </div>
+
+          <!-- Selected file preview & remove option -->
+          <div ng-if="c.selectedFile" class="file-preview-card">
+            <div class="file-info">
+              <i class="fa fa-file-image-o"></i>
+              <span class="file-name" title="{{c.selectedFile.name}}">{{c.selectedFile.name}}</span>
+            </div>
+            <button type="button"
+                    class="btn-remove-file"
+                    ng-click="c.removeSelectedFile()"
+                    title="Remove photo">
+              <i class="fa fa-times"></i>
+            </button>
+          </div>
+
+          <div class="card-annotation">
+            <i class="fa fa-eye"></i>
+            <span>On-site photos help field engineers assess severity faster and verify completion before closure.</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Submit Action -->
+      <div class="submit-section">
+        <button type="submit"
+                class="btn civic-btn-primary"
+                ng-disabled="c.submitting">
+          <i class="fa" ng-class="c.submitting ? 'fa-spinner fa-spin' : 'fa-paper-plane'"></i>
+          {{c.submitting ? 'Submitting...' : 'Submit Grievance'}}
+        </button>
+
+        <div ng-if="c.submitMessage"
+             class="submit-feedback-banner"
+             ng-class="c.submitSuccess ? 'banner-success' : 'banner-error'">
+          <div>{{c.submitMessage}}</div>
+          <a ng-if="c.submittedNumber"
+           href="?id=track_grievance"
+           ng-click="c.saveForTracking(c.submittedNumber)"
+           class="track-now-link">
+           Track Grievance {{c.submittedNumber}} Live <i class="fa fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+    </form>
+  </div>
+</div>]]></template>
+    </sp_widget>
+</record_update>

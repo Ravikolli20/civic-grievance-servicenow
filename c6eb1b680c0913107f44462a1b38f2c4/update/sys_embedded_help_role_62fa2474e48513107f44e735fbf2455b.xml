@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_snc_civic_grie_0.grievance_user" name="x_snc_civic_grie_0.grievance_user">a2fa2474e48513107f44e735fbf24558</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-06 13:29:28</sys_created_on>
+        <sys_id>62fa2474e48513107f44e735fbf2455b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>a2fa2474e48513107f44e735fbf24558</sys_name>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name>sys_embedded_help_role_62fa2474e48513107f44e735fbf2455b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-06 13:29:28</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

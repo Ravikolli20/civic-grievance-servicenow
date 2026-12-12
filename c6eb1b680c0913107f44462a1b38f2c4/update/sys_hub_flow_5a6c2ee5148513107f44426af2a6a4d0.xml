@@ -1,0 +1,1367 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=5563000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Automates resolution timestamping and cascades resolution status to linked duplicate grievances when a parent ticket is resolved, and closes or reopens grievances based on citizen confirmation feedback.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>civic_grievance__resolution_amp_citizen_confirmation</internal_name>
+        <label_cache>[{"name":"Updated_1.current.citizen_confirmation","label":"Trigger - Record Updated➛Grievance Record➛Citizen confirmation","reference":"","reference_display":"Citizen confirmation","type":"choice","base_type":"choice","parent_table_name":"x_snc_civic_grie_0_grievance","column_name":"citizen_confirmation","choices":[{"label":"-- None --","used":false,"sequence":-1.0,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"sequence":0.0,"label":"Pending","reference":false,"image":"","rawLabel":"Pending","selected":false,"missing":false,"value":"Pending","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Pending"}}},{"used":false,"sequence":1.0,"label":"Confirmed","reference":false,"image":"","rawLabel":"Confirmed","selected":false,"missing":false,"value":"Confirmed","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Confirmed"}}},{"used":false,"sequence":2.0,"label":"Rejected","reference":false,"image":"","rawLabel":"Rejected","selected":false,"missing":false,"value":"Rejected","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Rejected"}}}],"usedInstances":{"891f6725-1592-4413-b2e1-4df3f8edd0e9":["condition"],"df2b9b64-9bee-4619-aa30-e2d523e2f78d":["condition"]}},{"name":"Updated_1.current.number","label":"Trigger - Record Updated➛Grievance Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_snc_civic_grie_0_grievance","column_name":"number","choices":[{"order":0.0}],"usedInstances":{"321307bc-9739-4235-99cc-b4bf5faf1d26":["resolution_notes"]}},{"name":"739a3014-02ba-4c81-a841-65dcb19e3a56.Records","label":"7 - Look Up Records➛Grievance Records","reference":"x_snc_civic_grie_0_grievance","reference_display":"Grievance","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ffb331ea-67aa-4378-8154-8d0b53a66150.item","label":"8 - For Each➛Grievance Record","reference":"x_snc_civic_grie_0_grievance","reference_display":"Grievance","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"Updated_1.current.sys_id","label":"Trigger - Record Updated➛Grievance Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_snc_civic_grie_0_grievance","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{"321307bc-9739-4235-99cc-b4bf5faf1d26":["resolution_notes"]}},{"name":"Updated_1.current","label":"Trigger - Record Updated➛Grievance Record","reference":"x_snc_civic_grie_0_grievance","reference_display":"Grievance","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"844f3660-726e-4d9b-91f4-2cb622a91d9e":["record"],"704a7a9c-278c-49a1-a6df-561b3e673a53":["record"],"901bc8b3-0b6a-44c6-b401-4c27aff7b9ca":["record"]},"attributes":{"":""}},{"name":"Updated_1.current.resolved_at","label":"Trigger - Record Updated➛Grievance Record➛Resolved at","reference":"","reference_display":"Resolved at","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"x_snc_civic_grie_0_grievance","column_name":"resolved_at","choices":[{"order":0.0}],"usedInstances":{"cbb9a227-e1e7-45de-a8e5-440cd4efc17c":["condition"]}},{"name":"Updated_1.current.state","label":"Trigger - Record Updated➛Grievance Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"x_snc_civic_grie_0_grievance","column_name":"state","choices":[{"label":"-- None --","used":false,"sequence":-1.0,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"sequence":0.0,"label":"Submitted","reference":false,"image":"","rawLabel":"Submitted","selected":false,"missing":false,"value":"Submitted","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Submitted"}}},{"used":false,"sequence":1.0,"label":"Rejected","reference":false,"image":"","rawLabel":"Rejected","selected":false,"missing":false,"value":"Rejected","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Rejected"}}},{"used":false,"sequence":2.0,"label":"Closed","reference":false,"image":"","rawLabel":"Closed","selected":false,"missing":false,"value":"Closed","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Closed"}}},{"used":false,"sequence":3.0,"label":"Resolved","reference":false,"image":"","rawLabel":"Resolved","selected":false,"missing":false,"value":"Resolved","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Resolved"}}},{"used":false,"sequence":4.0,"label":"On Hold","reference":false,"image":"","rawLabel":"On Hold","selected":false,"missing":false,"value":"On Hold","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"On Hold"}}},{"used":false,"sequence":5.0,"label":"In Progress","reference":false,"image":"","rawLabel":"In Progress","selected":false,"missing":false,"value":"In Progress","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"In Progress"}}},{"used":false,"sequence":6.0,"label":"Assigned","reference":false,"image":"","rawLabel":"Assigned","selected":false,"missing":false,"value":"Assigned","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Assigned"}}},{"used":false,"sequence":7.0,"label":"Under Review","reference":false,"image":"","rawLabel":"Under Review","selected":false,"missing":false,"value":"Under Review","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Under Review"}}},{"used":false,"sequence":8.0,"label":"Draft","reference":false,"image":"","rawLabel":"Draft","selected":false,"missing":false,"value":"Draft","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Draft"}}}],"usedInstances":{"cbb9a227-e1e7-45de-a8e5-440cd4efc17c":["condition"]}}]</label_cache>
+        <master_snapshot>bca10b25144913107f44426af2a6a4e5</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Civic Grievance - Resolution &amp; Citizen Confirmation</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>4da14b25144913107f44426af2a6a462</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:50:24</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5a6c2ee5148513107f44426af2a6a4d0</sys_id>
+        <sys_mod_count>36</sys_mod_count>
+        <sys_name>Civic Grievance - Resolution &amp; Citizen Confirmation</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name>sys_hub_flow_5a6c2ee5148513107f44426af2a6a4d0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:09</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>19a14b25144913107f44426af2a6a494</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=5a6c2ee5148513107f44426af2a6a4d0"/>
+    <sys_variable_value action="delete_multiple" query="document_key=5a6c2ee5148513107f44426af2a6a4d0"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_snc_civic_grie_0_grievance">state=Resolved^ORcitizen_confirmationINConfirmed,Rejected<item display_value="Resolved" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="Resolved"/>
+            <item display_value="Confirmed,Rejected" endquery="false" field="citizen_confirmation" goto="false" newquery="false" operator="IN" or="true" value="Confirmed,Rejected"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>false</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:09</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4da14b25144913107f44426af2a6a462</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:09</sys_updated_on>
+        <table>x_snc_civic_grie_0_grievance</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>5a6c2ee5148513107f44426af2a6a4d0</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:09</sys_created_on>
+        <sys_id>81a14b25144913107f44426af2a6a464</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:09</sys_updated_on>
+        <trigger display_value="">4da14b25144913107f44426af2a6a462</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=5a6c2ee5148513107f44426af2a6a4d0^sys_idNOT IN81a14b25144913107f44426af2a6a464"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=5a6c2ee5148513107f44426af2a6a4d0"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=5a6c2ee5148513107f44426af2a6a4d0^sys_idNOT IN1a6c2ee5148513107f44426af2a6a4d1"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>5a6c2ee5148513107f44426af2a6a4d0</id>
+        <name>Civic Grievance - Resolution &amp; Citizen Confirmation</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:50:24</sys_created_on>
+        <sys_id>1a6c2ee5148513107f44426af2a6a4d1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:50:24</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=1a6c2ee5148513107f44426af2a6a4d1"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=5a6c2ee5148513107f44426af2a6a4d0^sys_idNOT IN848ca229148513107f44426af2a6a490,cc8ca229148513107f44426af2a6a4b3,fb7c2ea5148513107f44426af2a6a472"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">5a6c2ee5148513107f44426af2a6a4d0</model>
+        <model_id>5a6c2ee5148513107f44426af2a6a4d0</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_5a6c2ee5148513107f44426af2a6a4d0</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:50:47</sys_created_on>
+        <sys_id>848ca229148513107f44426af2a6a490</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:06</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=848ca229148513107f44426af2a6a490"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">5a6c2ee5148513107f44426af2a6a4d0</model>
+        <model_id>5a6c2ee5148513107f44426af2a6a4d0</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_5a6c2ee5148513107f44426af2a6a4d0</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:50:47</sys_created_on>
+        <sys_id>cc8ca229148513107f44426af2a6a4b3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:50:47</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=cc8ca229148513107f44426af2a6a4b3"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">5a6c2ee5148513107f44426af2a6a4d0</model>
+        <model_id>5a6c2ee5148513107f44426af2a6a4d0</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_5a6c2ee5148513107f44426af2a6a4d0</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:50:46</sys_created_on>
+        <sys_id>fb7c2ea5148513107f44426af2a6a472</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:06</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=fb7c2ea5148513107f44426af2a6a472"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=5a6c2ee5148513107f44426af2a6a4d0"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5a6c2ee5148513107f44426af2a6a4d0"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=5a6c2ee5148513107f44426af2a6a4d0^sys_idNOT INeb7c6229148513107f44426af2a6a4db"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">5a6c2ee5148513107f44426af2a6a4d0</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:50:45</sys_created_on>
+        <sys_id>eb7c6229148513107f44426af2a6a4db</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:07</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=5a6c2ee5148513107f44426af2a6a4d0^sys_idNOT INd26732ed14c513107f44426af2a6a4c8,65afaaad148513107f44426af2a6a409,e3403e2114c513107f44426af2a6a4ba,6f937ea514c513107f44426af2a6a489,2d65b2e914c513107f44426af2a6a461"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">5a6c2ee5148513107f44426af2a6a4d0</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>ffb331ea-67aa-4378-8154-8d0b53a66150</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:38:27</sys_created_on>
+        <sys_id>d26732ed14c513107f44426af2a6a4c8</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:49:47</sys_updated_on>
+        <ui_id>321307bc-9739-4235-99cc-b4bf5faf1d26</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VwW7bOBD9FYKnNmsrUmS7rnMKmqa7QNsASZpL3RUocmSzoCgtSTnxGv73HVKS46ZpkAI9pMD6ZA5nhu/NzBt93lAp6IzGRyJOXicTniZpehTHR9NRkk/SPDkSKQMAOqCalYCeK6YasHgOf9BgHXMwb+I4FRdgK7UC8bfp/mTMtTeFGFpuZO36y8bJSme6cmC/jSWscVXJnORMqTVZSUZqZkA7sjASVkxz2Gw+1QIfFVkS8cb4y0g3ZQ5mu0VgQtpasfX1c8XHl1IJNNLZ5y8DisFYWAeGzjb3rp7aGcVyUOh6JkEJ+0Cr3Lr2ZwclFsZB1rautb/vgq+6S3LdXVZGeFBJHA8o3DrQAhBPwZSFAS2ZRoaVWdOZMw0aDDBxrtV657GU2mFa6n1vrfwXASSTOPy8dwFIk0PrsTtmXe9ac3HKHLvE/Nw1pnPly0pyJBUKJKBgjXJv9m2tw3nt+9eGOJarPhobW+qPbXnoLkE/KmhpLIKA2rP1+FtyxeWyurnoQZ5JHSrTEVUVTsLuxJwzMm+ch7OhoKDEPFnJ6lrqRVabaiVDMEIpo4XCQ1So6gbftHKhI8Y97ghry6IztJ8G8zUz0pP4gGkweDugdm3fKGbtHRWsYfZP45G0xDoKWahCKEEWxsIHh0k/wadW0FNsbR7znjb88TFnengw1wcHJxyrb4nHe3gSCBBPgDQWORO3BFKILFiq/CtwF5HLkICUjXXEAHZXE0bCVEbEZzz3s0dazRBpSVUUFhzJ1+SPhEhN3hpTGfInDqHyT1xCW7YAZsWk8nRJFWbAkm6mSFMjsBrpBVhzGs0pYQUqr4fnw+GWoQ5ghmgMscvKOGwBJ+0O6B0j7PFiAWan7uDoexh44avHPlfHbJfFGw/nujNruCHv/ADglMOVLOHFy2gB7Sy+eHlMt9vtoNvOI3h0ByR3kjfAUbd723mzKYo8TRNgw8krxoaj9NV0OE3Go+FUxPk4ZZNJMo4jibvhoeX50+vqCVD7dXXRY72PvVtXouJNUI8U93bVaXdD/jrdX1S/ak+N/t9Qz2pDBeA7MeTjxyaMv74bqL2cd4K4zazmGZcryTP/xc7ibPfh/n7+3+1d/ZwQngCzF8JVaP/DsPtP933b+/1Y8rG96JQw/mVKmP5OSuho/PZS+JEAvvwHOiyELa0LAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d26732ed14c513107f44426af2a6a4c8"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">5a6c2ee5148513107f44426af2a6a4d0</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id>891f6725-1592-4413-b2e1-4df3f8edd0e9</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:04:33</sys_created_on>
+        <sys_id>65afaaad148513107f44426af2a6a409</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:49:47</sys_updated_on>
+        <ui_id>901bc8b3-0b6a-44c6-b401-4c27aff7b9ca</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXWvbMBT9K0HPxthxGtq8jYSMQddC2+WlK0KWrhOB/DFJTpOF/Pdd27LjpllJoQ8rzC9G90vnHN3zuCNSkAkZgQjCq3DMozCKhkEwvByF8TiKw6GIGEBIPJKxFLBSA8+1wPOaqbIK7HY/CsEsCBr6vNQaMrvfY15IUyi2XbgyjPCVVALzZPL45JGCaZxoQZPJ7ih1LiTFYlBYetdiOsZot0V1FjkvU8RFZRu8dp0zlxl8m2EGmyo4YeAR2FjIBCCQhCkDHklZhixzvSUTq0sMaGDiNlPbrmIlM9sQTdnGyN948yio6hJAZtyJ0B2pE6gJJzNm2T1O5rbUnV655GAaTQQkrFR22o81BbeFlXnWtFgWq7Y7V2Wa3TSKkG5A7z1KgyCgqHhWyBtayf0qf75rQc5lVkviKKqcM9WdmLVaxqWt4OwIKKg1TllRyGxJC52vZd2MUFJ/qfDgJyp/xjuNXGY+4xVuH1Vl/hzjszq8YFpWJL7jGGzee8RszVQxYw5UUEP6q6yQNMQcBVqrUEtA602omrmWhf2CV63BAd97bumD4ZsbBoeFqnfd9JbeWNz4n2UQRGKqcgPi9cKfKnmfA87A1zpgLkEJcwKwc4CFFLFZoA2BlyZ4cMnBwiU7H3yYEcJxUH//7fDv2iG+eGvd+NVhu3ozD5bYUJNxyuVacrrUEmhQ/9aseutX7vjaS73PFWfAbF3xUD//aditMY5j1/3ewU2TcIa4+DA/XH4mJzgan94KfzPA0x+8y2urBgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=65afaaad148513107f44426af2a6a409"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">5a6c2ee5148513107f44426af2a6a4d0</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>df2b9b64-9bee-4619-aa30-e2d523e2f78d</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:07:24</sys_created_on>
+        <sys_id>e3403e2114c513107f44426af2a6a4ba</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:49:47</sys_updated_on>
+        <ui_id>704a7a9c-278c-49a1-a6df-561b3e673a53</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXU/bMBT9K5WfqyppoYK+TVTdJjGY+HphYLn2TXslx8lsp9BV/e+7Tpy2A4ZA6sOQlpfI98vnHN9zu2Ko2IgdgErS43QoB+lg0E+S/tFBOh0OpmlfDQRAyrrMiByo0oIsrKLzQugqBFar61IJD4qnPVlZC8av15RX6EotljexjCJyjlpRno1u77qsFJYmerBstHqSeiskLaagqfSixfQUo1+W4awKWeWEi2MbPI2d45jpfB1ThpoCnDTpMnj0YBQQkExoB12WC0MsC7tkI28rClgQ6tzo5aZijsY3RHPx6PAX3XyQhLoMiJmMImyOPArUhLOx8OKSJktf2Y1eBUpwjSYKMlFpf7IbawrOS4+FaVq8mOq2u9BVbs4aRdhmwM57VI5AQBl4BuQNrexyXjxctCAnaGpJIkVdSKE3J+G9xWnlA5wVAw21xrkoSzQzXtpigXUzQcl7M02HXqaLB7rT4cz0hAy4e6Sq6E0oPq7DN8JiIPGNxlDzusvc0p1o4dyWCmnIf1YBSUMsUuC1CrUEvN6E0Cwtlv4TXbWACHzdjUuf9F/dMNguVL3rbmfpnaeN/1ElyUBdB4U6F7BAeLgvLRYW/bJJfcHZ/F6ip10wXBYmQ5uLQLpJfyfYpNRzr+x5+vt89wZVWt9NELRyL8gUfechJ1oeeCPbn9a7isnOTUxu3Lc3+6XDpP7+m/DfNeH08LV1k8fb7dqZuTXiI3dGcokLlHxmEXhS/xYivPUzY33eSb3PFW+A2briqn7+l2G3xngaO93t7Zw1iWiIw7354egjOSHS+PBW+JsB7n4DNBbr0nwJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e3403e2114c513107f44426af2a6a4ba"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">5a6c2ee5148513107f44426af2a6a4d0</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>cbb9a227-e1e7-45de-a8e5-440cd4efc17c</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:21:52</sys_created_on>
+        <sys_id>6f937ea514c513107f44426af2a6a489</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:49:47</sys_updated_on>
+        <ui_id>844f3660-726e-4d9b-91f4-2cb622a91d9e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW8bNxD9KwRPiauudy3HSJSTEddpgTQuYseXKF1wyVmJBZfcklzZqqD/3uHHyoqTGg6aQwNUF4HzxfceZ2Y/bKgUdEaPQZTVi+qET6vp9Kgsj54fV83JtKmOxJQBVHRCNesAIy1wYwWeV0wNwbDZvO8F8yDqquCDtaD9dot+IV2v2Po6h6GFL6US6KezDx8ntGcWK3qwdLa553osJMUaUBj6bsR0H6Nf9+EsDB86xFXL0fgmZ55lD/nlDD2YFOBU5YTCrQctAIG0TDmY0I5pZGnsms68HdBggYkLrda7iKXUPhHt2K2Tf+HNx2WIawGZ8SzC7lhngZK5PWOeXWJl7ge708tIDi5pIqBlg/Kv9m0p4KL30uiU4lmjxmyjhk6/TYrQXYG99xgcgoA+8AzIE632cmlu3o0gz6WOkmSKynCmdifmvZXN4AOcDQUFUeOO9b3Ui7q3ZiVjMkLpioXCQ9Eqc4N3OrnQBeMBd4GqsuIc7WfRfM2sDCR+xTKYvJ1Qt3avFHPujgpqWP85BCSJWKZQRxWiBHXshJDMrez9KV61ggx8O8lNXx492GFw11Cx191e01twRq2w55mfD2U5Fa34MV0F4ncuPb6+rrnRrbQdCzRT1G8IFLX5fDr+db2vm61HMB9n61yCEu4LUuTZ8tAhEQ91kubT8brKTnKdnbsJ+2YjVp2U8ff/oP2XBi1RTLaAea+/w/GhYHp4MNcHB6cc1Xck4D08jQRIIEAGh5yJXwJpRR0tpvkDuC/IZSxAusF5YgFfVxNGYlcWJFS8CL1H9NA1+CcdMW3rwJNmTX6oiNTkJ2uNJT9jE6pwxSUk2SKYFZMq0CUm9oAjuafI0COwHulFWHNazClhLU7eCC+kwy3DOYAZorHELY31+AScpBkeAwt848UC7PgRLWJgeMPIC299GWplZrsqwXg419ms4Ya8Dg2AXQ5XsoMnT4sFpF588vQl3W5326959tAO4C/uRn7voe824G3tNK+5XEleL6yEuox/KxYG8LP99nrP9XWr6hEwx1V1FWfyy7DHbXXf9mY/l7xNjrylnn2zJfX8e1pPmcZ3v5/+6fP/8W8xn1pn9QoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6f937ea514c513107f44426af2a6a489"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">5a6c2ee5148513107f44426af2a6a4d0</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>cbb9a227-e1e7-45de-a8e5-440cd4efc17c</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:29:40</sys_created_on>
+        <sys_id>2d65b2e914c513107f44426af2a6a461</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:49:47</sys_updated_on>
+        <ui_id>739a3014-02ba-4c81-a841-65dcb19e3a56</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VXXW/aMBT9KyjPETKD0q5vE1WnSi1IbdeXrrMc26HWTJzZDh9F/PddOx8wSBlsqdRpTyj32r7H555jm8dlIFhwHqC4hxDpnJydItTtItTvdynpRFG3TyMUnXwMwiAhEw4jjdIW20XKITQlMqtixFAIMWFSSRYPRYa0rGq9QJw+C8k0T4Lzx6cwSImG1SzXwflyK3UoHEkiLmHoHdRu3ed4aiD6n3OooQQtv6+LqYMyqDRzULphwOeWJ4wDhphIw8NgQhJGrNKLKqI5YaNErgPPIrGwWuAGz414gXrdD25czGFXlOe56hMXFOXh+IJYcmd1Rm2mi6E5WAN8LKttVkTWcF7AR6twPf7FjSfb4xnfnNBZAd+MxySTdvBnNTvH1vzgauYbHKVWKOh60HV9IZEst69kNkmGeS+DCuFDjdjyzMUrmssMkM1T11DXoaJd8d2zmt2W3bgUicdVJKWiRFZfxFotosw6XpZBzHAsuGRYJFIkrhK0zcmHSz6BCnhC0lQkY5xqNRV+VdjLpD2W8NGOpZo5LsQ4aRPqdt4GYZH2JcQvfPiBaOFYuIFlYHLoCj7D1KIeNlSL1OKZYGNu19XLUUzZGZHf6/KF4nDZKL+9YBUGZmEGkhizJhtkin9kjoOc+oI97Bvlp3gUn2AHU14Q5TTgbUtP99r2ZMuieaM39LJ7fhx9chwAoWRh5BTZihavoSqOjrznfsSvx8elS7SGeaKUd2NHyBlq5gips/iuBY9y4K61nNT+wllvaKA6xx4v/Jyb36i/t/fS6nfWOoMmY80NUGo21N9BCO06oBPm4eNscACW0gY3ZN66rcDUIiycACLlY0/spg2uqmjhgV5jHui9Xw+Uzaq9gcqeNXwBvY1Nmr8Gzva/3tBaZlQlTDiMmz5gWSoFJZZjFX/NYAm2XH5JYROc4U6bZhp4s23AjAVbrb4ZC5nh6L51NQQZKznlLBxIZUB9O2ZqcunjDHkAJ6UhB5uk1BFVvmm3Y9d1C5QPtQZNid6vLf+Rq+mNbqD9IutFaz3ly609N8cmoZiKqaB4rAXHyP9MSeL/IG3Z6PNGqkkbeISlDe4LiFuIC/H7z7pXmZ+29SpD/+er7H3eNwBISFAIzltoVKY9lVNMZWZ8QpPE5Gs1eDs9/QRrghM17BAAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2d65b2e914c513107f44426af2a6a461"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=5a6c2ee5148513107f44426af2a6a4d0"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=5a6c2ee5148513107f44426af2a6a4d0^sys_idNOT IN495f6e2d148513107f44426af2a6a417,6fefe6ed148513107f44426af2a6a4c6,585232e9148513107f44426af2a6a495,2d473ead14c513107f44426af2a6a487"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">495f6e2d148513107f44426af2a6a416</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">5a6c2ee5148513107f44426af2a6a4d0</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:03:08</sys_created_on>
+        <sys_id>495f6e2d148513107f44426af2a6a417</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:07</sys_updated_on>
+        <ui_id>891f6725-1592-4413-b2e1-4df3f8edd0e9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K0HPwdhxE9a8lZTCYFuh7fqyFXMtXSdisuRJctIs5L/vyrLT0GZ0lD72zTq6H+ccHbxjpvVN692duXBOLjWb/3gYM6kDRt87pqFGNmfcaCG9NJqN2RpUG7Dd7nsjwKMosoS31qL2CaeiP6gLqq+krSG07Pc/2zTNxSJiKGiGkK5RsL1/h1F8JZWgjki9AUuMPVo23z278tsGCwUlKtp4663US2qXgk7nMK2mWTrl+WSWT9J08uksK2d5mU1EDng2o7qhcXHkxAlzwhKC3DDeWBG4TNIxw0ePWhDneQXK4ZjVoEm0sVs297YlwCKIa622h4qV1J6msVD76MiOMClNQ2WFJIxjvD0ci97YCPOVkRyvm45bh3goVd/DjWpr/S1KCE+CFbTKD09CSOtoHjaBdKDRc6puV2ZzMyy8kroT2F8qw0EdTuDJhrL16MJroMKaBhU1NA2ZUzTWrGXXTFzqZKnokFTKbGhpyGICPBBPyCNIrgi/7OB7sDKo+EpjqJle0BWOW9kM2rrlbN+5UvxuA5+or1dSRDOoILZd0Jo19qT345eZLzrgKfiLmMzRIYWjG3TkZh+BZ9l+pfo94lulUGXnPDsdX8hPxXf0pUNehnhQ+48kZ68kuUf+K8rT6UeSj5McaJbgJC+6PzCNC/+FN0f5IUQ2rnAxQwK5dMTkLmCfh798uNjSq0t+DG2M/RU0PGH7vzHUhw4vBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a7efe6ed148513107f44426af2a6a4c6</block>
+        <comment/>
+        <connected_to>891f6725-1592-4413-b2e1-4df3f8edd0e9</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">5a6c2ee5148513107f44426af2a6a4d0</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:05:46</sys_created_on>
+        <sys_id>6fefe6ed148513107f44426af2a6a4c6</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:07</sys_updated_on>
+        <ui_id>df2b9b64-9bee-4619-aa30-e2d523e2f78d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1U224TMRD9lcrP0Wp3QyvIW1VUCQmo1Ja+QGV57dnE4LWNL2lDlH9nZi9p1JaLQOKJN/t4LmfOHHnLXE4+p3jtTmPUS8sWH29nTFvC8LxlVnTAFkw6q3TSzrIZWwuTCdtuP3glEiheFTKHADYVEoO+geUY3+rQCUrZ7T7lspyrS/gMEsOxhNLRG7G5+ftKcqWNwoSBuBcB+SYIbLF99JQ2HrgRDRhseJWCtktM1wpvbSna6pWs5Lw+mddlWb98UTUn86aq1VyAqDBuSjw70OEZaagJQnEq74IiLnU5Y3CfwCrkvGiFiTBjnbA4swsbtkghIxBAqAtrNvuIlbYJqzGKvY+oBlUqS4psAQeTMLzur3zUdYDlymkJF77n1iNJNGbMkc7kzr4fRqCNQCuySdNGEMkR64En0kRj5NRerdzd5dTwXNt+wPHROCnM/iYSytDkBJG2AQY6LMQ74T2Kw31wa90nI5euWBq8FK1xd9iUnFgIScQL1EgU54i/7uEbETRN8Q7LYDJuMPIog/bTbH1ztutV4V8z8RnmGyfhgxgYMKSdYps1jKR3s6eO5z3wYPuzwZhHkwnxEFHM0QGPnP3z4H9g3vo58x697ZGnFp5m/YGPq1/4eER+y8jHx/99fOhjotmIqCXvf18sR7/CHxv5lgw7tIiDhxRIHZHJNWFvph+eHja4dS0PoTsXvtAMD9juO7VDzS8rBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">505232e9148513107f44426af2a6a495</block>
+        <comment/>
+        <connected_to>891f6725-1592-4413-b2e1-4df3f8edd0e9</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">5a6c2ee5148513107f44426af2a6a4d0</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:16:12</sys_created_on>
+        <sys_id>585232e9148513107f44426af2a6a495</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:07</sys_updated_on>
+        <ui_id>cbb9a227-e1e7-45de-a8e5-440cd4efc17c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/TMBT9K5GfQKqipGUT9G3aGJpEGVrLJAQjurVvWmuOHWynXVflv3Odj66iRaBJ8MRbfe7XOdfH6ZaZypeVdzNz5pxcaDb+cjdgUgeMfm+ZhgLZmHGjhfTSaDZgK1BVwLbbT6UAjyJLY15Zi9rHzhNQ11+rJBmJG3RGrVB8O5Zpu2AGvq6vpm8nH2efqbmQrlSwuf2bM/hSKkEJrdgSLGn0aNl4+1PIb0rMFMxREZWpt1IvqFwKOuUJ5OkbnvLR8HQ0TJLh61fp/HQ0T4diBAgp5fWF53u7O7LOMIQg17c3VgQuw2TA8MGjFkjzclAOB6wATRqN3bCxtxUBFkFca7XZZSyl9tSNhdwHJx8xdEqSkJkjCePYRnfHrNt4C/OlkRyvy4Zbg3iYq66GG1UV+kMrIdwV5lAp398VIZWjflgG0oFGxymfLs36ph94KXUjsAsqw0HtTuBpDfPKowu3gQoLapQVUJa0nKy0ZiWbYuJSxAtFhzhXZk1Dg3tj4IF4TDuC+JLwiwa+BSuDigm1oWK6QZc5bmXZa2uGs7rZSva9CnxafZ2SrF0GJbRlZzRmhR3penD4SrIGeHoq76zEFZD4aAL2HkXU2zZ6cQ6Og8DIm+iiKpXk5GH38vAlPKfFPzD68JjRo/cNcmj3fi+/8Hz6G893yB+Z/uTkv+f3PR9ozsFJnjVfd2oXviDPNv1dMHc7wrUeEsilIyazgF31/yAhsKFbl3wfWht7HzQ8YfUPzxV4rIsGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">65473ead14c513107f44426af2a6a487</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">5a6c2ee5148513107f44426af2a6a4d0</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>cbb9a227-e1e7-45de-a8e5-440cd4efc17c</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 07:37:51</sys_created_on>
+        <sys_id>2d473ead14c513107f44426af2a6a487</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:07</sys_updated_on>
+        <ui_id>ffb331ea-67aa-4378-8154-8d0b53a66150</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51STU/jMBD9Lz63UT5KlvSGtELiAEgs4oJQNLEnrbWO7bWdlmyU/864SQviyCmZNzPvvfHMyEwfbB/8s7nxXu40276+rZjUEaP/kWnokG2ZDNh5tmIHUH2Mx/FXUUGRZpt1mjew3vDrbA3Xm2xdXgneZBUWcFUmT8iNE36aqFVIbxUMLz9n4HuphMPFpAVH3gI6th2/pcJgsVbQoCKhhYH6paAwq0RbZWnFi7ws8jTNSbIpiybLRQEoSqo7d94tQ397g8hOobvw0ie6yNMVw/eAWiAJtaA8rlgHWkAwbmDb4HoCHIJ41Gq4VOylDkTHYu27l/+JO0vTWNgiTcRxTl7CennIGeZ7Izk+2iCNnpEAjVp6uFF9px9m+3EF2EKvwnkFhPSe+NBGz9HFYqn9szfHp7PgrdSn+ZakMhzUJYIQnGz6gD6uARV2RFR3YK3Uu9o6c5CnZvLSJTtFQdIqcyTReG4J8Gg8oSeC5Jbw3yf4BZyMU9wTDTVPp+nrf33UnedYHNfz0FTguZM23BDdARdz01u815nJz4chkEtPgs8RuztfeUwMtGTJv0JH4/5Gq5/Y9AHG2eOeLwMAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=5a6c2ee5148513107f44426af2a6a4d0"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=5a6c2ee5148513107f44426af2a6a4d0"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_5a6c2ee5148513107f44426af2a6a4d0</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:50:47</sys_created_on>
+        <sys_id>088ca229148513107f44426af2a6a4af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:50:47</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_5a6c2ee5148513107f44426af2a6a4d0</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:50:47</sys_created_on>
+        <sys_id>888ca229148513107f44426af2a6a4ba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:50:47</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_5a6c2ee5148513107f44426af2a6a4d0</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 06:50:47</sys_created_on>
+        <sys_id>f37ca229148513107f44426af2a6a48b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 06:50:47</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_5a6c2ee5148513107f44426af2a6a4d0"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_5a6c2ee5148513107f44426af2a6a4d0"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Automates resolution timestamping and cascades resolution status to linked duplicate grievances when a parent ticket is resolved, and closes or reopens grievances based on citizen confirmation feedback.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>civic_grievance__resolution_amp_citizen_confirmation</internal_name>
+        <label_cache>[{"name":"Updated_1.current.citizen_confirmation","label":"Trigger - Record Updated➛Grievance Record➛Citizen confirmation","reference":"","reference_display":"Citizen confirmation","type":"choice","base_type":"choice","parent_table_name":"x_snc_civic_grie_0_grievance","column_name":"citizen_confirmation","choices":[{"label":"-- None --","used":false,"sequence":-1.0,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"sequence":0.0,"label":"Pending","reference":false,"image":"","rawLabel":"Pending","selected":false,"missing":false,"value":"Pending","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Pending"}}},{"used":false,"sequence":1.0,"label":"Confirmed","reference":false,"image":"","rawLabel":"Confirmed","selected":false,"missing":false,"value":"Confirmed","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Confirmed"}}},{"used":false,"sequence":2.0,"label":"Rejected","reference":false,"image":"","rawLabel":"Rejected","selected":false,"missing":false,"value":"Rejected","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Rejected"}}}],"usedInstances":{"891f6725-1592-4413-b2e1-4df3f8edd0e9":["condition"],"df2b9b64-9bee-4619-aa30-e2d523e2f78d":["condition"]}},{"name":"Updated_1.current.number","label":"Trigger - Record Updated➛Grievance Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_snc_civic_grie_0_grievance","column_name":"number","choices":[{"order":0.0}],"usedInstances":{"321307bc-9739-4235-99cc-b4bf5faf1d26":["resolution_notes"]}},{"name":"739a3014-02ba-4c81-a841-65dcb19e3a56.Records","label":"7 - Look Up Records➛Grievance Records","reference":"x_snc_civic_grie_0_grievance","reference_display":"Grievance","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ffb331ea-67aa-4378-8154-8d0b53a66150.item","label":"8 - For Each➛Grievance Record","reference":"x_snc_civic_grie_0_grievance","reference_display":"Grievance","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"Updated_1.current.sys_id","label":"Trigger - Record Updated➛Grievance Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_snc_civic_grie_0_grievance","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{"321307bc-9739-4235-99cc-b4bf5faf1d26":["resolution_notes"]}},{"name":"Updated_1.current","label":"Trigger - Record Updated➛Grievance Record","reference":"x_snc_civic_grie_0_grievance","reference_display":"Grievance","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"844f3660-726e-4d9b-91f4-2cb622a91d9e":["record"],"704a7a9c-278c-49a1-a6df-561b3e673a53":["record"],"901bc8b3-0b6a-44c6-b401-4c27aff7b9ca":["record"]},"attributes":{"":""}},{"name":"Updated_1.current.resolved_at","label":"Trigger - Record Updated➛Grievance Record➛Resolved at","reference":"","reference_display":"Resolved at","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"x_snc_civic_grie_0_grievance","column_name":"resolved_at","choices":[{"order":0.0}],"usedInstances":{"cbb9a227-e1e7-45de-a8e5-440cd4efc17c":["condition"]}},{"name":"Updated_1.current.state","label":"Trigger - Record Updated➛Grievance Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"x_snc_civic_grie_0_grievance","column_name":"state","choices":[{"label":"-- None --","used":false,"sequence":-1.0,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"sequence":0.0,"label":"Submitted","reference":false,"image":"","rawLabel":"Submitted","selected":false,"missing":false,"value":"Submitted","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Submitted"}}},{"used":false,"sequence":1.0,"label":"Rejected","reference":false,"image":"","rawLabel":"Rejected","selected":false,"missing":false,"value":"Rejected","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Rejected"}}},{"used":false,"sequence":2.0,"label":"Closed","reference":false,"image":"","rawLabel":"Closed","selected":false,"missing":false,"value":"Closed","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Closed"}}},{"used":false,"sequence":3.0,"label":"Resolved","reference":false,"image":"","rawLabel":"Resolved","selected":false,"missing":false,"value":"Resolved","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Resolved"}}},{"used":false,"sequence":4.0,"label":"On Hold","reference":false,"image":"","rawLabel":"On Hold","selected":false,"missing":false,"value":"On Hold","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"On Hold"}}},{"used":false,"sequence":5.0,"label":"In Progress","reference":false,"image":"","rawLabel":"In Progress","selected":false,"missing":false,"value":"In Progress","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"In Progress"}}},{"used":false,"sequence":6.0,"label":"Assigned","reference":false,"image":"","rawLabel":"Assigned","selected":false,"missing":false,"value":"Assigned","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Assigned"}}},{"used":false,"sequence":7.0,"label":"Under Review","reference":false,"image":"","rawLabel":"Under Review","selected":false,"missing":false,"value":"Under Review","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Under Review"}}},{"used":false,"sequence":8.0,"label":"Draft","reference":false,"image":"","rawLabel":"Draft","selected":false,"missing":false,"value":"Draft","parameters":{"name":"x_snc_civic_grie_0_grievance","dependent_values":[""],"dependent_values_map":{"":"Draft"}}}],"usedInstances":{"cbb9a227-e1e7-45de-a8e5-440cd4efc17c":["condition"]}}]</label_cache>
+        <master>true</master>
+        <name>Civic Grievance - Resolution &amp; Citizen Confirmation</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">5a6c2ee5148513107f44426af2a6a4d0</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bca10b25144913107f44426af2a6a4e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=bca10b25144913107f44426af2a6a4e5"/>
+    <sys_variable_value action="delete_multiple" query="document_key=bca10b25144913107f44426af2a6a4e5"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=bca10b25144913107f44426af2a6a4e5"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=bca10b25144913107f44426af2a6a4e5^sys_idNOT IN3ca10b25144913107f44426af2a6a4e6"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>bca10b25144913107f44426af2a6a4e5</id>
+        <name>Civic Grievance - Resolution &amp; Citizen Confirmation</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>3ca10b25144913107f44426af2a6a4e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=3ca10b25144913107f44426af2a6a4e6"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=bca10b25144913107f44426af2a6a4e5^sys_idNOT IN70a10b25144913107f44426af2a6a4fb,bca14b25144913107f44426af2a6a405,f0a10b25144913107f44426af2a6a4e8"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">bca10b25144913107f44426af2a6a4e5</model>
+        <model_id>bca10b25144913107f44426af2a6a4e5</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_bca10b25144913107f44426af2a6a4e5</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>70a10b25144913107f44426af2a6a4fb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=70a10b25144913107f44426af2a6a4fb"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">bca10b25144913107f44426af2a6a4e5</model>
+        <model_id>bca10b25144913107f44426af2a6a4e5</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_bca10b25144913107f44426af2a6a4e5</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>bca14b25144913107f44426af2a6a405</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=bca14b25144913107f44426af2a6a405"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">bca10b25144913107f44426af2a6a4e5</model>
+        <model_id>bca10b25144913107f44426af2a6a4e5</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_bca10b25144913107f44426af2a6a4e5</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>f0a10b25144913107f44426af2a6a4e8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f0a10b25144913107f44426af2a6a4e8"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=bca10b25144913107f44426af2a6a4e5"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bca10b25144913107f44426af2a6a4e5"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=bca10b25144913107f44426af2a6a4e5^sys_idNOT IN38a14b25144913107f44426af2a6a450"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">bca10b25144913107f44426af2a6a4e5</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>38a14b25144913107f44426af2a6a450</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=bca10b25144913107f44426af2a6a4e5^sys_idNOT IN3ca14b25144913107f44426af2a6a440,f0a14b25144913107f44426af2a6a441,b8a14b25144913107f44426af2a6a441,b4a14b25144913107f44426af2a6a442,7ca14b25144913107f44426af2a6a442"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">bca10b25144913107f44426af2a6a4e5</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id>891f6725-1592-4413-b2e1-4df3f8edd0e9</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>3ca14b25144913107f44426af2a6a440</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <ui_id>901bc8b3-0b6a-44c6-b401-4c27aff7b9ca</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXWvbMBT9K0HPxthxGtq8jYSMQddC2+WlK0KWrhOB/DFJTpOF/Pdd27LjpllJoQ8rzC9G90vnHN3zuCNSkAkZgQjCq3DMozCKhkEwvByF8TiKw6GIGEBIPJKxFLBSA8+1wPOaqbIK7HY/CsEsCBr6vNQaMrvfY15IUyi2XbgyjPCVVALzZPL45JGCaZxoQZPJ7ih1LiTFYlBYetdiOsZot0V1FjkvU8RFZRu8dp0zlxl8m2EGmyo4YeAR2FjIBCCQhCkDHklZhixzvSUTq0sMaGDiNlPbrmIlM9sQTdnGyN948yio6hJAZtyJ0B2pE6gJJzNm2T1O5rbUnV655GAaTQQkrFR22o81BbeFlXnWtFgWq7Y7V2Wa3TSKkG5A7z1KgyCgqHhWyBtayf0qf75rQc5lVkviKKqcM9WdmLVaxqWt4OwIKKg1TllRyGxJC52vZd2MUFJ/qfDgJyp/xjuNXGY+4xVuH1Vl/hzjszq8YFpWJL7jGGzee8RszVQxYw5UUEP6q6yQNMQcBVqrUEtA602omrmWhf2CV63BAd97bumD4ZsbBoeFqnfd9JbeWNz4n2UQRGKqcgPi9cKfKnmfA87A1zpgLkEJcwKwc4CFFLFZoA2BlyZ4cMnBwiU7H3yYEcJxUH//7fDv2iG+eGvd+NVhu3ozD5bYUJNxyuVacrrUEmhQ/9aseutX7vjaS73PFWfAbF3xUD//aditMY5j1/3ewU2TcIa4+DA/XH4mJzgan94KfzPA0x+8y2urBgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3ca14b25144913107f44426af2a6a440"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">bca10b25144913107f44426af2a6a4e5</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>df2b9b64-9bee-4619-aa30-e2d523e2f78d</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>f0a14b25144913107f44426af2a6a441</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <ui_id>704a7a9c-278c-49a1-a6df-561b3e673a53</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXU/bMBT9K5WfqyppoYK+TVTdJjGY+HphYLn2TXslx8lsp9BV/e+7Tpy2A4ZA6sOQlpfI98vnHN9zu2Ko2IgdgErS43QoB+lg0E+S/tFBOh0OpmlfDQRAyrrMiByo0oIsrKLzQugqBFar61IJD4qnPVlZC8av15RX6EotljexjCJyjlpRno1u77qsFJYmerBstHqSeiskLaagqfSixfQUo1+W4awKWeWEi2MbPI2d45jpfB1ThpoCnDTpMnj0YBQQkExoB12WC0MsC7tkI28rClgQ6tzo5aZijsY3RHPx6PAX3XyQhLoMiJmMImyOPArUhLOx8OKSJktf2Y1eBUpwjSYKMlFpf7IbawrOS4+FaVq8mOq2u9BVbs4aRdhmwM57VI5AQBl4BuQNrexyXjxctCAnaGpJIkVdSKE3J+G9xWnlA5wVAw21xrkoSzQzXtpigXUzQcl7M02HXqaLB7rT4cz0hAy4e6Sq6E0oPq7DN8JiIPGNxlDzusvc0p1o4dyWCmnIf1YBSUMsUuC1CrUEvN6E0Cwtlv4TXbWACHzdjUuf9F/dMNguVL3rbmfpnaeN/1ElyUBdB4U6F7BAeLgvLRYW/bJJfcHZ/F6ip10wXBYmQ5uLQLpJfyfYpNRzr+x5+vt89wZVWt9NELRyL8gUfechJ1oeeCPbn9a7isnOTUxu3Lc3+6XDpP7+m/DfNeH08LV1k8fb7dqZuTXiI3dGcokLlHxmEXhS/xYivPUzY33eSb3PFW+A2briqn7+l2G3xngaO93t7Zw1iWiIw7354egjOSHS+PBW+JsB7n4DNBbr0nwJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f0a14b25144913107f44426af2a6a441"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">bca10b25144913107f44426af2a6a4e5</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>cbb9a227-e1e7-45de-a8e5-440cd4efc17c</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>b8a14b25144913107f44426af2a6a441</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <ui_id>844f3660-726e-4d9b-91f4-2cb622a91d9e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW8bNxD9KwRPiauudy3HSJSTEddpgTQuYseXKF1wyVmJBZfcklzZqqD/3uHHyoqTGg6aQwNUF4HzxfceZ2Y/bKgUdEaPQZTVi+qET6vp9Kgsj54fV83JtKmOxJQBVHRCNesAIy1wYwWeV0wNwbDZvO8F8yDqquCDtaD9dot+IV2v2Po6h6GFL6US6KezDx8ntGcWK3qwdLa553osJMUaUBj6bsR0H6Nf9+EsDB86xFXL0fgmZ55lD/nlDD2YFOBU5YTCrQctAIG0TDmY0I5pZGnsms68HdBggYkLrda7iKXUPhHt2K2Tf+HNx2WIawGZ8SzC7lhngZK5PWOeXWJl7ge708tIDi5pIqBlg/Kv9m0p4KL30uiU4lmjxmyjhk6/TYrQXYG99xgcgoA+8AzIE632cmlu3o0gz6WOkmSKynCmdifmvZXN4AOcDQUFUeOO9b3Ui7q3ZiVjMkLpioXCQ9Eqc4N3OrnQBeMBd4GqsuIc7WfRfM2sDCR+xTKYvJ1Qt3avFHPujgpqWP85BCSJWKZQRxWiBHXshJDMrez9KV61ggx8O8lNXx492GFw11Cx191e01twRq2w55mfD2U5Fa34MV0F4ncuPb6+rrnRrbQdCzRT1G8IFLX5fDr+db2vm61HMB9n61yCEu4LUuTZ8tAhEQ91kubT8brKTnKdnbsJ+2YjVp2U8ff/oP2XBi1RTLaAea+/w/GhYHp4MNcHB6cc1Xck4D08jQRIIEAGh5yJXwJpRR0tpvkDuC/IZSxAusF5YgFfVxNGYlcWJFS8CL1H9NA1+CcdMW3rwJNmTX6oiNTkJ2uNJT9jE6pwxSUk2SKYFZMq0CUm9oAjuafI0COwHulFWHNazClhLU7eCC+kwy3DOYAZorHELY31+AScpBkeAwt848UC7PgRLWJgeMPIC299GWplZrsqwXg419ms4Ya8Dg2AXQ5XsoMnT4sFpF588vQl3W5326959tAO4C/uRn7voe824G3tNK+5XEleL6yEuox/KxYG8LP99nrP9XWr6hEwx1V1FWfyy7DHbXXf9mY/l7xNjrylnn2zJfX8e1pPmcZ3v5/+6fP/8W8xn1pn9QoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b8a14b25144913107f44426af2a6a441"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">bca10b25144913107f44426af2a6a4e5</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>cbb9a227-e1e7-45de-a8e5-440cd4efc17c</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>b4a14b25144913107f44426af2a6a442</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <ui_id>739a3014-02ba-4c81-a841-65dcb19e3a56</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VXXW/aMBT9KyjPETKD0q5vE1WnSi1IbdeXrrMc26HWTJzZDh9F/PddOx8wSBlsqdRpTyj32r7H555jm8dlIFhwHqC4hxDpnJydItTtItTvdynpRFG3TyMUnXwMwiAhEw4jjdIW20XKITQlMqtixFAIMWFSSRYPRYa0rGq9QJw+C8k0T4Lzx6cwSImG1SzXwflyK3UoHEkiLmHoHdRu3ed4aiD6n3OooQQtv6+LqYMyqDRzULphwOeWJ4wDhphIw8NgQhJGrNKLKqI5YaNErgPPIrGwWuAGz414gXrdD25czGFXlOe56hMXFOXh+IJYcmd1Rm2mi6E5WAN8LKttVkTWcF7AR6twPf7FjSfb4xnfnNBZAd+MxySTdvBnNTvH1vzgauYbHKVWKOh60HV9IZEst69kNkmGeS+DCuFDjdjyzMUrmssMkM1T11DXoaJd8d2zmt2W3bgUicdVJKWiRFZfxFotosw6XpZBzHAsuGRYJFIkrhK0zcmHSz6BCnhC0lQkY5xqNRV+VdjLpD2W8NGOpZo5LsQ4aRPqdt4GYZH2JcQvfPiBaOFYuIFlYHLoCj7D1KIeNlSL1OKZYGNu19XLUUzZGZHf6/KF4nDZKL+9YBUGZmEGkhizJhtkin9kjoOc+oI97Bvlp3gUn2AHU14Q5TTgbUtP99r2ZMuieaM39LJ7fhx9chwAoWRh5BTZihavoSqOjrznfsSvx8elS7SGeaKUd2NHyBlq5gips/iuBY9y4K61nNT+wllvaKA6xx4v/Jyb36i/t/fS6nfWOoMmY80NUGo21N9BCO06oBPm4eNscACW0gY3ZN66rcDUIiycACLlY0/spg2uqmjhgV5jHui9Xw+Uzaq9gcqeNXwBvY1Nmr8Gzva/3tBaZlQlTDiMmz5gWSoFJZZjFX/NYAm2XH5JYROc4U6bZhp4s23AjAVbrb4ZC5nh6L51NQQZKznlLBxIZUB9O2ZqcunjDHkAJ6UhB5uk1BFVvmm3Y9d1C5QPtQZNid6vLf+Rq+mNbqD9IutFaz3ly609N8cmoZiKqaB4rAXHyP9MSeL/IG3Z6PNGqkkbeISlDe4LiFuIC/H7z7pXmZ+29SpD/+er7H3eNwBISFAIzltoVKY9lVNMZWZ8QpPE5Gs1eDs9/QRrghM17BAAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b4a14b25144913107f44426af2a6a442"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">bca10b25144913107f44426af2a6a4e5</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>ffb331ea-67aa-4378-8154-8d0b53a66150</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>7ca14b25144913107f44426af2a6a442</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <ui_id>321307bc-9739-4235-99cc-b4bf5faf1d26</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VwW7bOBD9FYKnNmsrUmS7rnMKmqa7QNsASZpL3RUocmSzoCgtSTnxGv73HVKS46ZpkAI9pMD6ZA5nhu/NzBt93lAp6IzGRyJOXicTniZpehTHR9NRkk/SPDkSKQMAOqCalYCeK6YasHgOf9BgHXMwb+I4FRdgK7UC8bfp/mTMtTeFGFpuZO36y8bJSme6cmC/jSWscVXJnORMqTVZSUZqZkA7sjASVkxz2Gw+1QIfFVkS8cb4y0g3ZQ5mu0VgQtpasfX1c8XHl1IJNNLZ5y8DisFYWAeGzjb3rp7aGcVyUOh6JkEJ+0Cr3Lr2ZwclFsZB1rautb/vgq+6S3LdXVZGeFBJHA8o3DrQAhBPwZSFAS2ZRoaVWdOZMw0aDDBxrtV657GU2mFa6n1vrfwXASSTOPy8dwFIk0PrsTtmXe9ac3HKHLvE/Nw1pnPly0pyJBUKJKBgjXJv9m2tw3nt+9eGOJarPhobW+qPbXnoLkE/KmhpLIKA2rP1+FtyxeWyurnoQZ5JHSrTEVUVTsLuxJwzMm+ch7OhoKDEPFnJ6lrqRVabaiVDMEIpo4XCQ1So6gbftHKhI8Y97ghry6IztJ8G8zUz0pP4gGkweDugdm3fKGbtHRWsYfZP45G0xDoKWahCKEEWxsIHh0k/wadW0FNsbR7znjb88TFnengw1wcHJxyrb4nHe3gSCBBPgDQWORO3BFKILFiq/CtwF5HLkICUjXXEAHZXE0bCVEbEZzz3s0dazRBpSVUUFhzJ1+SPhEhN3hpTGfInDqHyT1xCW7YAZsWk8nRJFWbAkm6mSFMjsBrpBVhzGs0pYQUqr4fnw+GWoQ5ghmgMscvKOGwBJ+0O6B0j7PFiAWan7uDoexh44avHPlfHbJfFGw/nujNruCHv/ADglMOVLOHFy2gB7Sy+eHlMt9vtoNvOI3h0ByR3kjfAUbd723mzKYo8TRNgw8krxoaj9NV0OE3Go+FUxPk4ZZNJMo4jibvhoeX50+vqCVD7dXXRY72PvVtXouJNUI8U93bVaXdD/jrdX1S/ak+N/t9Qz2pDBeA7MeTjxyaMv74bqL2cd4K4zazmGZcryTP/xc7ibPfh/n7+3+1d/ZwQngCzF8JVaP/DsPtP933b+/1Y8rG96JQw/mVKmP5OSuho/PZS+JEAvvwHOiyELa0LAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7ca14b25144913107f44426af2a6a442"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=bca10b25144913107f44426af2a6a4e5"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=bca10b25144913107f44426af2a6a4e5^sys_idNOT IN78a14b25144913107f44426af2a6a43b,70a14b25144913107f44426af2a6a43d,f4a14b25144913107f44426af2a6a43e,38a14b25144913107f44426af2a6a43f"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">495f6e2d148513107f44426af2a6a416</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">bca10b25144913107f44426af2a6a4e5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>78a14b25144913107f44426af2a6a43b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <ui_id>891f6725-1592-4413-b2e1-4df3f8edd0e9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8FYNnQZCs2Gh8CxwEKNA2QJLm0gbCiqRiohSp8mFHFfzvXeplIzGQBM2xN3O4u5wZ79gt0d7V3tk7fWGteFRk9eMhIkIFDD+3REHFyYpQrZhwQisSkS1IH7C2/V4zcJzlaUy9MVy5mGLRH65yrC+FqSC07Pc/fZJkbN1jnOEMJmwtobn/gFF0IyTDjp56DQYZO27Iqn12JRi+dA6LcpEmC5rNl9k8SeafztJimRXpnGXAz5Y4UELBJZaujzSfsME1dYCsM0I9DucvQ+vtCGrDApV5EhH+5LhiSHlVgrQ8IhUo1KxNQ1bOeAQMB3atZDNVbIRyOI2E2ieLboRJSRIqS466KO9vp2M++NrD5SU4QCqeOm+GUrrRgnLbO8J4CV669THWF1zXncquxUEhx24tfaW+9WaQacD4NSLiLZLgdVAauA9CytuN3t2MLK+E6lwZLqWmIKcTOPSu8C7waQmXvMJBeQV1jY7mtdFb0TUjlyp+lHiIS6l3+GjY3xhoIB6jsRBfIX7ZwfdgRFDxFcdgM+6CzS01oh61dY+TfURsY9cSrD1oRHPz3z4w7BUP2vLentDSDbrAh7d8kLGPXiYn74BDfNb9fs+mXZ7dcIv+Duv1LCGvVL8vBGUCZXpO09MhgOxUCGb9br+MwqjrPXlIX8nDgLwpEIvF/zz8cx4CzQKsoHn324/jwk/SBwbiISx+/+hkNhUWud0F7PP4jxMuGtwoQY+hnTa/gqoDtv8LoL41B7sGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a7efe6ed148513107f44426af2a6a4c6</block>
+        <comment/>
+        <connected_to>891f6725-1592-4413-b2e1-4df3f8edd0e9</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">bca10b25144913107f44426af2a6a4e5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>70a14b25144913107f44426af2a6a43d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <ui_id>df2b9b64-9bee-4619-aa30-e2d523e2f78d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYBnQZDkJmh1CxwEKNA2QJLm0gbCiqRsthSp8mFHFfzvXYqSbSRBH0iOvUnD3eXMeEceiPau887e6nNrxUqR8st9QoQKGD4PREHLSUmoVkw4oRVJyAakD9gwfO4YOM6qPKXeGK5cSrHoJ1cV1jfCtBBadruvPssW7Jp/4xTLcQQTtpPQ3718El0LybAhEu/AIF/HDSmHR0eC4UVNBk3+juZ0UZwtiiwr3r7J67NFnRdsARxyHCih5hJLl0eKnzHB9V2ArDNCrab3D1PrzQxqwwKVIksIf3BcMaRcNiAtT0gLCiVr05PSGY+A4cCulOz3FWuhHE4jofbBohlhUpaFyoajLsrj6f61mmyNcHMBDpCKp86bqZSutaDcRkcYb8BLtzzGYsFVN6ocWxzUcu7W0rfqUzSD7AfMvyIi3iIJ3gWlgfskpLlZ6+31zPJSqNGV6VBqCnL/Bg69q70LfAbCJW9xUNVC16GjVWf0RozNyKVNVxJf0kbqLV4atjcFGoinaCykl4hfjPAdGBFUfMQx2Iy7YCtLjehmbePlZJcQ29ulBGsPGtHc6ocPDKPiSVsV7Qkt46BzvHjDJxm75GluqhE4hGcZ1/tkXmV8sGjvtF2P8vH74leNQPFcBE7iZj8NwqzqX9KQ/yENE/JXcTg9/Z+GF6ch0KzBClqN330cFz5IrxiH+7D28dK92VRY5HYbsPfzv0046HGjBD2Gttp8D6oO2O4Xggo5cbcGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">505232e9148513107f44426af2a6a495</block>
+        <comment/>
+        <connected_to>891f6725-1592-4413-b2e1-4df3f8edd0e9</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">bca10b25144913107f44426af2a6a4e5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>f4a14b25144913107f44426af2a6a43e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <ui_id>cbb9a227-e1e7-45de-a8e5-440cd4efc17c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/TMBT9K5WfQKqipGUT9G1qGZrEGNrGJAQjurVvVmuuHfzRrUT571zno61oJb7GG2/x8b3X55z4JBUzwZfBu2tz4py802zy6XbIpI4YPVdMwxLZhHGjhfTSaDZkK1AhYlX1oRTgUeRZwoO1qH3iPAF1/Tmk6VhcojNqheLLoUrbbebg6/rs6vX5++uPNFxIVypY3/zLM/hCKkEFrdgSLGn0aNmk+mFLCqJQpFBkr3jGx6Pj8ShNRy9fZPPj8TwbiTEgZDRQwRwVlU53XDpgnF+XEXLeSn3Xrd92rVc9aKyIVEbpkOGjRy2QSBSgHA7ZEjRJNHbNJt4GAiyCuNBqvalYSO1pGou1j05+wzgpTWNlgaSLY7u7Wead4S1czMADUQncB9uV8oWRHF3riMACgvLTXawtuCgblU2Lh7nqu40KS/2uNYNtBvTvl5DgiASWUWnk3gkprhbm4bJneSp140q3qQwHtVmBJ+/mwUc+FUOFSxqUL6EsydG8tGYlm2biskzuFC2SQpkHOjTe+AR4JJ6QsZCcEj5r4BuwMqo4pzHUTHfB5Y5bWfbamsNZPWRu7aYKnNtqJHPzryEybBV32vLWntjSDDqhg1fYyaiH+1nLG2AbuDdW4grIjsE52HsUg/7yD55NwXEQOPBmMAulkpyS4J7v5+lPRjxpXEaH4jJoU7Afmt6B30lO9pPkdMgvRefo6H9y/jo5keYcnOR581+hcfHj9YTRuY0RaQ/dmM2lI27XETvr/2ZxY003SvJd6MHY+6hqi9XfAXzazy8XBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">65473ead14c513107f44426af2a6a487</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Civic Grievance - Resolution &amp; Citizen Confirmation">bca10b25144913107f44426af2a6a4e5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>cbb9a227-e1e7-45de-a8e5-440cd4efc17c</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>38a14b25144913107f44426af2a6a43f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <ui_id>ffb331ea-67aa-4378-8154-8d0b53a66150</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51TXW+jMBD8L34miI+UK3mrWlWq1F6ltOrLqYoWe0msMzZnm6Qc4r/fOhBa9fGeYMe7szODGZjpfNt592punJN7zTa/3iMmdcDofWAaGmQbJj02jkXsCKoL9TD8yEvIk3S9SrIKVmt+na7gep2uiivBq7TEHK6KeIvcWOHGkUaFdK2C/u3/GfhBKmFxFtmCJW0eLdsM346koAVpKeoyTUqeZ0WeJUlG3FWRV2kmckBREKGCChW1Pszuvpn1fRtKO0mYgcd5Zrug9AgisiRi+OFRC6T1NSiHEWtAC/DG9mzjbUeARRDPWvVLx0FqT3Qs9H44+Zc2pkkSGmskQxynw6XczTlOcH0HHl6ImvvOzq38YCRHN0UhsIZO+duv2NTw3Hpp9DTioVKXaaO6Rv+ckmALweWzEdI5EoFtMBqkzz7ql4M5bS8q76U+hzIfKsNBLRV4b2XV+aBnYKiwIaJdA20r9X7XWnOU52HS0sR7RUVcK3OipeGKxsCD8Jhyhfie8Lsz/AZWBhdPREPDY8Rc724VOPfphULc/emCksnZ7GE3xRBGuJWtv6EFR5zlju/h1k/cS6ZcOpLwGrCHy78SDnq6QZJ/hU7G/g7iP7HxH9BLi751AwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=bca10b25144913107f44426af2a6a4e5"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=bca10b25144913107f44426af2a6a4e5"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bca10b25144913107f44426af2a6a4e5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>3ca10b25144913107f44426af2a6a4f6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bca10b25144913107f44426af2a6a4e5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>78a14b25144913107f44426af2a6a401</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bca10b25144913107f44426af2a6a4e5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:08</sys_created_on>
+        <sys_id>b0a14b25144913107f44426af2a6a40c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:08</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_bca10b25144913107f44426af2a6a4e5"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_bca10b25144913107f44426af2a6a4e5"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>5a6c2ee5148513107f44426af2a6a4d0</sys_id>
+        <latest_snapshot>bca10b25144913107f44426af2a6a4e5</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch3-hotfix1-06-18-2026_06-19-2026_0938.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=5a6c2ee5148513107f44426af2a6a4d0^sys_idNOT IN8da14b25144913107f44426af2a6a464"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.Every</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"8da14b25144913107f44426af2a6a464","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>5a6c2ee5148513107f44426af2a6a4d0</plan_id>
+        <snapshot>13b70f21148913107f44426af2a6a4ef</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:23:09</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8da14b25144913107f44426af2a6a464</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:23:09</sys_updated_on>
+        <trigger display_value="">4da14b25144913107f44426af2a6a462</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=5a6c2ee5148513107f44426af2a6a4d0"/>
+</record_update>

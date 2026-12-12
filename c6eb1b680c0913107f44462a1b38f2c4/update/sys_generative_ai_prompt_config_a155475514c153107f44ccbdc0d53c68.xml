@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_generative_ai_prompt_config">
+    <sys_generative_ai_prompt_config action="INSERT_OR_UPDATE">
+        <ai_config display_value="OneExtend Capability Definition: Civic Grievance Smart Categorizer (Now LLM Service - Now LLM Generic)">e555475514c153107f44ccbdc0d53c65</ai_config>
+        <definition display_value="Civic Grievance Smart Categorizer (Now LLM Service - Now LLM Generic)">2fcc6209188d53107f4415c77f3eb5b3</definition>
+        <filter_properties>{}</filter_properties>
+        <filter_type>default</filter_type>
+        <is_default>false</is_default>
+        <order>0</order>
+        <sys_class_name>sys_generative_ai_prompt_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 14:00:50</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a155475514c153107f44ccbdc0d53c68</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>e555475514c153107f44ccbdc0d53c65</sys_name>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name>sys_generative_ai_prompt_config_a155475514c153107f44ccbdc0d53c68</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 14:14:19</sys_updated_on>
+    </sys_generative_ai_prompt_config>
+</record_update>
