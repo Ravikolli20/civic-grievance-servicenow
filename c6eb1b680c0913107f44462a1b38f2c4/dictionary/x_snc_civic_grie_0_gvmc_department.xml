@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="d5fb6dfce40153107f44e735fbf2451a" extends="sys_import_set_row" label="gvmc department" max_length="40" name="x_snc_civic_grie_0_gvmc_department" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=code" label="code" max_length="40" name="u_code" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=name" label="name" max_length="40" name="u_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=description" label="description" max_length="103" name="u_description" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=active" label="active" max_length="40" name="u_active" type="string"/>
+    </element>
+</database>

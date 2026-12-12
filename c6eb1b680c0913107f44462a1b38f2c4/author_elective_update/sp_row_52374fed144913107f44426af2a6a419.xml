@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_row">
+    <sp_row action="DELETE">
+        <aria_label/>
+        <class_name/>
+        <order>1</order>
+        <semantic_tag/>
+        <sp_column/>
+        <sp_container display_value="Track Grievance - Container 1">0227cbed144913107f44426af2a6a438</sp_container>
+        <sys_class_name>sp_row</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:47:32</sys_created_on>
+        <sys_id>52374fed144913107f44426af2a6a419</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name>sp_row_52374fed144913107f44426af2a6a419</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:47:32</sys_updated_on>
+    </sp_row>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</application>
+        <file_path/>
+        <instance_id>a505706197b0175007d2fd81c153afaa</instance_id>
+        <instance_name>sya-nov-3729-0026</instance_name>
+        <name>sp_row_52374fed144913107f44426af2a6a419</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_row"><sp_row action="INSERT_OR_UPDATE"><aria_label/><class_name/><order>1</order><semantic_tag/><sp_column/><sp_container display_value="Track Grievance - Container 1">0227cbed144913107f44426af2a6a438</sp_container><sys_class_name>sp_row</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-09 08:47:32</sys_created_on><sys_id>52374fed144913107f44426af2a6a419</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1</sys_name><sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package><sys_policy/><sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope><sys_update_name>sp_row_52374fed144913107f44426af2a6a419</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-09 08:47:32</sys_updated_on></sp_row></record_update>]]></payload>
+        <payload_hash>-2052218132</payload_hash>
+        <record_name>1</record_name>
+        <reverted_from/>
+        <source>82eb1b680c0913107f44462a1b38f2ca</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:47:32</sys_created_on>
+        <sys_id>16374fed144913107f44426af2a6a41c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a259fc8ad20000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:47:32</sys_updated_on>
+        <type>Row</type>
+        <update_guid>96374fed43491310d9c59d1d2800a51b</update_guid>
+        <update_guid_history>96374fed43491310d9c59d1d2800a51b:-2052218132</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="1">90480f61148913107f44426af2a6a476</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 08:52:04</sys_created_on>
+        <sys_db_object display_value="" name="sp_row">sp_row</sys_db_object>
+        <sys_id>9f03befc4c8148a086e3c49b61210d10</sys_id>
+        <sys_metadata>52374fed144913107f44426af2a6a419</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_scope_delete display_value="">04f91e6cb2e54c1c8024ee9aaaf9dfc4</sys_scope_delete>
+        <sys_update_name>sp_row_52374fed144913107f44426af2a6a419</sys_update_name>
+        <sys_update_version display_value="sp_row_52374fed144913107f44426af2a6a419">16374fed144913107f44426af2a6a41c</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 08:52:04</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

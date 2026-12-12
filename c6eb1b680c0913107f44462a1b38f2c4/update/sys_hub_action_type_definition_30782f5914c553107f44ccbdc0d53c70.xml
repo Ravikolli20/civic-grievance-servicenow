@@ -1,0 +1,4289 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_action_type_definition">
+    <sys_hub_action_type_definition action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <active>true</active>
+        <annotation/>
+        <attributes>{labelCacheCleanUpExecuted=true}</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Assigns ward and SLA for grievance record.</description>
+        <flow_priority/>
+        <ih_action>false</ih_action>
+        <internal_name>resolve_ward__assign_sla</internal_name>
+        <label_cache>[{"name":"{{action.latitude}}","label":"action➛Latitude","type":"action","ref":"","reference_display":"","base_type":"decimal","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.longitude}}","label":"action➛longitude","type":"action","ref":"","reference_display":"","base_type":"decimal","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.category}}","label":"action➛Category","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.priority}}","label":"action➛Priority","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[55148c61-d73c-494f-9b91-f718545f2dd5].ward}}","label":"step➛Script step➛ward","type":"step","ref":"x_snc_civic_grie_0_ward","reference_display":"Ward","base_type":"reference","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[55148c61-d73c-494f-9b91-f718545f2dd5].assigned_officer}}","label":"step➛Script step➛assigned_officer","type":"step","ref":"sys_user","reference_display":"Officer","base_type":"reference","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"reference","uiUniqueId":"dcbfec30-aac6-4371-ada2-15b167caf0a1"}},{"name":"{{step[55148c61-d73c-494f-9b91-f718545f2dd5].sla_due_date}}","label":"step➛Script step➛sla_due_date","type":"step","ref":"","reference_display":"","base_type":"glide_date_time","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[55148c61-d73c-494f-9b91-f718545f2dd5].assigned_officer.name}}","label":"step➛Script step➛assigned_officer➛Name","type":"step","ref":"","reference_display":"Name","base_type":"string","parent_table_name":"sys_user","column_name":"name","choices":null,"attributes":{}}]</label_cache>
+        <master_snapshot>a65ca751140953107f44ccbdc0d53c7b</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Resolve Ward &amp; Assign SLA</name>
+        <natlang/>
+        <outputs/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <state>published</state>
+        <sys_class_name>sys_hub_action_type_definition</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:34:14</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>30782f5914c553107f44ccbdc0d53c70</sys_id>
+        <sys_mod_count>36</sys_mod_count>
+        <sys_name>Resolve Ward &amp; Assign SLA</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name>sys_hub_action_type_definition_30782f5914c553107f44ccbdc0d53c70</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 15:38:55</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+    </sys_hub_action_type_definition>
+    <sys_translated_text action="delete_multiple" query="documentkey=30782f5914c553107f44ccbdc0d53c70"/>
+    <sys_variable_value action="delete_multiple" query="document_key=30782f5914c553107f44ccbdc0d53c70"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>30782f5914c553107f44ccbdc0d53c70</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:39</sys_created_on>
+        <sys_id>99daa79d14c553107f44ccbdc0d53c34</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:39</sys_updated_on>
+        <value/>
+        <variable display_value="Sla Due Date">19daa79d14c553107f44ccbdc0d53c27</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>30782f5914c553107f44ccbdc0d53c70</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:16</sys_created_on>
+        <sys_id>965ca751140953107f44ccbdc0d53c35</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:16</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Don't Treat as Error">165ca751140953107f44ccbdc0d53c27</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>30782f5914c553107f44ccbdc0d53c70</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:39</sys_created_on>
+        <sys_id>dddaa79d14c553107f44ccbdc0d53c34</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 13:26:35</sys_updated_on>
+        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</value>
+        <variable display_value="Action Status">55daa79d14c553107f44ccbdc0d53c11</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=30782f5914c553107f44ccbdc0d53c70"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>assigned_officer</field>
+        <id>30782f5914c553107f44ccbdc0d53c70</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:39</sys_created_on>
+        <sys_id>51daa79d14c553107f44ccbdc0d53c34</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 17:06:04</sys_updated_on>
+        <table>var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70</table>
+        <value>{{step[55148c61-d73c-494f-9b91-f718545f2dd5].assigned_officer}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sla_due_date</field>
+        <id>30782f5914c553107f44ccbdc0d53c70</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:39</sys_created_on>
+        <sys_id>55daa79d14c553107f44ccbdc0d53c33</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:39</sys_updated_on>
+        <table>var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70</table>
+        <value>{{step[55148c61-d73c-494f-9b91-f718545f2dd5].sla_due_date}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ward</field>
+        <id>30782f5914c553107f44ccbdc0d53c70</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:39</sys_created_on>
+        <sys_id>d9daa79d14c553107f44ccbdc0d53c33</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:39</sys_updated_on>
+        <table>var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70</table>
+        <value>{{step[55148c61-d73c-494f-9b91-f718545f2dd5].ward}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>__action_status__</field>
+        <id>30782f5914c553107f44ccbdc0d53c70</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:39</sys_created_on>
+        <sys_id>d5daa79d14c553107f44ccbdc0d53c34</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:39</sys_updated_on>
+        <table>var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>__dont_treat_as_error__</field>
+        <id>30782f5914c553107f44ccbdc0d53c70</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:16</sys_created_on>
+        <sys_id>d25ca751140953107f44ccbdc0d53c35</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:16</sys_updated_on>
+        <table>var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_step_instance action="delete_multiple" query="action=30782f5914c553107f44ccbdc0d53c70^sys_idNOT IN8dda679d14c553107f44ccbdc0d53cc7"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Resolve Ward &amp; Assign SLA">30782f5914c553107f44ccbdc0d53c70</action>
+        <cid>55148c61-d73c-494f-9b91-f718545f2dd5</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Script step</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>8dda679d14c553107f44ccbdc0d53cc7</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 15:37:29</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=8dda679d14c553107f44ccbdc0d53cc7"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>8dda679d14c553107f44ccbdc0d53cc7</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>95daa79d14c553107f44ccbdc0d53c09</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>8dda679d14c553107f44ccbdc0d53cc7</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>15daa79d14c553107f44ccbdc0d53c0a</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 15:37:29</sys_updated_on>
+        <value>(function execute(inputs, outputs) {&#13;
+    var lat = parseFloat(inputs.latitude);&#13;
+    var lng = parseFloat(inputs.longitude);&#13;
+    var rawCategory = (inputs.category || '').trim();&#13;
+    var categoryKey = rawCategory.toLowerCase();&#13;
+    var priority = (inputs.priority || 'Medium').trim();&#13;
+&#13;
+    // Ray-casting point-in-polygon check (GeoJSON uses [lng, lat])&#13;
+    function isPointInRing(point, ring) {&#13;
+        var x = point[0], y = point[1];&#13;
+        var inside = false;&#13;
+        for (var i = 0, j = ring.length - 1; i &lt; ring.length; j = i++) {&#13;
+            var xi = ring[i][0], yi = ring[i][1];&#13;
+            var xj = ring[j][0], yj = ring[j][1];&#13;
+            var intersect = ((yi &gt; y) !== (yj &gt; y)) &amp;&amp;&#13;
+                            (x &lt; (xj - xi) * (y - yi) / ((yj - yi) || 1e-12) + xi);&#13;
+            if (intersect) inside = !inside;&#13;
+        }&#13;
+        return inside;&#13;
+    }&#13;
+&#13;
+    function isPointInGeoJSON(lngVal, latVal, geoObj) {&#13;
+        if (!geoObj || !geoObj.type || !geoObj.coordinates) return false;&#13;
+        var pt = [lngVal, latVal];&#13;
+&#13;
+        if (geoObj.type === 'Polygon') {&#13;
+            if (!isPointInRing(pt, geoObj.coordinates[0])) return false;&#13;
+            for (var h = 1; h &lt; geoObj.coordinates.length; h++) {&#13;
+                if (isPointInRing(pt, geoObj.coordinates[h])) return false;&#13;
+            }&#13;
+            return true;&#13;
+        }&#13;
+        if (geoObj.type === 'MultiPolygon') {&#13;
+            for (var p = 0; p &lt; geoObj.coordinates.length; p++) {&#13;
+                var poly = geoObj.coordinates[p];&#13;
+                if (isPointInRing(pt, poly[0])) {&#13;
+                    var inHole = false;&#13;
+                    for (var k = 1; k &lt; poly.length; k++) {&#13;
+                        if (isPointInRing(pt, poly[k])) { inHole = true; break; }&#13;
+                    }&#13;
+                    if (!inHole) return true;&#13;
+                }&#13;
+            }&#13;
+        }&#13;
+        return false;&#13;
+    }&#13;
+&#13;
+    // 1. Resolve Ward from the .txt GeoJSON attachment on Ward Boundary&#13;
+    var matchedWardSysId = '';&#13;
+    if (!isNaN(lat) &amp;&amp; !isNaN(lng)) {&#13;
+        var boundaryGr = new GlideRecord('x_snc_civic_grie_0_ward_boundary');&#13;
+        boundaryGr.addActiveQuery();&#13;
+        boundaryGr.setLimit(1);&#13;
+        boundaryGr.query();&#13;
+&#13;
+        if (boundaryGr.next()) {&#13;
+            var attGr = new GlideRecord('sys_attachment');&#13;
+            attGr.addQuery('table_name', 'x_snc_civic_grie_0_ward_boundary');&#13;
+            attGr.addQuery('table_sys_id', boundaryGr.getUniqueValue());&#13;
+            attGr.orderByDesc('sys_created_on');&#13;
+            attGr.setLimit(1);&#13;
+            attGr.query();&#13;
+&#13;
+            if (attGr.next()) {&#13;
+                var gsa = new GlideSysAttachment();&#13;
+                var rawText = gsa.getContent(attGr);&#13;
+                var featureCollection = JSON.parse(rawText);&#13;
+                var features = featureCollection.features || [];&#13;
+&#13;
+                for (var f = 0; f &lt; features.length; f++) {&#13;
+                    if (isPointInGeoJSON(lng, lat, features[f].geometry)) {&#13;
+                        var props = features[f].properties || {};&#13;
+                        var wardNum = parseInt(props.ward_number, 10);&#13;
+&#13;
+                        if (!isNaN(wardNum)) {&#13;
+                            var wardGr = new GlideRecord('x_snc_civic_grie_0_ward');&#13;
+                            wardGr.addQuery('ward_number', wardNum);&#13;
+                            wardGr.setLimit(1);&#13;
+                            wardGr.query();&#13;
+                            if (wardGr.next()) {&#13;
+                                matchedWardSysId = wardGr.getUniqueValue();&#13;
+                            }&#13;
+                        }&#13;
+                        break;&#13;
+                    }&#13;
+                }&#13;
+            }&#13;
+        }&#13;
+    }&#13;
+    outputs.ward = matchedWardSysId;&#13;
+&#13;
+    // 2. Resolve Target Department Name (supports short key, full Department name, or Category Name)&#13;
+    var deptNameMap = {&#13;
+        'water': 'Water Supply Department',&#13;
+        'roads': 'Engineering Department',&#13;
+        'streetlights': 'Electrical Department',&#13;
+        'sanitation': 'Sanitation Department',&#13;
+        'public health': 'Public Health Department'&#13;
+    };&#13;
+&#13;
+    var targetDeptName = deptNameMap[categoryKey] || '';&#13;
+&#13;
+    if (!targetDeptName &amp;&amp; rawCategory) {&#13;
+        if (categoryKey.indexOf('department') !== -1) {&#13;
+            // Input is already a full department name (e.g., "Electrical Department")&#13;
+            targetDeptName = rawCategory;&#13;
+        } else {&#13;
+            // Input is a Category Name (e.g., "Streetlights Damaged") -&gt; look up its mapped Department&#13;
+            var catGr = new GlideRecord('x_snc_civic_grie_0_category');&#13;
+            catGr.addQuery('name', rawCategory);&#13;
+            catGr.setLimit(1);&#13;
+            catGr.query();&#13;
+            if (catGr.next() &amp;&amp; catGr.department) {&#13;
+                targetDeptName = catGr.department.getDisplayValue();&#13;
+            }&#13;
+        }&#13;
+    }&#13;
+&#13;
+    // 3. Assign L1 Officer covering that Department &amp; Ward&#13;
+    var assignedOfficer = '';&#13;
+&#13;
+    if (matchedWardSysId &amp;&amp; targetDeptName) {&#13;
+        // Primary match: Department + Ward list CONTAINS matchedWardSysId (L1 first)&#13;
+        var offGr = new GlideRecord('x_snc_civic_grie_0_officer');&#13;
+        offGr.addActiveQuery();&#13;
+        offGr.addQuery('department.name', 'CONTAINS', targetDeptName);&#13;
+        offGr.addQuery('ward', 'CONTAINS', matchedWardSysId);&#13;
+        offGr.orderBy('escalation_level');&#13;
+        offGr.setLimit(1);&#13;
+        offGr.query();&#13;
+&#13;
+        if (offGr.next()) {&#13;
+            assignedOfficer = offGr.getUniqueValue();&#13;
+        } else {&#13;
+            // Fallback: Any active L1/L2 officer in the SAME Department (never cross-department)&#13;
+            var deptFallback = new GlideRecord('x_snc_civic_grie_0_officer');&#13;
+            deptFallback.addActiveQuery();&#13;
+            deptFallback.addQuery('department.name', 'CONTAINS', targetDeptName);&#13;
+            deptFallback.orderBy('escalation_level');&#13;
+            deptFallback.setLimit(1);&#13;
+            deptFallback.query();&#13;
+&#13;
+            if (deptFallback.next()) {&#13;
+                assignedOfficer = deptFallback.getUniqueValue();&#13;
+            }&#13;
+        }&#13;
+    } else if (targetDeptName) {&#13;
+        // Fallback if GPS coordinates fell outside all ward polygons: assign L1 in target department&#13;
+        var noWardFallback = new GlideRecord('x_snc_civic_grie_0_officer');&#13;
+        noWardFallback.addActiveQuery();&#13;
+        noWardFallback.addQuery('department.name', 'CONTAINS', targetDeptName);&#13;
+        noWardFallback.orderBy('escalation_level');&#13;
+        noWardFallback.setLimit(1);&#13;
+        noWardFallback.query();&#13;
+&#13;
+        if (noWardFallback.next()) {&#13;
+            assignedOfficer = noWardFallback.getUniqueValue();&#13;
+        }&#13;
+    }&#13;
+    outputs.assigned_officer = assignedOfficer;&#13;
+&#13;
+    // 4. Calculate Citizen Charter SLA Due Date&#13;
+    var slaHoursMap = { 'Critical': 6, 'High': 24, 'Medium': 48, 'Low': 72 };&#13;
+    var hours = slaHoursMap[priority] || 48;&#13;
+    var due = new GlideDateTime();&#13;
+    due.addSeconds(hours * 3600);&#13;
+    outputs.sla_due_date = due.getValue();&#13;
+})(inputs, outputs);</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>8dda679d14c553107f44ccbdc0d53cc7</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>11daa79d14c553107f44ccbdc0d53c0d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <value/>
+        <variable display_value="">49da679d14c553107f44ccbdc0d53cda</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>8dda679d14c553107f44ccbdc0d53cc7</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>55daa79d14c553107f44ccbdc0d53c0d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <value/>
+        <variable display_value="">01da679d14c553107f44ccbdc0d53ce0</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=8dda679d14c553107f44ccbdc0d53cc7"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>application</field>
+        <id>8dda679d14c553107f44ccbdc0d53cc7</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>d5daa79d14c553107f44ccbdc0d53c08</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>category</field>
+        <id>8dda679d14c553107f44ccbdc0d53cc7</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>d9daa79d14c553107f44ccbdc0d53c0b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_8dda679d14c553107f44ccbdc0d53cc7</table>
+        <value>{{action.category}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>latitude</field>
+        <id>8dda679d14c553107f44ccbdc0d53cc7</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>d5daa79d14c553107f44ccbdc0d53c0c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_8dda679d14c553107f44ccbdc0d53cc7</table>
+        <value>{{action.latitude}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>longitude</field>
+        <id>8dda679d14c553107f44ccbdc0d53cc7</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>5ddaa79d14c553107f44ccbdc0d53c0c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_8dda679d14c553107f44ccbdc0d53cc7</table>
+        <value>{{action.longitude}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>priority</field>
+        <id>8dda679d14c553107f44ccbdc0d53cc7</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>51daa79d14c553107f44ccbdc0d53c0c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_8dda679d14c553107f44ccbdc0d53cc7</table>
+        <value>{{action.priority}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>script</field>
+        <id>8dda679d14c553107f44ccbdc0d53cc7</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>d1daa79d14c553107f44ccbdc0d53c09</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_8dda679d14c553107f44ccbdc0d53cc7^id=8dda679d14c553107f44ccbdc0d53cc7"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=8dda679d14c553107f44ccbdc0d53cc7"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=8dda679d14c553107f44ccbdc0d53cc7"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=8dda679d14c553107f44ccbdc0d53cc7^sys_idNOT IN01da679d14c553107f44ccbdc0d53ce0,01da679d14c553107f44ccbdc0d53ce4,01da679d14c553107f44ccbdc0d53ce8,49da679d14c553107f44ccbdc0d53cda"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=decimal,uiTypeLabel=Decimal</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>longitude</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Decimal">decimal</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>15</max_length>
+        <model display_value="Script step">8dda679d14c553107f44ccbdc0d53cc7</model>
+        <model_id>8dda679d14c553107f44ccbdc0d53cc7</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_8dda679d14c553107f44ccbdc0d53cc7</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>01da679d14c553107f44ccbdc0d53ce0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>category</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">8dda679d14c553107f44ccbdc0d53cc7</model>
+        <model_id>8dda679d14c553107f44ccbdc0d53cc7</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_8dda679d14c553107f44ccbdc0d53cc7</name>
+        <next_element/>
+        <order>200</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>01da679d14c553107f44ccbdc0d53ce4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>priority</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">8dda679d14c553107f44ccbdc0d53cc7</model>
+        <model_id>8dda679d14c553107f44ccbdc0d53cc7</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_8dda679d14c553107f44ccbdc0d53cc7</name>
+        <next_element/>
+        <order>300</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>01da679d14c553107f44ccbdc0d53ce8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=decimal,uiTypeLabel=Decimal</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>latitude</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Decimal">decimal</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>15</max_length>
+        <model display_value="Script step">8dda679d14c553107f44ccbdc0d53cc7</model>
+        <model_id>8dda679d14c553107f44ccbdc0d53cc7</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_8dda679d14c553107f44ccbdc0d53cc7</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>49da679d14c553107f44ccbdc0d53cda</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=8dda679d14c553107f44ccbdc0d53cc7^sys_idNOT INc5da679d14c553107f44ccbdc0d53cf4,c9da679d14c553107f44ccbdc0d53cfa,cdda679d14c553107f44ccbdc0d53cec"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=dcbfec30-aac6-4371-ada2-15b167caf0a1</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>assigned_officer</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>assigned_officer</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Script step">8dda679d14c553107f44ccbdc0d53cc7</model>
+        <model_id>8dda679d14c553107f44ccbdc0d53cc7</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_8dda679d14c553107f44ccbdc0d53cc7</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_snc_civic_grie_0_officer">x_snc_civic_grie_0_officer</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>c5da679d14c553107f44ccbdc0d53cf4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 17:10:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=glide_date_time,uiTypeLabel=Date/Time,uiUniqueId=7d9c482e-648a-43be-8ba2-57a55ceddda7</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sla_due_date</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">glide_date_time</internal_type>
+        <label>sla_due_date</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Script step">8dda679d14c553107f44ccbdc0d53cc7</model>
+        <model_id>8dda679d14c553107f44ccbdc0d53cc7</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_8dda679d14c553107f44ccbdc0d53cc7</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>c9da679d14c553107f44ccbdc0d53cfa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=be3a6d62-fc19-40af-b5db-30c86f5003e4</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ward</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>ward</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Script step">8dda679d14c553107f44ccbdc0d53cc7</model>
+        <model_id>8dda679d14c553107f44ccbdc0d53cc7</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_8dda679d14c553107f44ccbdc0d53cc7</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_snc_civic_grie_0_ward">x_snc_civic_grie_0_ward</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>cdda679d14c553107f44ccbdc0d53cec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=8dda679d14c553107f44ccbdc0d53cc7"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ward</element>
+        <help/>
+        <hint/>
+        <label>ward</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_8dda679d14c553107f44ccbdc0d53cc7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>85da679d14c553107f44ccbdc0d53cf2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>sla_due_date</element>
+        <help/>
+        <hint/>
+        <label>sla_due_date</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_8dda679d14c553107f44ccbdc0d53cc7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>95da679d14c553107f44ccbdc0d53cfe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>assigned_officer</element>
+        <help/>
+        <hint/>
+        <label>assigned_officer</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_8dda679d14c553107f44ccbdc0d53cc7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>c9da679d14c553107f44ccbdc0d53cf8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_action_input action="delete_multiple" query="model=30782f5914c553107f44ccbdc0d53c70^sys_idNOT IN78da239d14c553107f44ccbdc0d53c59,85da679d14c553107f44ccbdc0d53c71,89da679d14c553107f44ccbdc0d53c78,8dda679d14c553107f44ccbdc0d53c7f"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=decimal,uiTypeLabel=Decimal,uiUniqueId=9f330f58-b74e-443b-b8fe-04fc85219615</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>latitude</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Decimal">decimal</internal_type>
+        <label>Latitude</label>
+        <mandatory>false</mandatory>
+        <max_length>15</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">30782f5914c553107f44ccbdc0d53c70</model>
+        <model_id>30782f5914c553107f44ccbdc0d53c70</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_30782f5914c553107f44ccbdc0d53c70</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:37</sys_created_on>
+        <sys_id>78da239d14c553107f44ccbdc0d53c59</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:37</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=78da239d14c553107f44ccbdc0d53c59"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=decimal,uiTypeLabel=Decimal,uiUniqueId=99e8565b-97f9-4489-8d0a-20a32b393646</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>longitude</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Decimal">decimal</internal_type>
+        <label>longitude</label>
+        <mandatory>false</mandatory>
+        <max_length>15</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">30782f5914c553107f44ccbdc0d53c70</model>
+        <model_id>30782f5914c553107f44ccbdc0d53c70</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_30782f5914c553107f44ccbdc0d53c70</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:37</sys_created_on>
+        <sys_id>85da679d14c553107f44ccbdc0d53c71</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:37</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=85da679d14c553107f44ccbdc0d53c71"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=6ccbcce5-9cf1-4cd8-95bf-6234669b461f</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>category</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Category</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">30782f5914c553107f44ccbdc0d53c70</model>
+        <model_id>30782f5914c553107f44ccbdc0d53c70</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_30782f5914c553107f44ccbdc0d53c70</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:37</sys_created_on>
+        <sys_id>89da679d14c553107f44ccbdc0d53c78</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:37</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=89da679d14c553107f44ccbdc0d53c78"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=69cacf33-4f2d-4886-9629-2794aceda192</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>priority</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Priority</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">30782f5914c553107f44ccbdc0d53c70</model>
+        <model_id>30782f5914c553107f44ccbdc0d53c70</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_30782f5914c553107f44ccbdc0d53c70</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:37</sys_created_on>
+        <sys_id>8dda679d14c553107f44ccbdc0d53c7f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:37</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8dda679d14c553107f44ccbdc0d53c7f"/>
+    <sys_hub_action_output action="delete_multiple" query="model=30782f5914c553107f44ccbdc0d53c70^sys_idNOT IN11daa79d14c553107f44ccbdc0d53c20,165ca751140953107f44ccbdc0d53c27,19daa79d14c553107f44ccbdc0d53c27,55daa79d14c553107f44ccbdc0d53c11,95daa79d14c553107f44ccbdc0d53c18"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=0e8cfb2a-932b-4e08-992a-6fc8e8f4d837</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>sys_user</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>assigned_officer</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Assigned Officer</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">30782f5914c553107f44ccbdc0d53c70</model>
+        <model_id>30782f5914c553107f44ccbdc0d53c70</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_snc_civic_grie_0_officer">x_snc_civic_grie_0_officer</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:39</sys_created_on>
+        <sys_id>11daa79d14c553107f44ccbdc0d53c20</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 17:10:39</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=11daa79d14c553107f44ccbdc0d53c20"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=11daa79d14c553107f44ccbdc0d53c20"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=ebae991a-3867-4123-b0b4-590b2dda8c7d,visible_in_ui=false</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>true</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__dont_treat_as_error__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Don't Treat as Error</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">30782f5914c553107f44ccbdc0d53c70</model>
+        <model_id>30782f5914c553107f44ccbdc0d53c70</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70</name>
+        <next_element/>
+        <order>5</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:16</sys_created_on>
+        <sys_id>165ca751140953107f44ccbdc0d53c27</sys_id>
+        <sys_mod_count>25</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 15:38:53</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=165ca751140953107f44ccbdc0d53c27"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=165ca751140953107f44ccbdc0d53c27"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=glide_date_time,uiTypeLabel=Date/Time,uiUniqueId=00acfc8b-7da0-419e-9cc6-1fb088110f26</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sla_due_date</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">glide_date_time</internal_type>
+        <label>Sla Due Date</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">30782f5914c553107f44ccbdc0d53c70</model>
+        <model_id>30782f5914c553107f44ccbdc0d53c70</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:39</sys_created_on>
+        <sys_id>19daa79d14c553107f44ccbdc0d53c27</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:39</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=19daa79d14c553107f44ccbdc0d53c27"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=19daa79d14c553107f44ccbdc0d53c27"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,co_type_name=FDACTIONSTATUS,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=6934a148-b870-4421-9274-552d27d92c1c</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__action_status__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Action Status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">30782f5914c553107f44ccbdc0d53c70</model>
+        <model_id>30782f5914c553107f44ccbdc0d53c70</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:38</sys_created_on>
+        <sys_id>55daa79d14c553107f44ccbdc0d53c11</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=55daa79d14c553107f44ccbdc0d53c11"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=55daa79d14c553107f44ccbdc0d53c11"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=1c288f91-4166-4cda-a75e-160c34e1ed2e</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>x_snc_civic_grie_0_ward</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ward</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Ward</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">30782f5914c553107f44ccbdc0d53c70</model>
+        <model_id>30782f5914c553107f44ccbdc0d53c70</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_snc_civic_grie_0_ward">x_snc_civic_grie_0_ward</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:39</sys_created_on>
+        <sys_id>95daa79d14c553107f44ccbdc0d53c18</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:39</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=95daa79d14c553107f44ccbdc0d53c18"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=95daa79d14c553107f44ccbdc0d53c18"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=30782f5914c553107f44ccbdc0d53c70"/>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=30782f5914c553107f44ccbdc0d53c70^sys_idNOT IN5ddaa79d14c553107f44ccbdc0d53c36"/>
+    <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
+        <action_type_id display_value="Resolve Ward &amp; Assign SLA">30782f5914c553107f44ccbdc0d53c70</action_type_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:39</sys_created_on>
+        <sys_id>5ddaa79d14c553107f44ccbdc0d53c36</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:39</sys_updated_on>
+    </sys_hub_action_status_metadata>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=5ddaa79d14c553107f44ccbdc0d53c36"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>priority</element>
+        <help/>
+        <hint/>
+        <label>Priority</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_30782f5914c553107f44ccbdc0d53c70</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:37</sys_created_on>
+        <sys_id>41da679d14c553107f44ccbdc0d53c85</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:37</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>latitude</element>
+        <help/>
+        <hint/>
+        <label>Latitude</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_30782f5914c553107f44ccbdc0d53c70</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:37</sys_created_on>
+        <sys_id>49da679d14c553107f44ccbdc0d53c6e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:37</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>longitude</element>
+        <help/>
+        <hint/>
+        <label>longitude</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_30782f5914c553107f44ccbdc0d53c70</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:37</sys_created_on>
+        <sys_id>49da679d14c553107f44ccbdc0d53c76</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:37</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>category</element>
+        <help/>
+        <hint/>
+        <label>Category</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_30782f5914c553107f44ccbdc0d53c70</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:37</sys_created_on>
+        <sys_id>4dda679d14c553107f44ccbdc0d53c7d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:37</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_30782f5914c553107f44ccbdc0d53c70"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__action_status__</element>
+        <help/>
+        <hint/>
+        <label>Action Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:39</sys_created_on>
+        <sys_id>59daa79d14c553107f44ccbdc0d53c16</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:39</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>sla_due_date</element>
+        <help/>
+        <hint/>
+        <label>Sla Due Date</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:39</sys_created_on>
+        <sys_id>59daa79d14c553107f44ccbdc0d53c2b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:39</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:16</sys_created_on>
+        <sys_id>965ca751140953107f44ccbdc0d53c2e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:16</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ward</element>
+        <help/>
+        <hint/>
+        <label>Ward</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:39</sys_created_on>
+        <sys_id>d1daa79d14c553107f44ccbdc0d53c1e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:39</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>assigned_officer</element>
+        <help/>
+        <hint/>
+        <label>Assigned Officer</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:44:39</sys_created_on>
+        <sys_id>d9daa79d14c553107f44ccbdc0d53c25</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:44:39</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_30782f5914c553107f44ccbdc0d53c70"/>
+    <sys_hub_action_plan action="delete_multiple" query="action_id=30782f5914c553107f44ccbdc0d53c70^sys_idNOT INc35ce751140953107f44ccbdc0d53cba"/>
+    <sys_hub_action_plan action="INSERT_OR_UPDATE">
+        <action_id display_value="Resolve Ward &amp; Assign SLA">30782f5914c553107f44ccbdc0d53c70</action_id>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_hub_action_plan","id":"c35ce751140953107f44ccbdc0d53cba","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <snapshot>9c65e871144953107f44426af2a6a44b</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c35ce751140953107f44ccbdc0d53cba</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 15:38:55</sys_updated_on>
+    </sys_hub_action_plan>
+    <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <annotation/>
+        <attributes>{labelCacheCleanUpExecuted=true}</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Assigns ward and SLA for grievance record.</description>
+        <flow_priority/>
+        <internal_name>resolve_ward__assign_sla</internal_name>
+        <label_cache>[{"name":"{{action.latitude}}","label":"action➛Latitude","type":"action","ref":"","reference_display":"","base_type":"decimal","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.longitude}}","label":"action➛longitude","type":"action","ref":"","reference_display":"","base_type":"decimal","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.category}}","label":"action➛Category","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.priority}}","label":"action➛Priority","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[55148c61-d73c-494f-9b91-f718545f2dd5].ward}}","label":"step➛Script step➛ward","type":"step","ref":"x_snc_civic_grie_0_ward","reference_display":"Ward","base_type":"reference","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[55148c61-d73c-494f-9b91-f718545f2dd5].assigned_officer}}","label":"step➛Script step➛assigned_officer","type":"step","ref":"sys_user","reference_display":"Officer","base_type":"reference","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"reference","uiUniqueId":"dcbfec30-aac6-4371-ada2-15b167caf0a1"}},{"name":"{{step[55148c61-d73c-494f-9b91-f718545f2dd5].sla_due_date}}","label":"step➛Script step➛sla_due_date","type":"step","ref":"","reference_display":"","base_type":"glide_date_time","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[55148c61-d73c-494f-9b91-f718545f2dd5].assigned_officer.name}}","label":"step➛Script step➛assigned_officer➛Name","type":"step","ref":"","reference_display":"Name","base_type":"string","parent_table_name":"sys_user","column_name":"name","choices":null,"attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>Resolve Ward &amp; Assign SLA</name>
+        <natlang/>
+        <outputs/>
+        <outputs/>
+        <parent_action display_value="Resolve Ward &amp; Assign SLA">30782f5914c553107f44ccbdc0d53c70</parent_action>
+        <sys_class_name>sys_hub_action_type_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a65ca751140953107f44ccbdc0d53c7b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 17:10:44</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+    </sys_hub_action_type_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=a65ca751140953107f44ccbdc0d53c7b"/>
+    <sys_variable_value action="delete_multiple" query="document_key=a65ca751140953107f44ccbdc0d53c7b"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>a65ca751140953107f44ccbdc0d53c7b</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:19</sys_created_on>
+        <sys_id>b25ce751140953107f44ccbdc0d53cb3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:19</sys_updated_on>
+        <value/>
+        <variable display_value="Sla Due Date">ba5ce751140953107f44ccbdc0d53c84</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>a65ca751140953107f44ccbdc0d53c7b</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:19</sys_created_on>
+        <sys_id>b65ce751140953107f44ccbdc0d53cb3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:19</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Don't Treat as Error">b65ce751140953107f44ccbdc0d53c8a</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>a65ca751140953107f44ccbdc0d53c7b</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:19</sys_created_on>
+        <sys_id>ba5ce751140953107f44ccbdc0d53cb3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 13:26:42</sys_updated_on>
+        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</value>
+        <variable display_value="Action Status">3a5ce751140953107f44ccbdc0d53c63</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=a65ca751140953107f44ccbdc0d53c7b"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>assigned_officer</field>
+        <id>a65ca751140953107f44ccbdc0d53c7b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:19</sys_created_on>
+        <sys_id>765ce751140953107f44ccbdc0d53cb2</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 17:06:12</sys_updated_on>
+        <table>var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b</table>
+        <value>{{step[55148c61-d73c-494f-9b91-f718545f2dd5].assigned_officer}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sla_due_date</field>
+        <id>a65ca751140953107f44ccbdc0d53c7b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:19</sys_created_on>
+        <sys_id>fa5ce751140953107f44ccbdc0d53cb1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:19</sys_updated_on>
+        <table>var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b</table>
+        <value>{{step[55148c61-d73c-494f-9b91-f718545f2dd5].sla_due_date}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ward</field>
+        <id>a65ca751140953107f44ccbdc0d53c7b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:19</sys_created_on>
+        <sys_id>325ce751140953107f44ccbdc0d53cb2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:19</sys_updated_on>
+        <table>var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b</table>
+        <value>{{step[55148c61-d73c-494f-9b91-f718545f2dd5].ward}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>__action_status__</field>
+        <id>a65ca751140953107f44ccbdc0d53c7b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:19</sys_created_on>
+        <sys_id>fe5ce751140953107f44ccbdc0d53cb2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:19</sys_updated_on>
+        <table>var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>__dont_treat_as_error__</field>
+        <id>a65ca751140953107f44ccbdc0d53c7b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:19</sys_created_on>
+        <sys_id>ba5ce751140953107f44ccbdc0d53cb2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:19</sys_updated_on>
+        <table>var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_step_instance action="delete_multiple" query="action=a65ca751140953107f44ccbdc0d53c7b^sys_idNOT IN625ca751140953107f44ccbdc0d53c9b"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Resolve Ward &amp; Assign SLA">a65ca751140953107f44ccbdc0d53c7b</action>
+        <cid>55148c61-d73c-494f-9b91-f718545f2dd5</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Script step</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:17</sys_created_on>
+        <sys_id>625ca751140953107f44ccbdc0d53c9b</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 15:38:55</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=625ca751140953107f44ccbdc0d53c9b"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>625ca751140953107f44ccbdc0d53c9b</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>3e5ce751140953107f44ccbdc0d53c5d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>625ca751140953107f44ccbdc0d53c9b</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>325ce751140953107f44ccbdc0d53c5e</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 15:38:55</sys_updated_on>
+        <value>(function execute(inputs, outputs) {&#13;
+    var lat = parseFloat(inputs.latitude);&#13;
+    var lng = parseFloat(inputs.longitude);&#13;
+    var rawCategory = (inputs.category || '').trim();&#13;
+    var categoryKey = rawCategory.toLowerCase();&#13;
+    var priority = (inputs.priority || 'Medium').trim();&#13;
+&#13;
+    // Ray-casting point-in-polygon check (GeoJSON uses [lng, lat])&#13;
+    function isPointInRing(point, ring) {&#13;
+        var x = point[0], y = point[1];&#13;
+        var inside = false;&#13;
+        for (var i = 0, j = ring.length - 1; i &lt; ring.length; j = i++) {&#13;
+            var xi = ring[i][0], yi = ring[i][1];&#13;
+            var xj = ring[j][0], yj = ring[j][1];&#13;
+            var intersect = ((yi &gt; y) !== (yj &gt; y)) &amp;&amp;&#13;
+                            (x &lt; (xj - xi) * (y - yi) / ((yj - yi) || 1e-12) + xi);&#13;
+            if (intersect) inside = !inside;&#13;
+        }&#13;
+        return inside;&#13;
+    }&#13;
+&#13;
+    function isPointInGeoJSON(lngVal, latVal, geoObj) {&#13;
+        if (!geoObj || !geoObj.type || !geoObj.coordinates) return false;&#13;
+        var pt = [lngVal, latVal];&#13;
+&#13;
+        if (geoObj.type === 'Polygon') {&#13;
+            if (!isPointInRing(pt, geoObj.coordinates[0])) return false;&#13;
+            for (var h = 1; h &lt; geoObj.coordinates.length; h++) {&#13;
+                if (isPointInRing(pt, geoObj.coordinates[h])) return false;&#13;
+            }&#13;
+            return true;&#13;
+        }&#13;
+        if (geoObj.type === 'MultiPolygon') {&#13;
+            for (var p = 0; p &lt; geoObj.coordinates.length; p++) {&#13;
+                var poly = geoObj.coordinates[p];&#13;
+                if (isPointInRing(pt, poly[0])) {&#13;
+                    var inHole = false;&#13;
+                    for (var k = 1; k &lt; poly.length; k++) {&#13;
+                        if (isPointInRing(pt, poly[k])) { inHole = true; break; }&#13;
+                    }&#13;
+                    if (!inHole) return true;&#13;
+                }&#13;
+            }&#13;
+        }&#13;
+        return false;&#13;
+    }&#13;
+&#13;
+    // 1. Resolve Ward from the .txt GeoJSON attachment on Ward Boundary&#13;
+    var matchedWardSysId = '';&#13;
+    if (!isNaN(lat) &amp;&amp; !isNaN(lng)) {&#13;
+        var boundaryGr = new GlideRecord('x_snc_civic_grie_0_ward_boundary');&#13;
+        boundaryGr.addActiveQuery();&#13;
+        boundaryGr.setLimit(1);&#13;
+        boundaryGr.query();&#13;
+&#13;
+        if (boundaryGr.next()) {&#13;
+            var attGr = new GlideRecord('sys_attachment');&#13;
+            attGr.addQuery('table_name', 'x_snc_civic_grie_0_ward_boundary');&#13;
+            attGr.addQuery('table_sys_id', boundaryGr.getUniqueValue());&#13;
+            attGr.orderByDesc('sys_created_on');&#13;
+            attGr.setLimit(1);&#13;
+            attGr.query();&#13;
+&#13;
+            if (attGr.next()) {&#13;
+                var gsa = new GlideSysAttachment();&#13;
+                var rawText = gsa.getContent(attGr);&#13;
+                var featureCollection = JSON.parse(rawText);&#13;
+                var features = featureCollection.features || [];&#13;
+&#13;
+                for (var f = 0; f &lt; features.length; f++) {&#13;
+                    if (isPointInGeoJSON(lng, lat, features[f].geometry)) {&#13;
+                        var props = features[f].properties || {};&#13;
+                        var wardNum = parseInt(props.ward_number, 10);&#13;
+&#13;
+                        if (!isNaN(wardNum)) {&#13;
+                            var wardGr = new GlideRecord('x_snc_civic_grie_0_ward');&#13;
+                            wardGr.addQuery('ward_number', wardNum);&#13;
+                            wardGr.setLimit(1);&#13;
+                            wardGr.query();&#13;
+                            if (wardGr.next()) {&#13;
+                                matchedWardSysId = wardGr.getUniqueValue();&#13;
+                            }&#13;
+                        }&#13;
+                        break;&#13;
+                    }&#13;
+                }&#13;
+            }&#13;
+        }&#13;
+    }&#13;
+    outputs.ward = matchedWardSysId;&#13;
+&#13;
+    // 2. Resolve Target Department Name (supports short key, full Department name, or Category Name)&#13;
+    var deptNameMap = {&#13;
+        'water': 'Water Supply Department',&#13;
+        'roads': 'Engineering Department',&#13;
+        'streetlights': 'Electrical Department',&#13;
+        'sanitation': 'Sanitation Department',&#13;
+        'public health': 'Public Health Department'&#13;
+    };&#13;
+&#13;
+    var targetDeptName = deptNameMap[categoryKey] || '';&#13;
+&#13;
+    if (!targetDeptName &amp;&amp; rawCategory) {&#13;
+        if (categoryKey.indexOf('department') !== -1) {&#13;
+            // Input is already a full department name (e.g., "Electrical Department")&#13;
+            targetDeptName = rawCategory;&#13;
+        } else {&#13;
+            // Input is a Category Name (e.g., "Streetlights Damaged") -&gt; look up its mapped Department&#13;
+            var catGr = new GlideRecord('x_snc_civic_grie_0_category');&#13;
+            catGr.addQuery('name', rawCategory);&#13;
+            catGr.setLimit(1);&#13;
+            catGr.query();&#13;
+            if (catGr.next() &amp;&amp; catGr.department) {&#13;
+                targetDeptName = catGr.department.getDisplayValue();&#13;
+            }&#13;
+        }&#13;
+    }&#13;
+&#13;
+    // 3. Assign L1 Officer covering that Department &amp; Ward&#13;
+    var assignedOfficer = '';&#13;
+&#13;
+    if (matchedWardSysId &amp;&amp; targetDeptName) {&#13;
+        // Primary match: Department + Ward list CONTAINS matchedWardSysId (L1 first)&#13;
+        var offGr = new GlideRecord('x_snc_civic_grie_0_officer');&#13;
+        offGr.addActiveQuery();&#13;
+        offGr.addQuery('department.name', 'CONTAINS', targetDeptName);&#13;
+        offGr.addQuery('ward', 'CONTAINS', matchedWardSysId);&#13;
+        offGr.orderBy('escalation_level');&#13;
+        offGr.setLimit(1);&#13;
+        offGr.query();&#13;
+&#13;
+        if (offGr.next()) {&#13;
+            assignedOfficer = offGr.getUniqueValue();&#13;
+        } else {&#13;
+            // Fallback: Any active L1/L2 officer in the SAME Department (never cross-department)&#13;
+            var deptFallback = new GlideRecord('x_snc_civic_grie_0_officer');&#13;
+            deptFallback.addActiveQuery();&#13;
+            deptFallback.addQuery('department.name', 'CONTAINS', targetDeptName);&#13;
+            deptFallback.orderBy('escalation_level');&#13;
+            deptFallback.setLimit(1);&#13;
+            deptFallback.query();&#13;
+&#13;
+            if (deptFallback.next()) {&#13;
+                assignedOfficer = deptFallback.getUniqueValue();&#13;
+            }&#13;
+        }&#13;
+    } else if (targetDeptName) {&#13;
+        // Fallback if GPS coordinates fell outside all ward polygons: assign L1 in target department&#13;
+        var noWardFallback = new GlideRecord('x_snc_civic_grie_0_officer');&#13;
+        noWardFallback.addActiveQuery();&#13;
+        noWardFallback.addQuery('department.name', 'CONTAINS', targetDeptName);&#13;
+        noWardFallback.orderBy('escalation_level');&#13;
+        noWardFallback.setLimit(1);&#13;
+        noWardFallback.query();&#13;
+&#13;
+        if (noWardFallback.next()) {&#13;
+            assignedOfficer = noWardFallback.getUniqueValue();&#13;
+        }&#13;
+    }&#13;
+    outputs.assigned_officer = assignedOfficer;&#13;
+&#13;
+    // 4. Calculate Citizen Charter SLA Due Date&#13;
+    var slaHoursMap = { 'Critical': 6, 'High': 24, 'Medium': 48, 'Low': 72 };&#13;
+    var hours = slaHoursMap[priority] || 48;&#13;
+    var due = new GlideDateTime();&#13;
+    due.addSeconds(hours * 3600);&#13;
+    outputs.sla_due_date = due.getValue();&#13;
+})(inputs, outputs);</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>625ca751140953107f44ccbdc0d53c9b</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>725ce751140953107f44ccbdc0d53c60</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <value/>
+        <variable display_value="latitude">225ca751140953107f44ccbdc0d53cab</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>625ca751140953107f44ccbdc0d53c9b</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>765ce751140953107f44ccbdc0d53c60</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <value/>
+        <variable display_value="longitude">a65ca751140953107f44ccbdc0d53cb0</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=625ca751140953107f44ccbdc0d53c9b"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>application</field>
+        <id>625ca751140953107f44ccbdc0d53c9b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>765ce751140953107f44ccbdc0d53c5d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>category</field>
+        <id>625ca751140953107f44ccbdc0d53c9b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>fe5ce751140953107f44ccbdc0d53c5e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_625ca751140953107f44ccbdc0d53c9b</table>
+        <value>{{action.category}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>latitude</field>
+        <id>625ca751140953107f44ccbdc0d53c9b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>7a5ce751140953107f44ccbdc0d53c5f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_625ca751140953107f44ccbdc0d53c9b</table>
+        <value>{{action.latitude}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>longitude</field>
+        <id>625ca751140953107f44ccbdc0d53c9b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>be5ce751140953107f44ccbdc0d53c5f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_625ca751140953107f44ccbdc0d53c9b</table>
+        <value>{{action.longitude}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>priority</field>
+        <id>625ca751140953107f44ccbdc0d53c9b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>365ce751140953107f44ccbdc0d53c5f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_625ca751140953107f44ccbdc0d53c9b</table>
+        <value>{{action.priority}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>script</field>
+        <id>625ca751140953107f44ccbdc0d53c9b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>7a5ce751140953107f44ccbdc0d53c5d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_625ca751140953107f44ccbdc0d53c9b^id=625ca751140953107f44ccbdc0d53c9b"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=625ca751140953107f44ccbdc0d53c9b"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=625ca751140953107f44ccbdc0d53c9b"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=625ca751140953107f44ccbdc0d53c9b^sys_idNOT IN225ca751140953107f44ccbdc0d53cab,a25ca751140953107f44ccbdc0d53cb5,a65ca751140953107f44ccbdc0d53cb0,ae5ca751140953107f44ccbdc0d53cb9"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=decimal,uiTypeLabel=Decimal</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>latitude</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Decimal">decimal</internal_type>
+        <label>latitude</label>
+        <mandatory>true</mandatory>
+        <max_length>15</max_length>
+        <model display_value="Script step">625ca751140953107f44ccbdc0d53c9b</model>
+        <model_id>625ca751140953107f44ccbdc0d53c9b</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_625ca751140953107f44ccbdc0d53c9b</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:17</sys_created_on>
+        <sys_id>225ca751140953107f44ccbdc0d53cab</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>category</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>category</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">625ca751140953107f44ccbdc0d53c9b</model>
+        <model_id>625ca751140953107f44ccbdc0d53c9b</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_625ca751140953107f44ccbdc0d53c9b</name>
+        <next_element/>
+        <order>200</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:17</sys_created_on>
+        <sys_id>a25ca751140953107f44ccbdc0d53cb5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=decimal,uiTypeLabel=Decimal</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>longitude</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Decimal">decimal</internal_type>
+        <label>longitude</label>
+        <mandatory>true</mandatory>
+        <max_length>15</max_length>
+        <model display_value="Script step">625ca751140953107f44ccbdc0d53c9b</model>
+        <model_id>625ca751140953107f44ccbdc0d53c9b</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_625ca751140953107f44ccbdc0d53c9b</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:17</sys_created_on>
+        <sys_id>a65ca751140953107f44ccbdc0d53cb0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>priority</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>priority</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">625ca751140953107f44ccbdc0d53c9b</model>
+        <model_id>625ca751140953107f44ccbdc0d53c9b</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_625ca751140953107f44ccbdc0d53c9b</name>
+        <next_element/>
+        <order>300</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:17</sys_created_on>
+        <sys_id>ae5ca751140953107f44ccbdc0d53cb9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=625ca751140953107f44ccbdc0d53c9b^sys_idNOT IN3a5ce751140953107f44ccbdc0d53c39,aa5ce751140953107f44ccbdc0d53c34,e65ca751140953107f44ccbdc0d53cbf"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=glide_date_time,uiTypeLabel=Date/Time,uiUniqueId=7d9c482e-648a-43be-8ba2-57a55ceddda7</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sla_due_date</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">glide_date_time</internal_type>
+        <label>sla_due_date</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Script step">625ca751140953107f44ccbdc0d53c9b</model>
+        <model_id>625ca751140953107f44ccbdc0d53c9b</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_625ca751140953107f44ccbdc0d53c9b</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>3a5ce751140953107f44ccbdc0d53c39</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=dcbfec30-aac6-4371-ada2-15b167caf0a1</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>assigned_officer</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>assigned_officer</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Script step">625ca751140953107f44ccbdc0d53c9b</model>
+        <model_id>625ca751140953107f44ccbdc0d53c9b</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_625ca751140953107f44ccbdc0d53c9b</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_snc_civic_grie_0_officer">x_snc_civic_grie_0_officer</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>aa5ce751140953107f44ccbdc0d53c34</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 17:10:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=be3a6d62-fc19-40af-b5db-30c86f5003e4</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ward</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>ward</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Script step">625ca751140953107f44ccbdc0d53c9b</model>
+        <model_id>625ca751140953107f44ccbdc0d53c9b</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_625ca751140953107f44ccbdc0d53c9b</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_snc_civic_grie_0_ward">x_snc_civic_grie_0_ward</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:17</sys_created_on>
+        <sys_id>e65ca751140953107f44ccbdc0d53cbf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=625ca751140953107f44ccbdc0d53c9b"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>sla_due_date</element>
+        <help/>
+        <hint/>
+        <label>sla_due_date</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_625ca751140953107f44ccbdc0d53c9b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>7a5ce751140953107f44ccbdc0d53c3c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ward</element>
+        <help/>
+        <hint/>
+        <label>ward</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_625ca751140953107f44ccbdc0d53c9b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>ae5ca751140953107f44ccbdc0d53cc2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>assigned_officer</element>
+        <help/>
+        <hint/>
+        <label>assigned_officer</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_625ca751140953107f44ccbdc0d53c9b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>fa5ce751140953107f44ccbdc0d53c37</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_action_input action="delete_multiple" query="model=a65ca751140953107f44ccbdc0d53c7b^sys_idNOT INe25ca751140953107f44ccbdc0d53c90,e65ca751140953107f44ccbdc0d53c7e,e65ca751140953107f44ccbdc0d53c8a,ea5ca751140953107f44ccbdc0d53c84"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=69cacf33-4f2d-4886-9629-2794aceda192</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>priority</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Priority</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">a65ca751140953107f44ccbdc0d53c7b</model>
+        <model_id>a65ca751140953107f44ccbdc0d53c7b</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_input_a65ca751140953107f44ccbdc0d53c7b</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:17</sys_created_on>
+        <sys_id>e25ca751140953107f44ccbdc0d53c90</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e25ca751140953107f44ccbdc0d53c90"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=decimal,uiTypeLabel=Decimal,uiUniqueId=9f330f58-b74e-443b-b8fe-04fc85219615</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>latitude</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Decimal">decimal</internal_type>
+        <label>Latitude</label>
+        <mandatory>false</mandatory>
+        <max_length>15</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">a65ca751140953107f44ccbdc0d53c7b</model>
+        <model_id>a65ca751140953107f44ccbdc0d53c7b</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_input_a65ca751140953107f44ccbdc0d53c7b</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:17</sys_created_on>
+        <sys_id>e65ca751140953107f44ccbdc0d53c7e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e65ca751140953107f44ccbdc0d53c7e"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=6ccbcce5-9cf1-4cd8-95bf-6234669b461f</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>category</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Category</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">a65ca751140953107f44ccbdc0d53c7b</model>
+        <model_id>a65ca751140953107f44ccbdc0d53c7b</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_input_a65ca751140953107f44ccbdc0d53c7b</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:17</sys_created_on>
+        <sys_id>e65ca751140953107f44ccbdc0d53c8a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e65ca751140953107f44ccbdc0d53c8a"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=decimal,uiTypeLabel=Decimal,uiUniqueId=99e8565b-97f9-4489-8d0a-20a32b393646</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>longitude</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Decimal">decimal</internal_type>
+        <label>longitude</label>
+        <mandatory>false</mandatory>
+        <max_length>15</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">a65ca751140953107f44ccbdc0d53c7b</model>
+        <model_id>a65ca751140953107f44ccbdc0d53c7b</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_input_a65ca751140953107f44ccbdc0d53c7b</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:17</sys_created_on>
+        <sys_id>ea5ca751140953107f44ccbdc0d53c84</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ea5ca751140953107f44ccbdc0d53c84"/>
+    <sys_hub_action_output action="delete_multiple" query="model=a65ca751140953107f44ccbdc0d53c7b^sys_idNOT IN3a5ce751140953107f44ccbdc0d53c63,b25ce751140953107f44ccbdc0d53c76,b65ce751140953107f44ccbdc0d53c7d,b65ce751140953107f44ccbdc0d53c8a,ba5ce751140953107f44ccbdc0d53c84"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,co_type_name=FDACTIONSTATUS,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=6934a148-b870-4421-9274-552d27d92c1c</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__action_status__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Action Status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">a65ca751140953107f44ccbdc0d53c7b</model>
+        <model_id>a65ca751140953107f44ccbdc0d53c7b</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>3a5ce751140953107f44ccbdc0d53c63</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3a5ce751140953107f44ccbdc0d53c63"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=3a5ce751140953107f44ccbdc0d53c63"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=1c288f91-4166-4cda-a75e-160c34e1ed2e</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>x_snc_civic_grie_0_ward</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ward</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Ward</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">a65ca751140953107f44ccbdc0d53c7b</model>
+        <model_id>a65ca751140953107f44ccbdc0d53c7b</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_snc_civic_grie_0_ward">x_snc_civic_grie_0_ward</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>b25ce751140953107f44ccbdc0d53c76</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b25ce751140953107f44ccbdc0d53c76"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=b25ce751140953107f44ccbdc0d53c76"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=0e8cfb2a-932b-4e08-992a-6fc8e8f4d837</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>sys_user</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>assigned_officer</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Assigned Officer</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">a65ca751140953107f44ccbdc0d53c7b</model>
+        <model_id>a65ca751140953107f44ccbdc0d53c7b</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_snc_civic_grie_0_officer">x_snc_civic_grie_0_officer</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>b65ce751140953107f44ccbdc0d53c7d</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 17:10:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b65ce751140953107f44ccbdc0d53c7d"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=b65ce751140953107f44ccbdc0d53c7d"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=ebae991a-3867-4123-b0b4-590b2dda8c7d,visible_in_ui=false</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>true</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__dont_treat_as_error__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Don't Treat as Error</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">a65ca751140953107f44ccbdc0d53c7b</model>
+        <model_id>a65ca751140953107f44ccbdc0d53c7b</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b</name>
+        <next_element/>
+        <order>5</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>b65ce751140953107f44ccbdc0d53c8a</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 15:38:55</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b65ce751140953107f44ccbdc0d53c8a"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=b65ce751140953107f44ccbdc0d53c8a"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=glide_date_time,uiTypeLabel=Date/Time,uiUniqueId=00acfc8b-7da0-419e-9cc6-1fb088110f26</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sla_due_date</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">glide_date_time</internal_type>
+        <label>Sla Due Date</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Resolve Ward &amp; Assign SLA">a65ca751140953107f44ccbdc0d53c7b</model>
+        <model_id>a65ca751140953107f44ccbdc0d53c7b</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>ba5ce751140953107f44ccbdc0d53c84</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ba5ce751140953107f44ccbdc0d53c84"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ba5ce751140953107f44ccbdc0d53c84"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=a65ca751140953107f44ccbdc0d53c7b"/>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=a65ca751140953107f44ccbdc0d53c7b^sys_idNOT IN875ce751140953107f44ccbdc0d53cb5"/>
+    <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
+        <action_type_id display_value="Resolve Ward &amp; Assign SLA">a65ca751140953107f44ccbdc0d53c7b</action_type_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:19</sys_created_on>
+        <sys_id>875ce751140953107f44ccbdc0d53cb5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:19</sys_updated_on>
+    </sys_hub_action_status_metadata>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=875ce751140953107f44ccbdc0d53cb5"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>priority</element>
+        <help/>
+        <hint/>
+        <label>Priority</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_a65ca751140953107f44ccbdc0d53c7b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:17</sys_created_on>
+        <sys_id>a25ca751140953107f44ccbdc0d53c94</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:17</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>category</element>
+        <help/>
+        <hint/>
+        <label>Category</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_a65ca751140953107f44ccbdc0d53c7b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:17</sys_created_on>
+        <sys_id>e65ca751140953107f44ccbdc0d53c8e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:17</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>longitude</element>
+        <help/>
+        <hint/>
+        <label>longitude</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_a65ca751140953107f44ccbdc0d53c7b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:17</sys_created_on>
+        <sys_id>ea5ca751140953107f44ccbdc0d53c88</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:17</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>latitude</element>
+        <help/>
+        <hint/>
+        <label>Latitude</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_a65ca751140953107f44ccbdc0d53c7b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:17</sys_created_on>
+        <sys_id>ee5ca751140953107f44ccbdc0d53c82</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:17</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_a65ca751140953107f44ccbdc0d53c7b"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__action_status__</element>
+        <help/>
+        <hint/>
+        <label>Action Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>b65ce751140953107f44ccbdc0d53c74</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ward</element>
+        <help/>
+        <hint/>
+        <label>Ward</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>ba5ce751140953107f44ccbdc0d53c7b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>sla_due_date</element>
+        <help/>
+        <hint/>
+        <label>Sla Due Date</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>ba5ce751140953107f44ccbdc0d53c88</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>assigned_officer</element>
+        <help/>
+        <hint/>
+        <label>Assigned Officer</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>be5ce751140953107f44ccbdc0d53c82</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 16:51:18</sys_created_on>
+        <sys_id>fe5ce751140953107f44ccbdc0d53c9d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 16:51:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_a65ca751140953107f44ccbdc0d53c7b"/>
+    <sys_hub_action_type_definition action="UPDATE">
+        <sys_id>30782f5914c553107f44ccbdc0d53c70</sys_id>
+        <latest_snapshot>a65ca751140953107f44ccbdc0d53c7b</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch3-hotfix1-06-18-2026_06-19-2026_0938.zip</compiler_build>
+    </sys_hub_action_type_definition>
+</record_update>

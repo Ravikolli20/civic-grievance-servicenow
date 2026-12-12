@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container">
+    <sp_container action="DELETE">
+        <aria_label/>
+        <background_color/>
+        <background_image/>
+        <background_style>default</background_style>
+        <bootstrap_alt>false</bootstrap_alt>
+        <class_name/>
+        <container_class_name/>
+        <name>Civic Grievance Home - Container 2</name>
+        <order>2</order>
+        <semantic_tag/>
+        <sp_page display_value="civic_grievance_home">49037409180913107f4415c77f3eb509</sp_page>
+        <subheader>false</subheader>
+        <sys_class_name>sp_container</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 11:16:09</sys_created_on>
+        <sys_id>7b06d50d184153107f4415c77f3eb547</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Civic Grievance Home - Container 2</sys_name>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name>sp_container_7b06d50d184153107f4415c77f3eb547</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 11:16:09</sys_updated_on>
+        <title/>
+        <width>container</width>
+    </sp_container>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</application>
+        <file_path/>
+        <instance_id>a505706197b0175007d2fd81c153afaa</instance_id>
+        <instance_name>sya-nov-3729-0026</instance_name>
+        <name>sp_container_7b06d50d184153107f4415c77f3eb547</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container"><sp_container action="INSERT_OR_UPDATE"><aria_label/><background_color/><background_image/><background_style>default</background_style><bootstrap_alt>false</bootstrap_alt><class_name/><container_class_name/><name>Civic Grievance Home - Container 2</name><order>2</order><semantic_tag/><sp_page display_value="civic_grievance_home">49037409180913107f4415c77f3eb509</sp_page><subheader>false</subheader><sys_class_name>sp_container</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-07 11:16:09</sys_created_on><sys_id>7b06d50d184153107f4415c77f3eb547</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Civic Grievance Home - Container 2</sys_name><sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package><sys_policy/><sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope><sys_update_name>sp_container_7b06d50d184153107f4415c77f3eb547</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-07 11:16:09</sys_updated_on><title/><width>container</width></sp_container></record_update>]]></payload>
+        <payload_hash>895076011</payload_hash>
+        <record_name>Civic Grievance Home - Container 2</record_name>
+        <reverted_from/>
+        <source>82eb1b680c0913107f44462a1b38f2ca</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 11:16:09</sys_created_on>
+        <sys_id>bb06d50d184153107f4415c77f3eb54a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a25037e4240000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 11:16:09</sys_updated_on>
+        <type>Container</type>
+        <update_guid>bb06d50d4f4153100c287c20316c4849</update_guid>
+        <update_guid_history>bb06d50d4f4153100c287c20316c4849:895076011</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Civic Grievance Home - Container 2">6116114d184153107f4415c77f3eb536</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 11:16:16</sys_created_on>
+        <sys_db_object display_value="" name="sp_container">sp_container</sys_db_object>
+        <sys_id>a520270771ed42b3a9325621a7628dd1</sys_id>
+        <sys_metadata>7b06d50d184153107f4415c77f3eb547</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Civic Grievance Home - Container 2</sys_name>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_scope_delete display_value="">04f91e6cb2e54c1c8024ee9aaaf9dfc4</sys_scope_delete>
+        <sys_update_name>sp_container_7b06d50d184153107f4415c77f3eb547</sys_update_name>
+        <sys_update_version display_value="sp_container_7b06d50d184153107f4415c77f3eb547">bb06d50d184153107f4415c77f3eb54a</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 11:16:16</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

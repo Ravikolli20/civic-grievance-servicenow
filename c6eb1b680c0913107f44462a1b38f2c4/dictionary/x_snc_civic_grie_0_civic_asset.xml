@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="1e49a43ce44513107f44e735fbf24553" label="Civic Asset" max_length="40" name="x_snc_civic_grie_0_civic_asset" type="collection">
+        <element label="Name" mandatory="true" max_length="40" name="name" type="string"/>
+        <element label="Active" mandatory="true" max_length="40" name="active" type="boolean"/>
+        <element label="Ward" mandatory="true" max_length="32" name="ward" reference="x_snc_civic_grie_0_ward" type="reference"/>
+        <element label="Asset tag" mandatory="true" max_length="40" name="asset_tag" type="string"/>
+        <element choice="1" label="Asset type" mandatory="true" max_length="40" name="asset_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Public building (sports)" sequence="0" value="Public building (sports)"/>
+                <element inactive_on_update="false" label="Road" sequence="0" value="Road"/>
+                <element inactive_on_update="false" label="Water facility (office)" sequence="0" value="Water facility (office)"/>
+                <element inactive_on_update="false" label="Public building (head office)" sequence="0" value="Public building (head office)"/>
+                <element inactive_on_update="false" label="Water Pipeline" sequence="3" value="Water Pipeline"/>
+                <element inactive_on_update="false" label="Water Tank" sequence="7" value="Water Tank"/>
+                <element inactive_on_update="false" label="Streetlight" sequence="1" value="Streetlight"/>
+                <element inactive_on_update="false" label="Garbage Bin" sequence="4" value="Garbage Bin"/>
+                <element inactive_on_update="false" label="Footpath" sequence="8" value="Footpath"/>
+                <element inactive_on_update="false" label="Public Toilet" sequence="5" value="Public Toilet"/>
+                <element inactive_on_update="false" label="Other" sequence="9" value="Other"/>
+                <element inactive_on_update="false" label="Drainage" sequence="2" value="Drainage"/>
+                <element inactive_on_update="false" label="Park" sequence="6" value="Park"/>
+                <element inactive_on_update="false" label="Public building (zonal office)" sequence="0" value="Public building (zonal office)"/>
+            </choice>
+        </element>
+        <element label="Location description" max_length="40" name="location_description" type="string"/>
+        <element label="latitude" max_length="20" name="latitude" type="decimal"/>
+        <element label="longitude" max_length="20" name="longitude" type="decimal"/>
+        <index name="index">
+            <element name="asset_tag"/>
+        </index>
+        <index name="index2">
+            <element name="ward"/>
+        </index>
+    </element>
+</database>

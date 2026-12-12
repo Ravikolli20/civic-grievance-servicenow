@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="operational_role" table="x_snc_civic_grie_0_officer" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>operational_role</element>
+            <name>x_snc_civic_grie_0_officer</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 04:29:14</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>operational_role</sys_name>
+            <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+            <sys_update_name>sys_choice_x_snc_civic_grie_0_officer_operational_role</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 04:29:14</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>operational_role</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Sanitation Inspector</label>
+            <language>en</language>
+            <name>x_snc_civic_grie_0_officer</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 04:29:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 04:29:14</sys_updated_on>
+            <value>Sanitation Inspector</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>operational_role</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Field Officer</label>
+            <language>en</language>
+            <name>x_snc_civic_grie_0_officer</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 04:29:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 04:29:14</sys_updated_on>
+            <value>Field Officer</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>operational_role</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Civil Engineer</label>
+            <language>en</language>
+            <name>x_snc_civic_grie_0_officer</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 04:29:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 04:29:14</sys_updated_on>
+            <value>Civil Engineer</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>operational_role</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Field Supervisor</label>
+            <language>en</language>
+            <name>x_snc_civic_grie_0_officer</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 04:29:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 04:29:14</sys_updated_on>
+            <value>Field Supervisor</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>operational_role</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>water Technician</label>
+            <language>en</language>
+            <name>x_snc_civic_grie_0_officer</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 04:29:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 04:29:14</sys_updated_on>
+            <value>water Technician</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>operational_role</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Water Supervisor</label>
+            <language>en</language>
+            <name>x_snc_civic_grie_0_officer</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 04:29:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 04:29:14</sys_updated_on>
+            <value>Water Supervisor</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>operational_role</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Electrical Technician</label>
+            <language>en</language>
+            <name>x_snc_civic_grie_0_officer</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 04:29:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 04:29:14</sys_updated_on>
+            <value>Electrical Technician</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>operational_role</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Electrical Supervisor</label>
+            <language>en</language>
+            <name>x_snc_civic_grie_0_officer</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 04:29:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 04:29:14</sys_updated_on>
+            <value>Electrical Supervisor</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>operational_role</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Health Inspector</label>
+            <language>en</language>
+            <name>x_snc_civic_grie_0_officer</name>
+            <sequence>8</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 04:29:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 04:29:14</sys_updated_on>
+            <value>Health Inspector</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>operational_role</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Health Supervisor</label>
+            <language>en</language>
+            <name>x_snc_civic_grie_0_officer</name>
+            <sequence>9</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 04:29:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 04:29:14</sys_updated_on>
+            <value>Health Supervisor</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>operational_role</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Sanitation Supervisor</label>
+            <language>en</language>
+            <name>x_snc_civic_grie_0_officer</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 12:50:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 12:51:03</sys_updated_on>
+            <value>Sanitation Supervisor</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>operational_role</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Senior Supervisor</label>
+            <language>en</language>
+            <name>x_snc_civic_grie_0_officer</name>
+            <sequence>11</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 13:14:05</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 13:14:39</sys_updated_on>
+            <value>Senior Supervisor</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>operational_role</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Electrical Inspector</label>
+            <language>en</language>
+            <name>x_snc_civic_grie_0_officer</name>
+            <sequence>12</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 13:17:36</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 13:17:42</sys_updated_on>
+            <value>Electrical Inspector</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

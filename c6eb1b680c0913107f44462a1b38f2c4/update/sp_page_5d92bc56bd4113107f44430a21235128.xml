@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_page">
+    <sp_page action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <css/>
+        <draft>false</draft>
+        <dynamic_title_structure/>
+        <human_readable_url_structure/>
+        <id>command_center</id>
+        <internal>false</internal>
+        <omit_watcher>false</omit_watcher>
+        <public>false</public>
+        <roles>x_snc_civic_grie_0.officer_user,x_snc_civic_grie_0.admin</roles>
+        <seo_script/>
+        <short_description>Executive analytics command center for the Municipal Commissioner displaying real-time Citizen Chart</short_description>
+        <sys_class_name>sp_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 05:55:24</sys_created_on>
+        <sys_id>5d92bc56bd4113107f44430a21235128</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>command_center</sys_name>
+        <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+        <sys_update_name>sp_page_5d92bc56bd4113107f44430a21235128</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 07:07:08</sys_updated_on>
+        <title>Command Center</title>
+        <use_seo_script>false</use_seo_script>
+    </sp_page>
+    <sys_translated_text action="delete_multiple" query="documentkey=5d92bc56bd4113107f44430a21235128"/>
+</record_update>

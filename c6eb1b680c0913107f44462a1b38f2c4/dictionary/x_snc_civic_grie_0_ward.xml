@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="16b6283ce40513107f44e735fbf245ca" label="Ward" max_length="40" name="x_snc_civic_grie_0_ward" type="collection">
+        <element label="zone" max_length="40" name="zone" type="string"/>
+        <element label="Boundary description" max_length="1000" name="boundary_description" type="string"/>
+        <element label="Active" mandatory="true" max_length="40" name="active" type="boolean"/>
+        <element display="true" label="Ward number" mandatory="true" max_length="40" name="ward_number" type="integer"/>
+        <index name="index">
+            <element name="boundary_description"/>
+            <element name="ward_number"/>
+        </index>
+    </element>
+</database>

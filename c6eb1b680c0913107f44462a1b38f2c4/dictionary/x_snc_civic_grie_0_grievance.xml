@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="33da60b4e48513107f44e735fbf245be" label="Grievance" max_length="40" name="x_snc_civic_grie_0_grievance" type="collection">
+        <element label="latitude" max_length="20" name="latitude" type="decimal"/>
+        <element label="Description" mandatory="true" max_length="4000" name="description" type="string"/>
+        <element label="Short description" mandatory="true" max_length="2500" name="short_description" type="string"/>
+        <element choice="1" label="State" mandatory="true" max_length="40" name="state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Resolved" sequence="3" value="Resolved"/>
+                <element inactive_on_update="false" label="Under Review" sequence="7" value="Under Review"/>
+                <element inactive_on_update="false" label="Assigned" sequence="6" value="Assigned"/>
+                <element inactive_on_update="false" label="Closed" sequence="2" value="Closed"/>
+                <element inactive_on_update="false" label="Rejected" sequence="1" value="Rejected"/>
+                <element inactive_on_update="false" label="In Progress" sequence="5" value="In Progress"/>
+                <element inactive_on_update="false" label="Draft" sequence="8" value="Draft"/>
+                <element inactive_on_update="false" label="Submitted" sequence="0" value="Submitted"/>
+                <element inactive_on_update="false" label="On Hold" sequence="4" value="On Hold"/>
+            </choice>
+        </element>
+        <element label="Ai category confidence" max_length="20" name="ai_category_confidence" type="decimal"/>
+        <element choice="1" label="Citizen confirmation" max_length="40" name="citizen_confirmation" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Rejected" sequence="2" value="Rejected"/>
+                <element inactive_on_update="false" label="Confirmed" sequence="1" value="Confirmed"/>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="Pending"/>
+            </choice>
+        </element>
+        <element label="SLA due" max_length="40" name="sla_due" type="glide_date_time"/>
+        <element label="Duplicate confidence" max_length="20" name="duplicate_confidence" type="decimal"/>
+        <element label="Reported by" max_length="100" name="reported_by" type="string"/>
+        <element label="Civic asset" max_length="32" name="civic_asset" reference="x_snc_civic_grie_0_civic_asset" type="reference"/>
+        <element label="Assigned officer" max_length="32" name="assigned_officer" reference="x_snc_civic_grie_0_officer" type="reference"/>
+        <element label="department" max_length="32" name="department" reference="x_snc_civic_grie_0_department" type="reference"/>
+        <element label="Resolution notes" max_length="2000" name="resolution_notes" type="string"/>
+        <element label="Duplicate of" max_length="32" name="duplicate_of" reference="x_snc_civic_grie_0_grievance" type="reference"/>
+        <element label="ward" max_length="32" name="ward" reference="x_snc_civic_grie_0_ward" type="reference"/>
+        <element default="javascript:global.getNextObjNumberPadded();" label="Number" mandatory="true" max_length="40" name="number" type="string"/>
+        <element choice="1" label="Priority" mandatory="true" max_length="40" name="priority" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="High" sequence="1" value="High"/>
+                <element inactive_on_update="false" label="Medium" sequence="3" value="Medium"/>
+                <element inactive_on_update="false" label="Critical" sequence="0" value="Critical"/>
+                <element inactive_on_update="false" label="Low" sequence="2" value="Low"/>
+            </choice>
+        </element>
+        <element label="Resolved at" max_length="40" name="resolved_at" type="glide_date_time"/>
+        <element label="Ai summary" max_length="2000" name="ai_summary" type="string"/>
+        <element label="longitude" max_length="20" name="longitude" type="decimal"/>
+        <element choice="1" label="Preferred language" max_length="40" name="preferred_language" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Hindi" sequence="2" value="Hindi"/>
+                <element inactive_on_update="false" label="Telugu" sequence="1" value="Telugu"/>
+                <element inactive_on_update="false" label="English" sequence="0" value="English"/>
+            </choice>
+        </element>
+        <element choice="1" label="Intake channel" mandatory="true" max_length="40" name="intake_channel" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Mobile App" sequence="2" value="Mobile App"/>
+                <element inactive_on_update="false" label="Helpdesk" sequence="1" value="Helpdesk"/>
+                <element inactive_on_update="false" label="Phone" sequence="3" value="Phone"/>
+                <element inactive_on_update="false" label="Web Portal" sequence="0" value="Web Portal"/>
+            </choice>
+        </element>
+        <element label="category" max_length="32" name="category" reference="x_snc_civic_grie_0_category" type="reference"/>
+        <element label="Closed at" max_length="40" name="closed_at" type="glide_date_time"/>
+        <index name="index">
+            <element name="ward"/>
+        </index>
+        <index name="index2">
+            <element name="assigned_officer"/>
+        </index>
+        <index name="index3">
+            <element name="reported_by"/>
+        </index>
+        <index name="index4">
+            <element name="duplicate_of"/>
+        </index>
+        <index name="index5">
+            <element name="department"/>
+        </index>
+        <index name="index6">
+            <element name="civic_asset"/>
+        </index>
+        <index name="index7">
+            <element name="category"/>
+        </index>
+    </element>
+</database>

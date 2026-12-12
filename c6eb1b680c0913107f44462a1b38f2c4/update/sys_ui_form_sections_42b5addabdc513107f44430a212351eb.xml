@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="42b5addabdc513107f44430a212351eb" sys_domain="global" table="x_snc_civic_grie_0_grievance" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 09:36:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8ab5addabdc513107f44430a212351f0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_civic_grie_0_grievance" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">42b5addabdc513107f44430a212351eb</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">3d1e60bce44513107f44e735fbf245b0</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 09:36:59</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 10:10:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0e5da956bd4913107f44430a212351e6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_civic_grie_0_grievance" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">42b5addabdc513107f44430a212351eb</sys_ui_form>
+            <sys_ui_section caption="Grievance Description &amp; Classification" display_value="Grievance Description &amp; Classification" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">395da956bd4913107f44430a2123513d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 10:10:18</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 10:10:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>525da956bd4913107f44430a212351ec</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_civic_grie_0_grievance" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">42b5addabdc513107f44430a212351eb</sys_ui_form>
+            <sys_ui_section caption="Location &amp; Ward Details" display_value="Location &amp; Ward Details" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">b95da956bd4913107f44430a2123513f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 10:10:19</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 10:10:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>125da956bd4913107f44430a212351f1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_civic_grie_0_grievance" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">42b5addabdc513107f44430a212351eb</sys_ui_form>
+            <sys_ui_section caption="AI &amp; Duplication Insights" display_value="AI &amp; Duplication Insights" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">825da956bd4913107f44430a21235141</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 10:10:19</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 10:10:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9e5de956bd4913107f44430a21235197</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_civic_grie_0_grievance" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">42b5addabdc513107f44430a212351eb</sys_ui_form>
+            <sys_ui_section caption="Resolution &amp; Closure" display_value="Resolution &amp; Closure" name="x_snc_civic_grie_0_grievance" sys_domain="global" view="Default view">8a5da956bd4913107f44430a21235142</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 10:10:19</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_civic_grie_0_grievance</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 09:36:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>42b5addabdc513107f44430a212351eb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_civic_grie_0_grievance</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Civic Grievance Management" source="x_snc_civic_grie_0">c6eb1b680c0913107f44462a1b38f2c4</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Civic Grievance Management">c6eb1b680c0913107f44462a1b38f2c4</sys_scope>
+            <sys_update_name>sys_ui_form_sections_42b5addabdc513107f44430a212351eb</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 09:36:59</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>
